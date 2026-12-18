@@ -1,0 +1,484 @@
+{
+  "manufacturer": "SOCLA",
+  "model": "402B/402",
+  "source": "Retaining Valve(1).pdf",
+  "revision": "402B_402-TS-FR-S-FR-09-25-Rev.1",
+  "type": "two spring-guided flanged check valves in series",
+  "flange_drilling": "EN 1092-2 (p3)",
+  "temperature_C": [
+    -10,
+    80
+  ],
+  "geometry_status": "INCOMPLETE",
+  "missing_dimensions": [
+    "flange thickness and drilling for exact PN variant",
+    "casting cross-sections",
+    "seat/shutter dimensions",
+    "spring and guide dimensions",
+    "central joint hardware dimensions",
+    "manufacturer CAD or fully dimensioned drawing"
+  ],
+  "notes": [
+    "A is opening diameter symbol, B axial length, C and D transverse dimensions as drawn; C not assumed to be flange OD.",
+    "DN400 inch label inconsistent between page 2 (18) and page 4 (16); use DN and confirm with manufacturer.",
+    "PN10/16 drilling listing is not the same as permissible operating pressure."
+  ],
+  "records": [
+    {
+      "dn": 40,
+      "dimensions": {
+        "A": {
+          "original_value": 40,
+          "original_unit": "mm",
+          "value_mm": 40,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "B": {
+          "original_value": 172,
+          "original_unit": "mm",
+          "value_mm": 172,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "C": {
+          "original_value": 80,
+          "original_unit": "mm",
+          "value_mm": 80,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "D": {
+          "original_value": 150,
+          "original_unit": "mm",
+          "value_mm": 150,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "pressure_pfa_bar": 16,
+      "pressure_source_page": 2,
+      "order_code": "149B24015",
+      "weight_kg": 9.8,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 50,
+      "dimensions": {
+        "A": {
+          "original_value": 50,
+          "original_unit": "mm",
+          "value_mm": 50,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "B": {
+          "original_value": 202,
+          "original_unit": "mm",
+          "value_mm": 202,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "C": {
+          "original_value": 97,
+          "original_unit": "mm",
+          "value_mm": 97,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "D": {
+          "original_value": 165,
+          "original_unit": "mm",
+          "value_mm": 165,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "pressure_pfa_bar": 16,
+      "pressure_source_page": 2,
+      "order_code": "149B16023",
+      "weight_kg": 11.6,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 65,
+      "dimensions": {
+        "A": {
+          "original_value": 65,
+          "original_unit": "mm",
+          "value_mm": 65,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "B": {
+          "original_value": 242,
+          "original_unit": "mm",
+          "value_mm": 242,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "C": {
+          "original_value": 125,
+          "original_unit": "mm",
+          "value_mm": 125,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "D": {
+          "original_value": 185,
+          "original_unit": "mm",
+          "value_mm": 185,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "pressure_pfa_bar": 16,
+      "pressure_source_page": 2,
+      "order_code": "149B16024",
+      "weight_kg": 16.2,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 80,
+      "dimensions": {
+        "A": {
+          "original_value": 80,
+          "original_unit": "mm",
+          "value_mm": 80,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "B": {
+          "original_value": 282,
+          "original_unit": "mm",
+          "value_mm": 282,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "C": {
+          "original_value": 150,
+          "original_unit": "mm",
+          "value_mm": 150,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "D": {
+          "original_value": 200,
+          "original_unit": "mm",
+          "value_mm": 200,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "pressure_pfa_bar": 16,
+      "pressure_source_page": 2,
+      "order_code": "149B16025",
+      "weight_kg": 20.4,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 100,
+      "dimensions": {
+        "A": {
+          "original_value": 100,
+          "original_unit": "mm",
+          "value_mm": 100,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "B": {
+          "original_value": 342,
+          "original_unit": "mm",
+          "value_mm": 342,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "C": {
+          "original_value": 187,
+          "original_unit": "mm",
+          "value_mm": 187,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "D": {
+          "original_value": 220,
+          "original_unit": "mm",
+          "value_mm": 220,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "pressure_pfa_bar": 16,
+      "pressure_source_page": 2,
+      "order_code": "149B16026",
+      "weight_kg": 29,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 125,
+      "dimensions": {
+        "A": {
+          "original_value": 125,
+          "original_unit": "mm",
+          "value_mm": 125,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "B": {
+          "original_value": 402,
+          "original_unit": "mm",
+          "value_mm": 402,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "C": {
+          "original_value": 220,
+          "original_unit": "mm",
+          "value_mm": 220,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "D": {
+          "original_value": 250,
+          "original_unit": "mm",
+          "value_mm": 250,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "pressure_pfa_bar": 16,
+      "pressure_source_page": 2,
+      "order_code": "149F020400",
+      "weight_kg": 48,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 150,
+      "dimensions": {
+        "A": {
+          "original_value": 150,
+          "original_unit": "mm",
+          "value_mm": 150,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "B": {
+          "original_value": 462,
+          "original_unit": "mm",
+          "value_mm": 462,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "C": {
+          "original_value": 260,
+          "original_unit": "mm",
+          "value_mm": 260,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "D": {
+          "original_value": 285,
+          "original_unit": "mm",
+          "value_mm": 285,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "pressure_pfa_bar": 16,
+      "pressure_source_page": 2,
+      "order_code": "149B16028",
+      "weight_kg": 64,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 200,
+      "dimensions": {
+        "A": {
+          "original_value": 200,
+          "original_unit": "mm",
+          "value_mm": 200,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "B": {
+          "original_value": 578,
+          "original_unit": "mm",
+          "value_mm": 578,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "C": {
+          "original_value": 340,
+          "original_unit": "mm",
+          "value_mm": 340,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "D": {
+          "original_value": 340,
+          "original_unit": "mm",
+          "value_mm": 340,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "pressure_pfa_bar": 10,
+      "pressure_source_page": 2,
+      "order_code": "149B96175",
+      "weight_kg": 106,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 250,
+      "dimensions": {
+        "A": {
+          "original_value": 250,
+          "original_unit": "mm",
+          "value_mm": 250,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "B": {
+          "original_value": 704,
+          "original_unit": "mm",
+          "value_mm": 704,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "C": {
+          "original_value": 420,
+          "original_unit": "mm",
+          "value_mm": 420,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "D": {
+          "original_value": 405,
+          "original_unit": "mm",
+          "value_mm": 405,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "pressure_pfa_bar": 10,
+      "pressure_source_page": 2,
+      "order_code": "149B97019",
+      "weight_kg": 188,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 300,
+      "dimensions": {
+        "A": {
+          "original_value": 300,
+          "original_unit": "mm",
+          "value_mm": 300,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "B": {
+          "original_value": 792,
+          "original_unit": "mm",
+          "value_mm": 792,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "C": {
+          "original_value": 490,
+          "original_unit": "mm",
+          "value_mm": 490,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "D": {
+          "original_value": 485,
+          "original_unit": "mm",
+          "value_mm": 485,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "pressure_pfa_bar": 10,
+      "pressure_source_page": 2,
+      "order_code": "149B97020",
+      "weight_kg": 280,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 350,
+      "dimensions": {
+        "A": {
+          "original_value": 350,
+          "original_unit": "mm",
+          "value_mm": 350,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "B": {
+          "original_value": 946,
+          "original_unit": "mm",
+          "value_mm": 946,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "C": {
+          "original_value": 586,
+          "original_unit": "mm",
+          "value_mm": 586,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "D": {
+          "original_value": 555,
+          "original_unit": "mm",
+          "value_mm": 555,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "pressure_pfa_bar": 10,
+      "pressure_source_page": 2,
+      "order_code": "149B97021",
+      "weight_kg": 455,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 400,
+      "dimensions": {
+        "A": {
+          "original_value": 400,
+          "original_unit": "mm",
+          "value_mm": 400,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "B": {
+          "original_value": 1122,
+          "original_unit": "mm",
+          "value_mm": 1122,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "C": {
+          "original_value": 680,
+          "original_unit": "mm",
+          "value_mm": 680,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "D": {
+          "original_value": 620,
+          "original_unit": "mm",
+          "value_mm": 620,
+          "source_page": 4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "pressure_pfa_bar": 10,
+      "pressure_source_page": 2,
+      "order_code": "149B97022",
+      "weight_kg": 624,
+      "geometry_status": "INCOMPLETE"
+    }
+  ]
+}

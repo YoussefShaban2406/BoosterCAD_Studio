@@ -1,0 +1,23 @@
+Universal imported-pump bolting change — files changed from Review Drawings edition
+
+Application logic:
+- src/boostercad/core/datastatus.py
+  Shared measured-hole fastener resolver and explicit decision statuses.
+- src/boostercad/assembly/planner.py
+  Complete flange-pattern checks, non-blocking custom-pattern path, per-port suction/delivery overrides, per-joint fastener omission when no safe candidate exists.
+- src/boostercad/assembly/options.py
+  Separate per-side fastener override settings; legacy global setting retained for old projects.
+- src/boostercad/assembly/folded_chassis.py
+  Chassis pump-foot fasteners use the same non-blocking resolver as pump flange fasteners.
+- src/boostercad/ui/dialogs.py
+  Data tab exposes separate suction and delivery flange bolt choices and explains DRAFT fallback.
+
+Tests/documentation:
+- tests/test_universal_bolts.py (generalizes the former 19 mm-only test module)
+- tests/test_planner.py
+- tests/test_folded_chassis.py
+- docs/UNIVERSAL_IMPORTED_PUMP_BOLTING.md
+- docs/FLANGE_BOLT_19_CORRECTION.md (marked superseded; retained for history)
+- PROJECT_STATE.md
+
+No manufacturer CAD component generators, manufacturer geometry tables, chassis geometry generator, hydraulic sizing tables, drawing exporter, or unrelated UI workflows were intentionally changed.

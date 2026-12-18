@@ -1,0 +1,68 @@
+# BoosterCAD Studio — manufacturer redesign stage 1 (engineering hold)
+
+**Status: INCOMPLETE — NOT FOR FABRICATION.** Original archive retained. This is a coherent copy of the application, not a completed manufacturer CAD release. Source records, read-only lookup, library entries, export hold and regression tests have been implemented. Existing planner, assembly builder, hydraulic selection, project serialization, pump import, configuration rule and Windows launch scripts are unchanged. New components are deliberately not selected in automatic generation until source geometry is sufficient.
+
+## Baseline and architecture
+The archive contains 137 regular files (including cached bytecode), plus directories. PROJECT_STATE documents v0.10; pyproject metadata still says 0.1.0. Python/CadQuery/OpenCASCADE, PySide6/VTK, NumPy/SciPy, JSON and pytest architecture remains. Source modules are split as follows:
+
+| Layer | Actual modules and responsibility |
+|---|---|
+| Core | config (rules/data path), models (domain types/errors), datastatus (lookup/status), fitting_data (legacy tables), manufacturer_redesign (new exact record lookup/hold) |
+| Engineering | configuration (SMALL/LARGE), hydraulics (flow/velocity sizing), pipe_catalogue (pipe lookup) |
+| Interfaces | datasheet, manual_port, port_detection, compatibility |
+| Assembly | options, orientation, planner, builder, pipeline, tree, valve_records, draft_defaults |
+| Components | catalog, valves, threaded, piping, fittings, hardware, accessories |
+| Geometry | cadutil, primitives, step_reader |
+| Persistence | project, pump_library |
+| Export | component_export, step_export |
+| UI | app, dialogs |
+| Validation | checks |
+
+## Dependency map and integration holds
+| Family | Current path | Required integration after geometry release |
+|---|---|---|
+| Butterfly | options.butterfly_model/config -> planner._wafer_part -> valve_records.check_record/datasheet_dims -> builder.build_part_shapes -> valves.butterfly_datasheet/from_record/envelope/draft | Add exact GF variant-specific generator, flange compatibility, operator/disc sweep, actual L, planner and options; do not reuse Honeywell geometry. |
+| Double check | planner._wafer_part / nrv selection -> builder.build_part_shapes -> valves.nonreturn_envelope/nonreturn_wafer | SOCLA requires a distinct flanged component, two end joints, pressure and orientation validation; cannot replace K3 wafer length or through-bolt stack. Preserve wafer and swing choices. |
+| Nipple | fitting_data.threaded -> planner._threaded_branch -> builder -> threaded.hex_nipple; catalog.build_hex_nipple | Hongxin NPT must remain distinct from BSP hex nipple; verify threads, mating end and insertion; revise stack lengths only with controlled engagement data. Check drains/vessel connections too. |
+| Union | catalog entry union is UNAVAILABLE | Need actual product drawing, separate tailpieces/nut/seal; no branch position authorized. |
+| Ball | planner._threaded_branch -> threaded.bsp_ball; flanged path -> piping.flanged_valve; catalog ball_bsp/ball_flanged | Need manufacturer model, dimensions and exact thread/flange interface; then implement separate named solids. |
+| Common | catalog -> ui.dialogs.ComponentDialog -> export.component_export; pipeline -> planner -> builder -> validation.checks -> UI app / step_export; persistence.project | New entries are INCOMPLETE, export is explicitly blocked even if Allow DRAFT is checked. No geometry fabricated to fill missing fields. |
+
+Current assembly sequence for threaded branches: optional suction strainer, nipple, delivery check and nipple where selected, isolation ball valve where selected, then pipe stub. Existing cursor uses full component lengths and does not account for engagement; source-backed correction is still required. Current flanged wafer planner derives body OD from stud clearance, not a manufacturer casting dimension. Existing legacy statuses are retained for compatibility, not endorsed as full CAD or pressure qualification. Baseline SMALL if both ports <= DN65, LARGE otherwise; each port remains independent.
+
+## Inventory
+Preserve imported pumps, suction and delivery manifolds, straight pipes, slip-on and blind flanges, gaskets, bolts/nuts/washers, 90/45-degree elbows, tees, concentric/eccentric reducers, legacy swing/spring/wafer checks, Y-strainers, flexible connections, pressure vessels, chassis, drain and vessel connection functionality. Redesign only GF butterfly, SOCLA double check, Hongxin steel nipple, selected ball valve, selected union. Existing reducers reference script is kept as reference only; no replacement authorized.
+
+## Source register and missing information
+- GF supplied PDF, revision 09/2026-A 1271437. Page 2 product ratings and connections, p4 breakdown; p8 Type 038 bare shaft, p10 hand lever, p23 Type 039 bare shaft DN50–300, p25 DN350–1200, p27 hand lever DN50–200. 44 records imported across distinct variants. Larger Type 038 table contains incomplete rows; actuated variants and other product-code combinations are not fully transcribed. Page 27 repeats H2 in heading; ambiguous last column omitted. Q is disc outlet diameter, not disc diameter or arbitrary bore. Exact body casting, liner, disc, stem internal and operator profile/clearance require dimensioned model/drawings. Product code, material, actuation and exact flange pairing still required. Official CAD library candidate: https://www.gfps.com/com/en/downloads-tools/digital-libraries/cad-library.html ; no exact STEP obtained or validated.
+- SOCLA supplied Retaining Valve PDF, rev 402B_402-TS-FR-S-FR-09-25-Rev.1. p2 construction, materials, PFA and product references; p3 EN1092-2 drilling and installation; p4 A/B/C/D sizing and sectional drawing. 12 DN40–400 rows. PFA 16 bar through DN150, 10 bar DN200–400; PN10/16 is not proof of 16-bar allowable operating pressure. DN400 inch labels conflict across pages. B is total axial length; no guess for body wall or internals. Need exact PN drilling, thickness, casing and all internal dimensions/assembly hardware. Official product page confirms two 402 units: https://socla.com/SOC/site_Uk/famille-2-13-130/402B-402-Non-return-valves.jsp .
+- Hongxin manufacturer article https://hxpipefittings.com/steel-pipe-nipple-chart01/ accessed 2026-12-01. 15 NPS rows; OD, close and listed commercial lengths in inches converted exactly using 25.4 mm/in. NPT TPI captured only for sizes listed in first TPI table. No schedule or actual wall/ID, thread engagement/runout or end-preparation data for exact selected products. No pressure certification implied. No NPT/BSP interchange. No new nipple CAD until controlled information exists.
+- Ball valve: supplied ball_valve(2).py is 1/4-18 NPT study based on a STEP reference not supplied in this archive; arbitrary internal study values and explicitly not qualified. valve_library(2).py is DN15–100 Rp study with published length/bore references but uncontrolled internal geometry and ungauged threads. Neither is a selected manufacturer datasheet nor production-ready. Need exact ball valve datasheet and CAD (threaded/flanged variants if applicable).
+- Assembly union: manufacturer drawing/datasheet absent. Need exact length, connections, nut and seal/tailpiece dimensions; no authorized automatic position. Existing unavailable entry preserved.
+- check_valves(2).py models swing, axial and dual-plate families, not SOCLA series arrangement; contains independently engineered study internals. pipe_fittings(2).py describes NHP/heco nipples and male weld adapters with ISO 7-1 geometry, not Hongxin NPT. reducers(2).py documents interpolated transition profiles and ungauged NPT, so retained only as reference. Do not copy unverified model seeds into release code.
+
+## Tests
+- Original pytest: 92 passed, 0 failed. Expanded pytest: 97 passed, 0 failed. New tests check exact/ambiguous size lookup, GF variant separation, SOCLA length/rating, NPT exact conversion, missing-geometry release block and component export block. These are data/logic tests, not manufacturer CAD measurements.
+- Original CAD subset: 18 failures due to stale dictionary keys in selftest.py (butterfly_shaft_dia etc.). Other subset cases passed; see raw log. Test harness corrected to reference existing explicitly DRAFT constants, not production data. Self-test now returns nonzero on logged failures, and synthetic geometry errors are treated as failure rather than success. These changes affect testing only.
+- Extended CAD run after dictionary fix: all 18 legacy draft butterfly cases passed. Three legacy component export failures: DN10 slip-on flange (DN10 absent from pipe catalogue); DN20 concentric and eccentric reducers (no smaller supported size via default selection). These existing production issues are documented, not silently patched with assumed dimensions. Synthetic three-pump large configuration STEP generation succeeded (340 solids, assembly export); 78 interference errors reported, many involving the box surrogate pump and fasteners; not an engineering pass. Time limit prevented remaining booster cases. Raw log includes original misleading PASS label for the synthetic export; corrected test harness now fails geometry errors. No real pump STEP present in archive, no Windows/PySide6 GUI runtime. No manufacturer CAD generated, rendered or measured. No Windows .bat execution or offline dependencies packaged.
+
+## Files and use
+- engineering_data/manufacturer_redesign/: three JSON datasets with original symbols/units/page/status. All geometry_status INCOMPLETE.
+- docs/manufacturer_dimension_audit.csv: published required values, CAD measured and deviation columns intentionally blank.
+- manufacturer_references/: original supplied PDFs and Python reference studies, not part of production code.
+- Legacy_CAD_Test_Artifacts/: generated test-only STEP files, not approved models. Some files may be incomplete due to time limit.
+- Original Windows startup scripts remain. Extract ZIP to a new folder, install Python 3.12 and dependencies using original Start_BoosterCAD.bat; original bootstrap requires internet if not installed. No Windows environment or offline dependency installer verified. Run `python -m pytest -q` in project environment; `python scripts/selftest.py` is the headless CAD test. Existing `Run_SelfTest.bat` wraps the latter.
+
+## Release gate
+Do not label as final manufacturer-accurate, pressure-qualified, or ready for real project assembly. Obtain sufficient drawings or controlled CAD, determine exact variants, build separate solids and measure every required dimension, validate compatibility and engagement, integrate into planner/builder only then, test every size and full real pump assemblies, and run Windows GUI tests. Do not alter established branch sequence or SMALL/LARGE logic without authorization.
+
+## Accessory source update — 2026-12-08
+
+This section supersedes the older status notes above for the specific nipple and union families it names; the older notes remain historical context.
+
+- Three source-backed, size-specific threaded nipple builders are now in the production component library: DH Stainless NHP hex nipple (DN6–DN80), HECO EN10241 barrel nipple (DN6–DN100), and HECO EN10241 welding nipple (DN6–DN100). Their manufacturer tables, materials, sizes and geometry holds are recorded in `docs/MANUFACTURER_ACCESSORY_DIMENSIONS.md` and `engineering_data/manufacturer_threaded_fittings.json`. The production builders use the original reference study's ISO 7-1 R thread geometry; unlike the old `hex_nipple`, the DH NHP model includes its hex wrench section. No interpolation is permitted.
+- The original generic `hex_nipple` item is retained only for saved-project/backward compatibility, now labelled `INCOMPLETE`; export is blocked. The old threaded spring-check and Y-strainer envelope-only items are also `INCOMPLETE` and export-blocked. The 3D envelope is not misrepresented as a complete internal valve/strainer model.
+- A specific HECO VF.II flat-seat F/F union is now documented, with ISO 4144, AISI 316 / EN1.4408, PTFE seal, G female threads and all 12 manufacturer size rows. HECO's official size-specific STEP URLs are recorded in `src/boostercad/components/manufacturer_union.py` and the engineering-data JSON. The build environment could not download binary STEP files, so union sizes remain unavailable until the included `scripts/download_heco_union_ff.py` script downloads and validates the original official files locally. No parametric approximation is substituted.
+- Port detection now proposes custom two-hole flange candidates only when a matching coaxial bore and a sufficiently large planar mating face corroborate the pair. Such candidates have no standard DN/PN recommendation and require a drawing/user confirmation. Malformed analytic face descriptors are skipped safely. Opposite-facing ports on the same axis are treated as distinct connections, preventing inline-pump suction/delivery ports from being merged. The manual confirmation helper records explicit role, connection type, thread standard/gender, or plain-end OD/ID/wall and does not invent threads from bore diameter.
+- The automatic booster planner's threaded-branch placement is intentionally unchanged: thread engagement and connection-specific mating rules are not yet carried through its branch stack. The new catalog items are standalone manufacturer-sourced components and are not automatically substituted into old branch sequences.
+- All models remain subject to thread-gauge, material, pressure/temperature, seal, weld, mating and full-assembly checks. `DATASHEET` describes the scope of dimensioned source geometry only; it is not fabrication approval.

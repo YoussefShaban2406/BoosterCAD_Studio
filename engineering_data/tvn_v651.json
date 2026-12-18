@@ -1,0 +1,439 @@
+{
+ "product": "TVN V651 flexible rubber joint, steel flanged (single sphere)",
+ "source": "TVN Valve & Piping Company catalogue pp.179-182, V651 (C:/Users/PC/Downloads/Flexible Joints.pdf), tvnvalve.com",
+ "technical_data": {
+  "size_range": "DN25-DN1000",
+  "pressure": "PN10-16 (per row)",
+  "temperature_C": [
+   -10,
+   90
+  ],
+  "design": "DIN 30680",
+  "face_to_face": "EN 1092-1 / ISO 7005-1",
+  "flange": "galvanised steel, rotary (loose) type",
+  "testing": "EN 12266-1",
+  "marking": "EN 19",
+  "body": "steel-wire and nylon-braid reinforced EPDM (NBR optional)",
+  "sealing": "integral rubber faces, no additional gaskets",
+  "vacuum_bar": -0.7
+ },
+ "columns": "D flange OD, k bolt circle, d hole diameter, n hole count, b flange thickness, L face-to-face over rubber faces, kg unit weight",
+ "drilling_note": "D/k/n x d agree with EN 1092-1 / ISO 7005-1 for the row PN. DN65 PN16 uses the 4-hole option (4 x 18 on k145) permitted for DN65 PN16; 8-hole EN 1092-1 counter flanges are bolted through every second hole.",
+ "section_derivation": {
+  "status": "DERIVED_FROM_MANUFACTURER_SECTION",
+  "method": "The V651 dimension drawing (p.181) is a true-scale DN100 L=100 section (D 220, k 180, b 20, L 100 all scale to 4.61 px/mm within 1%). Rubber section measured on it and expressed as fractions of the annulus A = k/2 - d/2 - DN/2 (A = 31 mm at DN100), which keeps the rubber clear of the bolt holes at every size.",
+  "bore_radius": "DN/2 (drawing dimension DN at the rubber bore)",
+  "land_outer_r": "DN/2 + 0.62 A (rubber sealing face; measured 69.3 at DN100)",
+  "land_t": "0.14 A (rubber face proud of the flange face; measured 4.3 at DN100)",
+  "neck_outer_r": "DN/2 + 0.28 A (flange bore; measured 58.8 at DN100)",
+  "groove_depth": "0.28 A (bead groove in the flange face; measured 8.7 at DN100)",
+  "crown_outer_r": "DN/2 + 0.59 A (measured 68.4 at DN100)",
+  "crown_inner_r": "DN/2 + 0.34 A (measured 60.6 at DN100)"
+ },
+ "records": [
+  {
+   "dn": 25,
+   "inch": "1\"",
+   "D": 115,
+   "k": 85,
+   "d": 14,
+   "n": 4,
+   "b": 16,
+   "pn": 16,
+   "lengths": [
+    100,
+    130
+   ],
+   "weights_kg": [
+    1.8,
+    1.8
+   ]
+  },
+  {
+   "dn": 32,
+   "inch": "1 1/4\"",
+   "D": 140,
+   "k": 100,
+   "d": 18,
+   "n": 4,
+   "b": 16,
+   "pn": 16,
+   "lengths": [
+    100,
+    130
+   ],
+   "weights_kg": [
+    3.3,
+    3.4
+   ]
+  },
+  {
+   "dn": 40,
+   "inch": "1 1/2\"",
+   "D": 150,
+   "k": 110,
+   "d": 18,
+   "n": 4,
+   "b": 16,
+   "pn": 16,
+   "lengths": [
+    100,
+    130,
+    160
+   ],
+   "weights_kg": [
+    3.8,
+    3.9,
+    4
+   ]
+  },
+  {
+   "dn": 50,
+   "inch": "2\"",
+   "D": 165,
+   "k": 125,
+   "d": 18,
+   "n": 4,
+   "b": 18,
+   "pn": 16,
+   "lengths": [
+    100,
+    130,
+    150
+   ],
+   "weights_kg": [
+    4.5,
+    4.6,
+    4.7
+   ]
+  },
+  {
+   "dn": 65,
+   "inch": "2 1/2\"",
+   "D": 185,
+   "k": 145,
+   "d": 18,
+   "n": 4,
+   "b": 18,
+   "pn": 16,
+   "lengths": [
+    100,
+    130,
+    150
+   ],
+   "weights_kg": [
+    5.2,
+    5.3,
+    5.4
+   ]
+  },
+  {
+   "dn": 80,
+   "inch": "3\"",
+   "D": 200,
+   "k": 160,
+   "d": 18,
+   "n": 8,
+   "b": 20,
+   "pn": 16,
+   "lengths": [
+    100,
+    130,
+    150
+   ],
+   "weights_kg": [
+    6.7,
+    6.8,
+    6.9
+   ]
+  },
+  {
+   "dn": 100,
+   "inch": "4\"",
+   "D": 220,
+   "k": 180,
+   "d": 18,
+   "n": 8,
+   "b": 20,
+   "pn": 16,
+   "lengths": [
+    100,
+    130,
+    150
+   ],
+   "weights_kg": [
+    7.8,
+    7.9,
+    8
+   ]
+  },
+  {
+   "dn": 125,
+   "inch": "5\"",
+   "D": 250,
+   "k": 210,
+   "d": 18,
+   "n": 8,
+   "b": 22,
+   "pn": 16,
+   "lengths": [
+    120,
+    130,
+    150,
+    180
+   ],
+   "weights_kg": [
+    9.6,
+    9.7,
+    9.9,
+    10.1
+   ]
+  },
+  {
+   "dn": 150,
+   "inch": "6\"",
+   "D": 285,
+   "k": 240,
+   "d": 22,
+   "n": 8,
+   "b": 22,
+   "pn": 16,
+   "lengths": [
+    120,
+    130,
+    150,
+    200
+   ],
+   "weights_kg": [
+    11.8,
+    12,
+    12.2,
+    12.5
+   ]
+  },
+  {
+   "dn": 200,
+   "inch": "8\"",
+   "D": 340,
+   "k": 295,
+   "d": 22,
+   "n": 12,
+   "b": 24,
+   "pn": 16,
+   "lengths": [
+    120,
+    130,
+    140,
+    175,
+    210
+   ],
+   "weights_kg": [
+    16.8,
+    17,
+    17.3,
+    17.7,
+    18
+   ]
+  },
+  {
+   "dn": 250,
+   "inch": "10\"",
+   "D": 405,
+   "k": 355,
+   "d": 26,
+   "n": 12,
+   "b": 26,
+   "pn": 16,
+   "lengths": [
+    115,
+    130,
+    175,
+    250
+   ],
+   "weights_kg": [
+    20,
+    21,
+    22,
+    23.5
+   ]
+  },
+  {
+   "dn": 300,
+   "inch": "12\"",
+   "D": 460,
+   "k": 410,
+   "d": 26,
+   "n": 12,
+   "b": 28,
+   "pn": 16,
+   "lengths": [
+    130,
+    190,
+    210,
+    260,
+    275
+   ],
+   "weights_kg": [
+    28,
+    29.5,
+    30,
+    31,
+    31.5
+   ]
+  },
+  {
+   "dn": 350,
+   "inch": "14\"",
+   "D": 520,
+   "k": 470,
+   "d": 26,
+   "n": 16,
+   "b": 30,
+   "pn": 16,
+   "lengths": [
+    160,
+    210,
+    230,
+    260
+   ],
+   "weights_kg": [
+    42.4,
+    44,
+    44.5,
+    45
+   ]
+  },
+  {
+   "dn": 400,
+   "inch": "16\"",
+   "D": 565,
+   "k": 515,
+   "d": 26,
+   "n": 16,
+   "b": 26,
+   "pn": 10,
+   "lengths": [
+    240
+   ],
+   "weights_kg": [
+    46
+   ]
+  },
+  {
+   "dn": 450,
+   "inch": "18\"",
+   "D": 615,
+   "k": 565,
+   "d": 26,
+   "n": 20,
+   "b": 28,
+   "pn": 10,
+   "lengths": [
+    250
+   ],
+   "weights_kg": [
+    51
+   ]
+  },
+  {
+   "dn": 500,
+   "inch": "20\"",
+   "D": 670,
+   "k": 620,
+   "d": 26,
+   "n": 20,
+   "b": 28,
+   "pn": 10,
+   "lengths": [
+    270
+   ],
+   "weights_kg": [
+    57
+   ]
+  },
+  {
+   "dn": 600,
+   "inch": "24\"",
+   "D": 780,
+   "k": 725,
+   "d": 30,
+   "n": 20,
+   "b": 28,
+   "pn": 10,
+   "lengths": [
+    260,
+    300
+   ],
+   "weights_kg": [
+    70,
+    73
+   ]
+  },
+  {
+   "dn": 700,
+   "inch": "28\"",
+   "D": 895,
+   "k": 840,
+   "d": 30,
+   "n": 24,
+   "b": 30,
+   "pn": 10,
+   "lengths": [
+    220
+   ],
+   "weights_kg": [
+    110
+   ]
+  },
+  {
+   "dn": 800,
+   "inch": "32\"",
+   "D": 1015,
+   "k": 950,
+   "d": 33,
+   "n": 24,
+   "b": 32,
+   "pn": 10,
+   "lengths": [
+    190,
+    250
+   ],
+   "weights_kg": [
+    125,
+    129
+   ]
+  },
+  {
+   "dn": 900,
+   "inch": "36\"",
+   "D": 1115,
+   "k": 1050,
+   "d": 33,
+   "n": 28,
+   "b": 34,
+   "pn": 10,
+   "lengths": [
+    250
+   ],
+   "weights_kg": [
+    180
+   ]
+  },
+  {
+   "dn": 1000,
+   "inch": "40\"",
+   "D": 1230,
+   "k": 1160,
+   "d": 36,
+   "n": 28,
+   "b": 34,
+   "pn": 10,
+   "lengths": [
+    250
+   ],
+   "weights_kg": [
+    245
+   ]
+  }
+ ]
+}

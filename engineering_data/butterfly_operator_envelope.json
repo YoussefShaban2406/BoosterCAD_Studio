@@ -1,0 +1,63 @@
+{
+ "verification_status": "DATASHEET (one manufacturer; interpretation cross-checked against ISO 5211)",
+ "source": "Wafer type butterfly valve dimension sheet (merxtrade.com 'vlinderklep wafer.pdf'): columns H, H1, \u00d8K, N, n x \u00f8, L",
+ "interpretation": "\u00d8K = ISO 5211 top mounting-flange outside diameter (F07 = 90, F10 = 125), N = its pitch-circle diameter (F07 = 70, F10 = 102), n x \u00f8 = its bolt holes (4 x 9 / 4 x 11): all match ISO 5211. H = height from the pipe axis to the top of the operator (stem/mounting end); H1 = lower shoulder height (not used). The sheet has no legend text; only H and \u00d8K are used, as a BOUNDING envelope.",
+ "operator": {
+  "50": {
+   "H": 118,
+   "H1": 67,
+   "K": 90,
+   "N": 70,
+   "holes": "4x9"
+  },
+  "65": {
+   "H": 126,
+   "H1": 74,
+   "K": 90,
+   "N": 70,
+   "holes": "4x9"
+  },
+  "80": {
+   "H": 133,
+   "H1": 82,
+   "K": 90,
+   "N": 70,
+   "holes": "4x9"
+  },
+  "100": {
+   "H": 147,
+   "H1": 100,
+   "K": 90,
+   "N": 70,
+   "holes": "4x9"
+  },
+  "125": {
+   "H": 160,
+   "H1": 112,
+   "K": 90,
+   "N": 70,
+   "holes": "4x9"
+  },
+  "150": {
+   "H": 180,
+   "H1": 134,
+   "K": 90,
+   "N": 70,
+   "holes": "4x9"
+  },
+  "200": {
+   "H": 204,
+   "H1": 159,
+   "K": 90,
+   "N": 70,
+   "holes": "4x9"
+  },
+  "250": {
+   "H": 245,
+   "H1": 195,
+   "K": 125,
+   "N": 102,
+   "holes": "4x11"
+  }
+ }
+}

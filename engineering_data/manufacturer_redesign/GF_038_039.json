@@ -1,0 +1,2329 @@
+{
+  "manufacturer": "GF Piping Systems",
+  "source": "gfps-datasheet-038-039-butterfly-valve-en.pdf",
+  "revision": "09/2026-A 1271437",
+  "geometry_status": "INCOMPLETE",
+  "missing_dimensions": [
+    "exact cast body geometry",
+    "disc thickness and profile",
+    "seat cross-section",
+    "stem internal geometry",
+    "selected product code and mating flange details",
+    "hand lever section, index plate outline, detent count (lever envelope L1/L2/H3 from GF DK p387)"
+  ],
+  "notes": [
+    "Q is disc outlet diameter, not disc OD or pipe ID.",
+    "d is catalog pipe size designation; not body OD.",
+    "Manual PN16 up to DN300 and PN10 above per p2; exact flange variant/product code requires confirmation.",
+    "Actuated configurations not imported in this stage.",
+    "GF 038 lug/wafer data removed (incomplete published rows); GF 039 wafer is the only butterfly product."
+  ],
+  "records": [
+    {
+      "dn": 50,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 23,
+      "dimensions": {
+        "d": {
+          "original_value": 63,
+          "original_unit": "mm",
+          "value_mm": 63,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 32,
+          "original_unit": "mm",
+          "value_mm": 32,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 43,
+          "original_unit": "mm",
+          "value_mm": 43,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 219,
+          "original_unit": "mm",
+          "value_mm": 219,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 53,
+          "original_unit": "mm",
+          "value_mm": 53,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 140,
+          "original_unit": "mm",
+          "value_mm": 140,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 9,
+          "original_unit": "mm",
+          "value_mm": 9,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 70,
+          "original_unit": "mm",
+          "value_mm": 70,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 90,
+          "original_unit": "mm",
+          "value_mm": 90,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 13,
+          "original_unit": "mm",
+          "value_mm": 13,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 26,
+          "original_unit": "mm",
+          "value_mm": 26,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 14,
+          "original_unit": "mm",
+          "value_mm": 14,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "S": {
+          "original_value": 11,
+          "original_unit": "mm",
+          "value_mm": 11,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 65,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 23,
+      "dimensions": {
+        "d": {
+          "original_value": 75,
+          "original_unit": "mm",
+          "value_mm": 75,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 51,
+          "original_unit": "mm",
+          "value_mm": 51,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 46,
+          "original_unit": "mm",
+          "value_mm": 46,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 241,
+          "original_unit": "mm",
+          "value_mm": 241,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 63,
+          "original_unit": "mm",
+          "value_mm": 63,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 152,
+          "original_unit": "mm",
+          "value_mm": 152,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 9,
+          "original_unit": "mm",
+          "value_mm": 9,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 70,
+          "original_unit": "mm",
+          "value_mm": 70,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 90,
+          "original_unit": "mm",
+          "value_mm": 90,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 13,
+          "original_unit": "mm",
+          "value_mm": 13,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 26,
+          "original_unit": "mm",
+          "value_mm": 26,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 14,
+          "original_unit": "mm",
+          "value_mm": 14,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "S": {
+          "original_value": 11,
+          "original_unit": "mm",
+          "value_mm": 11,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 80,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 23,
+      "dimensions": {
+        "d": {
+          "original_value": 90,
+          "original_unit": "mm",
+          "value_mm": 90,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 69,
+          "original_unit": "mm",
+          "value_mm": 69,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 46,
+          "original_unit": "mm",
+          "value_mm": 46,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 256,
+          "original_unit": "mm",
+          "value_mm": 256,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 71,
+          "original_unit": "mm",
+          "value_mm": 71,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 159,
+          "original_unit": "mm",
+          "value_mm": 159,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 9,
+          "original_unit": "mm",
+          "value_mm": 9,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 70,
+          "original_unit": "mm",
+          "value_mm": 70,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 90,
+          "original_unit": "mm",
+          "value_mm": 90,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 13,
+          "original_unit": "mm",
+          "value_mm": 13,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 26,
+          "original_unit": "mm",
+          "value_mm": 26,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 14,
+          "original_unit": "mm",
+          "value_mm": 14,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "S": {
+          "original_value": 11,
+          "original_unit": "mm",
+          "value_mm": 11,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 100,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 23,
+      "dimensions": {
+        "d": {
+          "original_value": 110,
+          "original_unit": "mm",
+          "value_mm": 110,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 89,
+          "original_unit": "mm",
+          "value_mm": 89,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 52,
+          "original_unit": "mm",
+          "value_mm": 52,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 295,
+          "original_unit": "mm",
+          "value_mm": 295,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 87,
+          "original_unit": "mm",
+          "value_mm": 87,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 178,
+          "original_unit": "mm",
+          "value_mm": 178,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 9,
+          "original_unit": "mm",
+          "value_mm": 9,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 70,
+          "original_unit": "mm",
+          "value_mm": 70,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 90,
+          "original_unit": "mm",
+          "value_mm": 90,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 16,
+          "original_unit": "mm",
+          "value_mm": 16,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 30,
+          "original_unit": "mm",
+          "value_mm": 30,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 18,
+          "original_unit": "mm",
+          "value_mm": 18,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "S": {
+          "original_value": 14,
+          "original_unit": "mm",
+          "value_mm": 14,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 125,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 23,
+      "dimensions": {
+        "d": {
+          "original_value": 140,
+          "original_unit": "mm",
+          "value_mm": 140,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 115,
+          "original_unit": "mm",
+          "value_mm": 115,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 56,
+          "original_unit": "mm",
+          "value_mm": 56,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 323,
+          "original_unit": "mm",
+          "value_mm": 323,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 102,
+          "original_unit": "mm",
+          "value_mm": 102,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 191,
+          "original_unit": "mm",
+          "value_mm": 191,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 9,
+          "original_unit": "mm",
+          "value_mm": 9,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 70,
+          "original_unit": "mm",
+          "value_mm": 70,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 90,
+          "original_unit": "mm",
+          "value_mm": 90,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 16,
+          "original_unit": "mm",
+          "value_mm": 16,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 30,
+          "original_unit": "mm",
+          "value_mm": 30,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 18,
+          "original_unit": "mm",
+          "value_mm": 18,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "S": {
+          "original_value": 14,
+          "original_unit": "mm",
+          "value_mm": 14,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 150,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 23,
+      "dimensions": {
+        "d": {
+          "original_value": 160,
+          "original_unit": "mm",
+          "value_mm": 160,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 143,
+          "original_unit": "mm",
+          "value_mm": 143,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 56,
+          "original_unit": "mm",
+          "value_mm": 56,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 358,
+          "original_unit": "mm",
+          "value_mm": 358,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 122,
+          "original_unit": "mm",
+          "value_mm": 122,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 203,
+          "original_unit": "mm",
+          "value_mm": 203,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 9,
+          "original_unit": "mm",
+          "value_mm": 9,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 70,
+          "original_unit": "mm",
+          "value_mm": 70,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 90,
+          "original_unit": "mm",
+          "value_mm": 90,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 17,
+          "original_unit": "mm",
+          "value_mm": 17,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 33,
+          "original_unit": "mm",
+          "value_mm": 33,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 22,
+          "original_unit": "mm",
+          "value_mm": 22,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "S": {
+          "original_value": 17,
+          "original_unit": "mm",
+          "value_mm": 17,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 200,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 23,
+      "dimensions": {
+        "d": {
+          "original_value": 225,
+          "original_unit": "mm",
+          "value_mm": 225,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 194,
+          "original_unit": "mm",
+          "value_mm": 194,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 60,
+          "original_unit": "mm",
+          "value_mm": 60,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 423,
+          "original_unit": "mm",
+          "value_mm": 423,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 149,
+          "original_unit": "mm",
+          "value_mm": 149,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 241,
+          "original_unit": "mm",
+          "value_mm": 241,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 9,
+          "original_unit": "mm",
+          "value_mm": 9,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 70,
+          "original_unit": "mm",
+          "value_mm": 70,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 90,
+          "original_unit": "mm",
+          "value_mm": 90,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 17,
+          "original_unit": "mm",
+          "value_mm": 17,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 33,
+          "original_unit": "mm",
+          "value_mm": 33,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 22,
+          "original_unit": "mm",
+          "value_mm": 22,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "S": {
+          "original_value": 17,
+          "original_unit": "mm",
+          "value_mm": 17,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 250,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 23,
+      "dimensions": {
+        "d": {
+          "original_value": 280,
+          "original_unit": "mm",
+          "value_mm": 280,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 243,
+          "original_unit": "mm",
+          "value_mm": 243,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 68,
+          "original_unit": "mm",
+          "value_mm": 68,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 521,
+          "original_unit": "mm",
+          "value_mm": 521,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 201,
+          "original_unit": "mm",
+          "value_mm": 201,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 273,
+          "original_unit": "mm",
+          "value_mm": 273,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 12,
+          "original_unit": "mm",
+          "value_mm": 12,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 102,
+          "original_unit": "mm",
+          "value_mm": 102,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 125,
+          "original_unit": "mm",
+          "value_mm": 125,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 17,
+          "original_unit": "mm",
+          "value_mm": 17,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 47,
+          "original_unit": "mm",
+          "value_mm": 47,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 28,
+          "original_unit": "mm",
+          "value_mm": 28,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "S": {
+          "original_value": 22,
+          "original_unit": "mm",
+          "value_mm": 22,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 300,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 23,
+      "dimensions": {
+        "d": {
+          "original_value": 315,
+          "original_unit": "mm",
+          "value_mm": 315,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 293,
+          "original_unit": "mm",
+          "value_mm": 293,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 78,
+          "original_unit": "mm",
+          "value_mm": 78,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 559,
+          "original_unit": "mm",
+          "value_mm": 559,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 231,
+          "original_unit": "mm",
+          "value_mm": 231,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 311,
+          "original_unit": "mm",
+          "value_mm": 311,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 12,
+          "original_unit": "mm",
+          "value_mm": 12,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 102,
+          "original_unit": "mm",
+          "value_mm": 102,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 125,
+          "original_unit": "mm",
+          "value_mm": 125,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 17,
+          "original_unit": "mm",
+          "value_mm": 17,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 47,
+          "original_unit": "mm",
+          "value_mm": 47,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 28,
+          "original_unit": "mm",
+          "value_mm": 28,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "S": {
+          "original_value": 22,
+          "original_unit": "mm",
+          "value_mm": 22,
+          "source_page": 23,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 350,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 25,
+      "dimensions": {
+        "d": {
+          "original_value": 355,
+          "original_unit": "mm",
+          "value_mm": 355,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 332,
+          "original_unit": "mm",
+          "value_mm": 332,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 78,
+          "original_unit": "mm",
+          "value_mm": 78,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 653,
+          "original_unit": "mm",
+          "value_mm": 653,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 291,
+          "original_unit": "mm",
+          "value_mm": 291,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 307,
+          "original_unit": "mm",
+          "value_mm": 307,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 13,
+          "original_unit": "mm",
+          "value_mm": 13,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 125,
+          "original_unit": "mm",
+          "value_mm": 125,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 150,
+          "original_unit": "mm",
+          "value_mm": 150,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 22,
+          "original_unit": "mm",
+          "value_mm": 22,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 55,
+          "original_unit": "mm",
+          "value_mm": 55,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 36,
+          "original_unit": "mm",
+          "value_mm": 36,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 400,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 25,
+      "dimensions": {
+        "d": {
+          "original_value": 400,
+          "original_unit": "mm",
+          "value_mm": 400,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 382,
+          "original_unit": "mm",
+          "value_mm": 382,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 102,
+          "original_unit": "mm",
+          "value_mm": 102,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 732,
+          "original_unit": "mm",
+          "value_mm": 732,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 325,
+          "original_unit": "mm",
+          "value_mm": 325,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 342,
+          "original_unit": "mm",
+          "value_mm": 342,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 17,
+          "original_unit": "mm",
+          "value_mm": 17,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 140,
+          "original_unit": "mm",
+          "value_mm": 140,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 175,
+          "original_unit": "mm",
+          "value_mm": 175,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 24,
+          "original_unit": "mm",
+          "value_mm": 24,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 65,
+          "original_unit": "mm",
+          "value_mm": 65,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 42,
+          "original_unit": "mm",
+          "value_mm": 42,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 450,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 25,
+      "dimensions": {
+        "d": {
+          "original_value": 450,
+          "original_unit": "mm",
+          "value_mm": 450,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 432,
+          "original_unit": "mm",
+          "value_mm": 432,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 113,
+          "original_unit": "mm",
+          "value_mm": 113,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 809,
+          "original_unit": "mm",
+          "value_mm": 809,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 357,
+          "original_unit": "mm",
+          "value_mm": 357,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 387,
+          "original_unit": "mm",
+          "value_mm": 387,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 17,
+          "original_unit": "mm",
+          "value_mm": 17,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 140,
+          "original_unit": "mm",
+          "value_mm": 140,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 175,
+          "original_unit": "mm",
+          "value_mm": 175,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 27,
+          "original_unit": "mm",
+          "value_mm": 27,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 65,
+          "original_unit": "mm",
+          "value_mm": 65,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 48,
+          "original_unit": "mm",
+          "value_mm": 48,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 500,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 25,
+      "dimensions": {
+        "d": {
+          "original_value": 500,
+          "original_unit": "mm",
+          "value_mm": 500,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 478,
+          "original_unit": "mm",
+          "value_mm": 478,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 126,
+          "original_unit": "mm",
+          "value_mm": 126,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 871,
+          "original_unit": "mm",
+          "value_mm": 871,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 381,
+          "original_unit": "mm",
+          "value_mm": 381,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 425,
+          "original_unit": "mm",
+          "value_mm": 425,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 17,
+          "original_unit": "mm",
+          "value_mm": 17,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 140,
+          "original_unit": "mm",
+          "value_mm": 140,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 175,
+          "original_unit": "mm",
+          "value_mm": 175,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 27,
+          "original_unit": "mm",
+          "value_mm": 27,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 65,
+          "original_unit": "mm",
+          "value_mm": 65,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 48,
+          "original_unit": "mm",
+          "value_mm": 48,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 600,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 25,
+      "dimensions": {
+        "d": {
+          "original_value": 630,
+          "original_unit": "mm",
+          "value_mm": 630,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 585,
+          "original_unit": "mm",
+          "value_mm": 585,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 146,
+          "original_unit": "mm",
+          "value_mm": 146,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 1130,
+          "original_unit": "mm",
+          "value_mm": 1130,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 488,
+          "original_unit": "mm",
+          "value_mm": 488,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 532,
+          "original_unit": "mm",
+          "value_mm": 532,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 18,
+          "original_unit": "mm",
+          "value_mm": 18,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 254,
+          "original_unit": "mm",
+          "value_mm": 254,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 300,
+          "original_unit": "mm",
+          "value_mm": 300,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 40,
+          "original_unit": "mm",
+          "value_mm": 40,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 110,
+          "original_unit": "mm",
+          "value_mm": 110,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 72,
+          "original_unit": "mm",
+          "value_mm": 72,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 700,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 25,
+      "dimensions": {
+        "d": {
+          "original_value": 700,
+          "original_unit": "mm",
+          "value_mm": 700,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 683,
+          "original_unit": "mm",
+          "value_mm": 683,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 175,
+          "original_unit": "mm",
+          "value_mm": 175,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 1189,
+          "original_unit": "mm",
+          "value_mm": 1189,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 506,
+          "original_unit": "mm",
+          "value_mm": 506,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 573,
+          "original_unit": "mm",
+          "value_mm": 573,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 18,
+          "original_unit": "mm",
+          "value_mm": 18,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 254,
+          "original_unit": "mm",
+          "value_mm": 254,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 300,
+          "original_unit": "mm",
+          "value_mm": 300,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 40,
+          "original_unit": "mm",
+          "value_mm": 40,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 110,
+          "original_unit": "mm",
+          "value_mm": 110,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 72,
+          "original_unit": "mm",
+          "value_mm": 72,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 800,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 25,
+      "dimensions": {
+        "d": {
+          "original_value": 800,
+          "original_unit": "mm",
+          "value_mm": 800,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 755,
+          "original_unit": "mm",
+          "value_mm": 755,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 215,
+          "original_unit": "mm",
+          "value_mm": 215,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 1338,
+          "original_unit": "mm",
+          "value_mm": 1338,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 578,
+          "original_unit": "mm",
+          "value_mm": 578,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 650,
+          "original_unit": "mm",
+          "value_mm": 650,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 18,
+          "original_unit": "mm",
+          "value_mm": 18,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 254,
+          "original_unit": "mm",
+          "value_mm": 254,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 300,
+          "original_unit": "mm",
+          "value_mm": 300,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 40,
+          "original_unit": "mm",
+          "value_mm": 40,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 110,
+          "original_unit": "mm",
+          "value_mm": 110,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 72,
+          "original_unit": "mm",
+          "value_mm": 72,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 900,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 25,
+      "dimensions": {
+        "d": {
+          "original_value": 900,
+          "original_unit": "mm",
+          "value_mm": 900,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 852,
+          "original_unit": "mm",
+          "value_mm": 852,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 246,
+          "original_unit": "mm",
+          "value_mm": 246,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 1460,
+          "original_unit": "mm",
+          "value_mm": 1460,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 643,
+          "original_unit": "mm",
+          "value_mm": 643,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 707,
+          "original_unit": "mm",
+          "value_mm": 707,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 18,
+          "original_unit": "mm",
+          "value_mm": 18,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 254,
+          "original_unit": "mm",
+          "value_mm": 254,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 300,
+          "original_unit": "mm",
+          "value_mm": 300,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 40,
+          "original_unit": "mm",
+          "value_mm": 40,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 110,
+          "original_unit": "mm",
+          "value_mm": 110,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 98,
+          "original_unit": "mm",
+          "value_mm": 98,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 1000,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 25,
+      "dimensions": {
+        "d": {
+          "original_value": 1000,
+          "original_unit": "mm",
+          "value_mm": 1000,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 958,
+          "original_unit": "mm",
+          "value_mm": 958,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 280,
+          "original_unit": "mm",
+          "value_mm": 280,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 1594,
+          "original_unit": "mm",
+          "value_mm": 1594,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 729,
+          "original_unit": "mm",
+          "value_mm": 729,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 755,
+          "original_unit": "mm",
+          "value_mm": 755,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 18,
+          "original_unit": "mm",
+          "value_mm": 18,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 254,
+          "original_unit": "mm",
+          "value_mm": 254,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 300,
+          "original_unit": "mm",
+          "value_mm": 300,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 40,
+          "original_unit": "mm",
+          "value_mm": 40,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 110,
+          "original_unit": "mm",
+          "value_mm": 110,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 98,
+          "original_unit": "mm",
+          "value_mm": 98,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 1200,
+      "model": "039",
+      "actuation": "bare_shaft",
+      "source_page": 25,
+      "dimensions": {
+        "d": {
+          "original_value": 1200,
+          "original_unit": "mm",
+          "value_mm": 1200,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 1098,
+          "original_unit": "mm",
+          "value_mm": 1098,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 360,
+          "original_unit": "mm",
+          "value_mm": 360,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 1885,
+          "original_unit": "mm",
+          "value_mm": 1885,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 855,
+          "original_unit": "mm",
+          "value_mm": 855,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 900,
+          "original_unit": "mm",
+          "value_mm": 900,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d1": {
+          "original_value": 22,
+          "original_unit": "mm",
+          "value_mm": 22,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d2": {
+          "original_value": 298,
+          "original_unit": "mm",
+          "value_mm": 298,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d3": {
+          "original_value": 350,
+          "original_unit": "mm",
+          "value_mm": 350,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H3": {
+          "original_value": 50,
+          "original_unit": "mm",
+          "value_mm": 50,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H4": {
+          "original_value": 130,
+          "original_unit": "mm",
+          "value_mm": 130,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "d4": {
+          "original_value": 120,
+          "original_unit": "mm",
+          "value_mm": 120,
+          "source_page": 25,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "dn": 50,
+      "model": "039",
+      "actuation": "hand_lever",
+      "source_page": 27,
+      "dimensions": {
+        "d": {
+          "original_value": 63,
+          "original_unit": "mm",
+          "value_mm": 63,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 32,
+          "original_unit": "mm",
+          "value_mm": 32,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 43,
+          "original_unit": "mm",
+          "value_mm": 43,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 219,
+          "original_unit": "mm",
+          "value_mm": 219,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 53,
+          "original_unit": "mm",
+          "value_mm": 53,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 140,
+          "original_unit": "mm",
+          "value_mm": 140,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE",
+      "notes": "Page 27 drawing/table repeats bare shaft dimensions and labels H2 twice; actual lever reach and total installed height not established."
+    },
+    {
+      "dn": 65,
+      "model": "039",
+      "actuation": "hand_lever",
+      "source_page": 27,
+      "dimensions": {
+        "d": {
+          "original_value": 75,
+          "original_unit": "mm",
+          "value_mm": 75,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 51,
+          "original_unit": "mm",
+          "value_mm": 51,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 46,
+          "original_unit": "mm",
+          "value_mm": 46,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 241,
+          "original_unit": "mm",
+          "value_mm": 241,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 63,
+          "original_unit": "mm",
+          "value_mm": 63,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 152,
+          "original_unit": "mm",
+          "value_mm": 152,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE",
+      "notes": "Page 27 drawing/table repeats bare shaft dimensions and labels H2 twice; actual lever reach and total installed height not established."
+    },
+    {
+      "dn": 80,
+      "model": "039",
+      "actuation": "hand_lever",
+      "source_page": 27,
+      "dimensions": {
+        "d": {
+          "original_value": 90,
+          "original_unit": "mm",
+          "value_mm": 90,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 69,
+          "original_unit": "mm",
+          "value_mm": 69,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 46,
+          "original_unit": "mm",
+          "value_mm": 46,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 256,
+          "original_unit": "mm",
+          "value_mm": 256,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 71,
+          "original_unit": "mm",
+          "value_mm": 71,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 159,
+          "original_unit": "mm",
+          "value_mm": 159,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE",
+      "notes": "Page 27 drawing/table repeats bare shaft dimensions and labels H2 twice; actual lever reach and total installed height not established."
+    },
+    {
+      "dn": 100,
+      "model": "039",
+      "actuation": "hand_lever",
+      "source_page": 27,
+      "dimensions": {
+        "d": {
+          "original_value": 110,
+          "original_unit": "mm",
+          "value_mm": 110,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 89,
+          "original_unit": "mm",
+          "value_mm": 89,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 52,
+          "original_unit": "mm",
+          "value_mm": 52,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 295,
+          "original_unit": "mm",
+          "value_mm": 295,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 87,
+          "original_unit": "mm",
+          "value_mm": 87,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 178,
+          "original_unit": "mm",
+          "value_mm": 178,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE",
+      "notes": "Page 27 drawing/table repeats bare shaft dimensions and labels H2 twice; actual lever reach and total installed height not established."
+    },
+    {
+      "dn": 125,
+      "model": "039",
+      "actuation": "hand_lever",
+      "source_page": 27,
+      "dimensions": {
+        "d": {
+          "original_value": 140,
+          "original_unit": "mm",
+          "value_mm": 140,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 115,
+          "original_unit": "mm",
+          "value_mm": 115,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 56,
+          "original_unit": "mm",
+          "value_mm": 56,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 323,
+          "original_unit": "mm",
+          "value_mm": 323,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 102,
+          "original_unit": "mm",
+          "value_mm": 102,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 191,
+          "original_unit": "mm",
+          "value_mm": 191,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE",
+      "notes": "Page 27 drawing/table repeats bare shaft dimensions and labels H2 twice; actual lever reach and total installed height not established."
+    },
+    {
+      "dn": 150,
+      "model": "039",
+      "actuation": "hand_lever",
+      "source_page": 27,
+      "dimensions": {
+        "d": {
+          "original_value": 160,
+          "original_unit": "mm",
+          "value_mm": 160,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 143,
+          "original_unit": "mm",
+          "value_mm": 143,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 56,
+          "original_unit": "mm",
+          "value_mm": 56,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 358,
+          "original_unit": "mm",
+          "value_mm": 358,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 122,
+          "original_unit": "mm",
+          "value_mm": 122,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 203,
+          "original_unit": "mm",
+          "value_mm": 203,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE",
+      "notes": "Page 27 drawing/table repeats bare shaft dimensions and labels H2 twice; actual lever reach and total installed height not established."
+    },
+    {
+      "dn": 200,
+      "model": "039",
+      "actuation": "hand_lever",
+      "source_page": 27,
+      "dimensions": {
+        "d": {
+          "original_value": 225,
+          "original_unit": "mm",
+          "value_mm": 225,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "Q": {
+          "original_value": 194,
+          "original_unit": "mm",
+          "value_mm": 194,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "L": {
+          "original_value": 60,
+          "original_unit": "mm",
+          "value_mm": 60,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H": {
+          "original_value": 423,
+          "original_unit": "mm",
+          "value_mm": 423,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H1": {
+          "original_value": 149,
+          "original_unit": "mm",
+          "value_mm": 149,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        "H2": {
+          "original_value": 241,
+          "original_unit": "mm",
+          "value_mm": 241,
+          "source_page": 27,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      },
+      "geometry_status": "INCOMPLETE",
+      "notes": "Page 27 drawing/table repeats bare shaft dimensions and labels H2 twice; actual lever reach and total installed height not established."
+    }
+  ],
+  "hand_lever_dk": {
+    "source": "GF Piping Systems Denmark product range 'Metal butterflyventiler', type 039M med haandtag (with hand lever), printed page 387 (PF 3 39 226 001): https://www.gfps.com/content/dam/gfps/dk/product-ranges/gfps-dk-product-range-metal-butterfly-valves-da.pdf",
+    "kit_codes": "Hand lever kit 198 803 049 (DN50-80), 050 (DN100), 051 (DN125), 052 (DN150-200), 198 806 645 (DN250-300); GF manual 700278140 table p1",
+    "mounting": "GF manual 700278140 section 3.1: selectively left or right hand side mounting of the hand lever; hand lever and index plate aligned to the shaft",
+    "legend": {
+      "L1": "shaft axis to back of lever head",
+      "L2": "shaft axis to lever tip",
+      "H3": "top of actuation flange (H2) to top of lever",
+      "d3": "body outside diameter",
+      "L": "face-to-face",
+      "H/H1/H2": "as datasheet (2026 datasheet H1/H2 are used for the body)"
+    },
+    "used": "Only L1, L2 and H3 are used (lever); body H1/H2 stay from the 2026 datasheet pages 23/25.",
+    "not_published": [
+      "lever section and profile",
+      "index plate outline and detent count",
+      "latch mechanism",
+      "lever retaining screw"
+    ],
+    "rows": {
+      "50": {
+        "d3": 95,
+        "L": 43,
+        "L1": 45,
+        "L2": 220,
+        "H": 290,
+        "H1": 53,
+        "H2": 140,
+        "H3": 95
+      },
+      "65": {
+        "d3": 114,
+        "L": 46,
+        "L1": 45,
+        "L2": 220,
+        "H": 312,
+        "H1": 63,
+        "H2": 152,
+        "H3": 95
+      },
+      "80": {
+        "d3": 131,
+        "L": 46,
+        "L1": 45,
+        "L2": 220,
+        "H": 327,
+        "H1": 71,
+        "H2": 159,
+        "H3": 95
+      },
+      "100": {
+        "d3": 152,
+        "L": 52,
+        "L1": 45,
+        "L2": 220,
+        "H": 360,
+        "H1": 87,
+        "H2": 178,
+        "H3": 95
+      },
+      "125": {
+        "d3": 182,
+        "L": 56,
+        "L1": 45,
+        "L2": 320,
+        "H": 388,
+        "H1": 102,
+        "H2": 191,
+        "H3": 95
+      },
+      "150": {
+        "d3": 209,
+        "L": 56,
+        "L1": 45,
+        "L2": 320,
+        "H": 416,
+        "H1": 118,
+        "H2": 203,
+        "H3": 95
+      },
+      "200": {
+        "d3": 262,
+        "L": 60,
+        "L1": 45,
+        "L2": 320,
+        "H": 489,
+        "H1": 149,
+        "H2": 245,
+        "H3": 95
+      },
+      "250": {
+        "d3": 331,
+        "L": 68,
+        "L1": 63,
+        "L2": 560,
+        "H": 525,
+        "H1": 200,
+        "H2": 275,
+        "H3": 50
+      },
+      "300": {
+        "d3": 380,
+        "L": 78,
+        "L1": 63,
+        "L2": 560,
+        "H": 592,
+        "H1": 227,
+        "H2": 315,
+        "H3": 50
+      }
+    }
+  }
+}

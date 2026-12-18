@@ -1,0 +1,745 @@
+family,size,variant,symbol,source,page,original_value,original_unit,required_mm,CAD measured mm,deviation mm,status
+GF,50,038 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,63,mm,63,,,CAD NOT GENERATED
+GF,50,038 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,32,mm,32,,,CAD NOT GENERATED
+GF,50,038 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,43,mm,43,,,CAD NOT GENERATED
+GF,50,038 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,215,mm,215,,,CAD NOT GENERATED
+GF,50,038 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,63,mm,63,,,CAD NOT GENERATED
+GF,50,038 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,140,mm,140,,,CAD NOT GENERATED
+GF,50,038 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,9,mm,9,,,CAD NOT GENERATED
+GF,50,038 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,70,mm,70,,,CAD NOT GENERATED
+GF,50,038 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,90,mm,90,,,CAD NOT GENERATED
+GF,50,038 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,12,mm,12,,,CAD NOT GENERATED
+GF,50,038 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,26,mm,26,,,CAD NOT GENERATED
+GF,50,038 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,14,mm,14,,,CAD NOT GENERATED
+GF,50,038 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,11,mm,11,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,75,mm,75,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,51,mm,51,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,46,mm,46,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,241,mm,241,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,73,mm,73,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,152,mm,152,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,9,mm,9,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,70,mm,70,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,90,mm,90,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,12,mm,12,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,26,mm,26,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,14,mm,14,,,CAD NOT GENERATED
+GF,65,038 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,11,mm,11,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,90,mm,90,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,69,mm,69,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,46,mm,46,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,256,mm,256,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,81,mm,81,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,159,mm,159,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,9,mm,9,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,70,mm,70,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,90,mm,90,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,12,mm,12,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,26,mm,26,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,14,mm,14,,,CAD NOT GENERATED
+GF,80,038 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,11,mm,11,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,110,mm,110,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,89,mm,89,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,52,mm,52,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,295,mm,295,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,97,mm,97,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,178,mm,178,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,9,mm,9,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,70,mm,70,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,90,mm,90,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,14,mm,14,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,30,mm,30,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,18,mm,18,,,CAD NOT GENERATED
+GF,100,038 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,14,mm,14,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,140,mm,140,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,115,mm,115,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,56,mm,56,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,323,mm,323,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,112,mm,112,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,191,mm,191,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,9,mm,9,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,70,mm,70,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,90,mm,90,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,14,mm,14,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,30,mm,30,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,18,mm,18,,,CAD NOT GENERATED
+GF,125,038 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,14,mm,14,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,160,mm,160,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,143,mm,143,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,56,mm,56,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,358,mm,358,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,122,mm,122,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,203,mm,203,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,9,mm,9,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,70,mm,70,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,90,mm,90,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,15,mm,15,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,33,mm,33,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,22,mm,22,,,CAD NOT GENERATED
+GF,150,038 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,17,mm,17,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,225,mm,225,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,194,mm,194,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,60,mm,60,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,423,mm,423,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,149,mm,149,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,245,mm,245,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,9,mm,9,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,70,mm,70,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,90,mm,90,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,15,mm,15,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,33,mm,33,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,22,mm,22,,,CAD NOT GENERATED
+GF,200,038 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,17,mm,17,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,280,mm,280,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,243,mm,243,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,68,mm,68,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,521,mm,521,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,203,mm,203,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,275,mm,275,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,12,mm,12,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,102,mm,102,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,125,mm,125,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,17,mm,17,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,47,mm,47,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,28,mm,28,,,CAD NOT GENERATED
+GF,250,038 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,22,mm,22,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,315,mm,315,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,293,mm,293,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,78,mm,78,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,559,mm,559,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,241,mm,241,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,315,mm,315,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,12,mm,12,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,102,mm,102,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,125,mm,125,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,17,mm,17,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,47,mm,47,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,28,mm,28,,,CAD NOT GENERATED
+GF,300,038 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,8,22,mm,22,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,63,mm,63,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,32,mm,32,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,43,mm,43,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,219,mm,219,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,53,mm,53,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,140,mm,140,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,9,mm,9,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,70,mm,70,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,90,mm,90,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,13,mm,13,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,26,mm,26,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,14,mm,14,,,CAD NOT GENERATED
+GF,50,039 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,11,mm,11,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,75,mm,75,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,51,mm,51,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,46,mm,46,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,241,mm,241,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,63,mm,63,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,152,mm,152,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,9,mm,9,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,70,mm,70,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,90,mm,90,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,13,mm,13,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,26,mm,26,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,14,mm,14,,,CAD NOT GENERATED
+GF,65,039 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,11,mm,11,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,90,mm,90,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,69,mm,69,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,46,mm,46,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,256,mm,256,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,71,mm,71,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,159,mm,159,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,9,mm,9,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,70,mm,70,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,90,mm,90,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,13,mm,13,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,26,mm,26,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,14,mm,14,,,CAD NOT GENERATED
+GF,80,039 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,11,mm,11,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,110,mm,110,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,89,mm,89,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,52,mm,52,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,295,mm,295,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,87,mm,87,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,178,mm,178,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,9,mm,9,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,70,mm,70,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,90,mm,90,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,16,mm,16,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,30,mm,30,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,18,mm,18,,,CAD NOT GENERATED
+GF,100,039 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,14,mm,14,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,140,mm,140,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,115,mm,115,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,56,mm,56,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,323,mm,323,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,102,mm,102,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,191,mm,191,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,9,mm,9,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,70,mm,70,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,90,mm,90,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,16,mm,16,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,30,mm,30,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,18,mm,18,,,CAD NOT GENERATED
+GF,125,039 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,14,mm,14,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,160,mm,160,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,143,mm,143,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,56,mm,56,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,358,mm,358,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,122,mm,122,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,203,mm,203,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,9,mm,9,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,70,mm,70,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,90,mm,90,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,17,mm,17,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,33,mm,33,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,22,mm,22,,,CAD NOT GENERATED
+GF,150,039 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,17,mm,17,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,225,mm,225,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,194,mm,194,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,60,mm,60,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,423,mm,423,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,149,mm,149,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,241,mm,241,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,9,mm,9,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,70,mm,70,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,90,mm,90,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,17,mm,17,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,33,mm,33,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,22,mm,22,,,CAD NOT GENERATED
+GF,200,039 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,17,mm,17,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,280,mm,280,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,243,mm,243,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,68,mm,68,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,521,mm,521,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,201,mm,201,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,273,mm,273,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,12,mm,12,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,102,mm,102,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,125,mm,125,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,17,mm,17,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,47,mm,47,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,28,mm,28,,,CAD NOT GENERATED
+GF,250,039 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,22,mm,22,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,315,mm,315,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,293,mm,293,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,78,mm,78,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,559,mm,559,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,231,mm,231,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,311,mm,311,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,12,mm,12,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,102,mm,102,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,125,mm,125,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,17,mm,17,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,47,mm,47,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,28,mm,28,,,CAD NOT GENERATED
+GF,300,039 bare_shaft,S,gfps-datasheet-038-039-butterfly-valve-en.pdf,23,22,mm,22,,,CAD NOT GENERATED
+GF,350,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,355,mm,355,,,CAD NOT GENERATED
+GF,350,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,332,mm,332,,,CAD NOT GENERATED
+GF,350,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,78,mm,78,,,CAD NOT GENERATED
+GF,350,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,653,mm,653,,,CAD NOT GENERATED
+GF,350,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,291,mm,291,,,CAD NOT GENERATED
+GF,350,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,307,mm,307,,,CAD NOT GENERATED
+GF,350,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,13,mm,13,,,CAD NOT GENERATED
+GF,350,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,125,mm,125,,,CAD NOT GENERATED
+GF,350,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,150,mm,150,,,CAD NOT GENERATED
+GF,350,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,22,mm,22,,,CAD NOT GENERATED
+GF,350,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,55,mm,55,,,CAD NOT GENERATED
+GF,350,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,36,mm,36,,,CAD NOT GENERATED
+GF,400,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,400,mm,400,,,CAD NOT GENERATED
+GF,400,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,382,mm,382,,,CAD NOT GENERATED
+GF,400,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,102,mm,102,,,CAD NOT GENERATED
+GF,400,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,732,mm,732,,,CAD NOT GENERATED
+GF,400,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,325,mm,325,,,CAD NOT GENERATED
+GF,400,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,342,mm,342,,,CAD NOT GENERATED
+GF,400,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,17,mm,17,,,CAD NOT GENERATED
+GF,400,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,140,mm,140,,,CAD NOT GENERATED
+GF,400,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,175,mm,175,,,CAD NOT GENERATED
+GF,400,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,24,mm,24,,,CAD NOT GENERATED
+GF,400,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,65,mm,65,,,CAD NOT GENERATED
+GF,400,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,42,mm,42,,,CAD NOT GENERATED
+GF,450,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,450,mm,450,,,CAD NOT GENERATED
+GF,450,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,432,mm,432,,,CAD NOT GENERATED
+GF,450,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,113,mm,113,,,CAD NOT GENERATED
+GF,450,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,809,mm,809,,,CAD NOT GENERATED
+GF,450,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,357,mm,357,,,CAD NOT GENERATED
+GF,450,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,387,mm,387,,,CAD NOT GENERATED
+GF,450,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,17,mm,17,,,CAD NOT GENERATED
+GF,450,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,140,mm,140,,,CAD NOT GENERATED
+GF,450,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,175,mm,175,,,CAD NOT GENERATED
+GF,450,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,27,mm,27,,,CAD NOT GENERATED
+GF,450,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,65,mm,65,,,CAD NOT GENERATED
+GF,450,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,48,mm,48,,,CAD NOT GENERATED
+GF,500,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,500,mm,500,,,CAD NOT GENERATED
+GF,500,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,478,mm,478,,,CAD NOT GENERATED
+GF,500,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,126,mm,126,,,CAD NOT GENERATED
+GF,500,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,871,mm,871,,,CAD NOT GENERATED
+GF,500,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,381,mm,381,,,CAD NOT GENERATED
+GF,500,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,425,mm,425,,,CAD NOT GENERATED
+GF,500,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,17,mm,17,,,CAD NOT GENERATED
+GF,500,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,140,mm,140,,,CAD NOT GENERATED
+GF,500,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,175,mm,175,,,CAD NOT GENERATED
+GF,500,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,27,mm,27,,,CAD NOT GENERATED
+GF,500,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,65,mm,65,,,CAD NOT GENERATED
+GF,500,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,48,mm,48,,,CAD NOT GENERATED
+GF,600,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,630,mm,630,,,CAD NOT GENERATED
+GF,600,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,585,mm,585,,,CAD NOT GENERATED
+GF,600,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,146,mm,146,,,CAD NOT GENERATED
+GF,600,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,1130,mm,1130,,,CAD NOT GENERATED
+GF,600,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,488,mm,488,,,CAD NOT GENERATED
+GF,600,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,532,mm,532,,,CAD NOT GENERATED
+GF,600,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,18,mm,18,,,CAD NOT GENERATED
+GF,600,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,254,mm,254,,,CAD NOT GENERATED
+GF,600,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,300,mm,300,,,CAD NOT GENERATED
+GF,600,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,40,mm,40,,,CAD NOT GENERATED
+GF,600,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,110,mm,110,,,CAD NOT GENERATED
+GF,600,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,72,mm,72,,,CAD NOT GENERATED
+GF,700,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,700,mm,700,,,CAD NOT GENERATED
+GF,700,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,683,mm,683,,,CAD NOT GENERATED
+GF,700,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,175,mm,175,,,CAD NOT GENERATED
+GF,700,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,1189,mm,1189,,,CAD NOT GENERATED
+GF,700,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,506,mm,506,,,CAD NOT GENERATED
+GF,700,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,573,mm,573,,,CAD NOT GENERATED
+GF,700,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,18,mm,18,,,CAD NOT GENERATED
+GF,700,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,254,mm,254,,,CAD NOT GENERATED
+GF,700,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,300,mm,300,,,CAD NOT GENERATED
+GF,700,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,40,mm,40,,,CAD NOT GENERATED
+GF,700,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,110,mm,110,,,CAD NOT GENERATED
+GF,700,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,72,mm,72,,,CAD NOT GENERATED
+GF,800,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,800,mm,800,,,CAD NOT GENERATED
+GF,800,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,755,mm,755,,,CAD NOT GENERATED
+GF,800,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,215,mm,215,,,CAD NOT GENERATED
+GF,800,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,1338,mm,1338,,,CAD NOT GENERATED
+GF,800,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,578,mm,578,,,CAD NOT GENERATED
+GF,800,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,650,mm,650,,,CAD NOT GENERATED
+GF,800,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,18,mm,18,,,CAD NOT GENERATED
+GF,800,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,254,mm,254,,,CAD NOT GENERATED
+GF,800,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,300,mm,300,,,CAD NOT GENERATED
+GF,800,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,40,mm,40,,,CAD NOT GENERATED
+GF,800,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,110,mm,110,,,CAD NOT GENERATED
+GF,800,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,72,mm,72,,,CAD NOT GENERATED
+GF,900,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,900,mm,900,,,CAD NOT GENERATED
+GF,900,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,852,mm,852,,,CAD NOT GENERATED
+GF,900,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,246,mm,246,,,CAD NOT GENERATED
+GF,900,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,1460,mm,1460,,,CAD NOT GENERATED
+GF,900,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,643,mm,643,,,CAD NOT GENERATED
+GF,900,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,707,mm,707,,,CAD NOT GENERATED
+GF,900,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,18,mm,18,,,CAD NOT GENERATED
+GF,900,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,254,mm,254,,,CAD NOT GENERATED
+GF,900,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,300,mm,300,,,CAD NOT GENERATED
+GF,900,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,40,mm,40,,,CAD NOT GENERATED
+GF,900,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,110,mm,110,,,CAD NOT GENERATED
+GF,900,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,98,mm,98,,,CAD NOT GENERATED
+GF,1000,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,1000,mm,1000,,,CAD NOT GENERATED
+GF,1000,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,958,mm,958,,,CAD NOT GENERATED
+GF,1000,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,280,mm,280,,,CAD NOT GENERATED
+GF,1000,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,1594,mm,1594,,,CAD NOT GENERATED
+GF,1000,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,729,mm,729,,,CAD NOT GENERATED
+GF,1000,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,755,mm,755,,,CAD NOT GENERATED
+GF,1000,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,18,mm,18,,,CAD NOT GENERATED
+GF,1000,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,254,mm,254,,,CAD NOT GENERATED
+GF,1000,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,300,mm,300,,,CAD NOT GENERATED
+GF,1000,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,40,mm,40,,,CAD NOT GENERATED
+GF,1000,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,110,mm,110,,,CAD NOT GENERATED
+GF,1000,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,98,mm,98,,,CAD NOT GENERATED
+GF,1200,039 bare_shaft,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,1200,mm,1200,,,CAD NOT GENERATED
+GF,1200,039 bare_shaft,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,1098,mm,1098,,,CAD NOT GENERATED
+GF,1200,039 bare_shaft,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,360,mm,360,,,CAD NOT GENERATED
+GF,1200,039 bare_shaft,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,1885,mm,1885,,,CAD NOT GENERATED
+GF,1200,039 bare_shaft,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,855,mm,855,,,CAD NOT GENERATED
+GF,1200,039 bare_shaft,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,900,mm,900,,,CAD NOT GENERATED
+GF,1200,039 bare_shaft,d1,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,22,mm,22,,,CAD NOT GENERATED
+GF,1200,039 bare_shaft,d2,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,298,mm,298,,,CAD NOT GENERATED
+GF,1200,039 bare_shaft,d3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,350,mm,350,,,CAD NOT GENERATED
+GF,1200,039 bare_shaft,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,50,mm,50,,,CAD NOT GENERATED
+GF,1200,039 bare_shaft,H4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,130,mm,130,,,CAD NOT GENERATED
+GF,1200,039 bare_shaft,d4,gfps-datasheet-038-039-butterfly-valve-en.pdf,25,120,mm,120,,,CAD NOT GENERATED
+GF,50,038 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,63,mm,63,,,CAD NOT GENERATED
+GF,50,038 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,32,mm,32,,,CAD NOT GENERATED
+GF,50,038 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,43,mm,43,,,CAD NOT GENERATED
+GF,50,038 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,298,mm,298,,,CAD NOT GENERATED
+GF,50,038 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,63,mm,63,,,CAD NOT GENERATED
+GF,50,038 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,140,mm,140,,,CAD NOT GENERATED
+GF,50,038 hand_lever,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,12,mm,12,,,CAD NOT GENERATED
+GF,65,038 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,75,mm,75,,,CAD NOT GENERATED
+GF,65,038 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,51,mm,51,,,CAD NOT GENERATED
+GF,65,038 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,46,mm,46,,,CAD NOT GENERATED
+GF,65,038 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,320,mm,320,,,CAD NOT GENERATED
+GF,65,038 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,73,mm,73,,,CAD NOT GENERATED
+GF,65,038 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,152,mm,152,,,CAD NOT GENERATED
+GF,65,038 hand_lever,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,12,mm,12,,,CAD NOT GENERATED
+GF,80,038 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,90,mm,90,,,CAD NOT GENERATED
+GF,80,038 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,69,mm,69,,,CAD NOT GENERATED
+GF,80,038 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,46,mm,46,,,CAD NOT GENERATED
+GF,80,038 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,335,mm,335,,,CAD NOT GENERATED
+GF,80,038 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,81,mm,81,,,CAD NOT GENERATED
+GF,80,038 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,159,mm,159,,,CAD NOT GENERATED
+GF,80,038 hand_lever,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,12,mm,12,,,CAD NOT GENERATED
+GF,100,038 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,110,mm,110,,,CAD NOT GENERATED
+GF,100,038 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,89,mm,89,,,CAD NOT GENERATED
+GF,100,038 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,52,mm,52,,,CAD NOT GENERATED
+GF,100,038 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,370,mm,370,,,CAD NOT GENERATED
+GF,100,038 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,97,mm,97,,,CAD NOT GENERATED
+GF,100,038 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,178,mm,178,,,CAD NOT GENERATED
+GF,100,038 hand_lever,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,14,mm,14,,,CAD NOT GENERATED
+GF,125,038 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,140,mm,140,,,CAD NOT GENERATED
+GF,125,038 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,115,mm,115,,,CAD NOT GENERATED
+GF,125,038 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,56,mm,56,,,CAD NOT GENERATED
+GF,125,038 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,398,mm,398,,,CAD NOT GENERATED
+GF,125,038 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,112,mm,112,,,CAD NOT GENERATED
+GF,125,038 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,191,mm,191,,,CAD NOT GENERATED
+GF,125,038 hand_lever,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,14,mm,14,,,CAD NOT GENERATED
+GF,150,038 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,160,mm,160,,,CAD NOT GENERATED
+GF,150,038 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,143,mm,143,,,CAD NOT GENERATED
+GF,150,038 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,56,mm,56,,,CAD NOT GENERATED
+GF,150,038 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,420,mm,420,,,CAD NOT GENERATED
+GF,150,038 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,122,mm,122,,,CAD NOT GENERATED
+GF,150,038 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,203,mm,203,,,CAD NOT GENERATED
+GF,150,038 hand_lever,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,15,mm,15,,,CAD NOT GENERATED
+GF,200,038 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,225,mm,225,,,CAD NOT GENERATED
+GF,200,038 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,194,mm,194,,,CAD NOT GENERATED
+GF,200,038 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,60,mm,60,,,CAD NOT GENERATED
+GF,200,038 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,489,mm,489,,,CAD NOT GENERATED
+GF,200,038 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,149,mm,149,,,CAD NOT GENERATED
+GF,200,038 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,245,mm,245,,,CAD NOT GENERATED
+GF,200,038 hand_lever,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,15,mm,15,,,CAD NOT GENERATED
+GF,250,038 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,280,mm,280,,,CAD NOT GENERATED
+GF,250,038 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,243,mm,243,,,CAD NOT GENERATED
+GF,250,038 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,68,mm,68,,,CAD NOT GENERATED
+GF,250,038 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,573,mm,573,,,CAD NOT GENERATED
+GF,250,038 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,203,mm,203,,,CAD NOT GENERATED
+GF,250,038 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,275,mm,275,,,CAD NOT GENERATED
+GF,250,038 hand_lever,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,17,mm,17,,,CAD NOT GENERATED
+GF,300,038 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,315,mm,315,,,CAD NOT GENERATED
+GF,300,038 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,293,mm,293,,,CAD NOT GENERATED
+GF,300,038 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,78,mm,78,,,CAD NOT GENERATED
+GF,300,038 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,651,mm,651,,,CAD NOT GENERATED
+GF,300,038 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,241,mm,241,,,CAD NOT GENERATED
+GF,300,038 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,315,mm,315,,,CAD NOT GENERATED
+GF,300,038 hand_lever,H3,gfps-datasheet-038-039-butterfly-valve-en.pdf,10,17,mm,17,,,CAD NOT GENERATED
+GF,50,039 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,63,mm,63,,,CAD NOT GENERATED
+GF,50,039 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,32,mm,32,,,CAD NOT GENERATED
+GF,50,039 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,43,mm,43,,,CAD NOT GENERATED
+GF,50,039 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,219,mm,219,,,CAD NOT GENERATED
+GF,50,039 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,53,mm,53,,,CAD NOT GENERATED
+GF,50,039 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,140,mm,140,,,CAD NOT GENERATED
+GF,65,039 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,75,mm,75,,,CAD NOT GENERATED
+GF,65,039 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,51,mm,51,,,CAD NOT GENERATED
+GF,65,039 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,46,mm,46,,,CAD NOT GENERATED
+GF,65,039 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,241,mm,241,,,CAD NOT GENERATED
+GF,65,039 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,63,mm,63,,,CAD NOT GENERATED
+GF,65,039 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,152,mm,152,,,CAD NOT GENERATED
+GF,80,039 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,90,mm,90,,,CAD NOT GENERATED
+GF,80,039 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,69,mm,69,,,CAD NOT GENERATED
+GF,80,039 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,46,mm,46,,,CAD NOT GENERATED
+GF,80,039 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,256,mm,256,,,CAD NOT GENERATED
+GF,80,039 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,71,mm,71,,,CAD NOT GENERATED
+GF,80,039 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,159,mm,159,,,CAD NOT GENERATED
+GF,100,039 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,110,mm,110,,,CAD NOT GENERATED
+GF,100,039 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,89,mm,89,,,CAD NOT GENERATED
+GF,100,039 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,52,mm,52,,,CAD NOT GENERATED
+GF,100,039 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,295,mm,295,,,CAD NOT GENERATED
+GF,100,039 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,87,mm,87,,,CAD NOT GENERATED
+GF,100,039 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,178,mm,178,,,CAD NOT GENERATED
+GF,125,039 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,140,mm,140,,,CAD NOT GENERATED
+GF,125,039 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,115,mm,115,,,CAD NOT GENERATED
+GF,125,039 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,56,mm,56,,,CAD NOT GENERATED
+GF,125,039 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,323,mm,323,,,CAD NOT GENERATED
+GF,125,039 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,102,mm,102,,,CAD NOT GENERATED
+GF,125,039 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,191,mm,191,,,CAD NOT GENERATED
+GF,150,039 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,160,mm,160,,,CAD NOT GENERATED
+GF,150,039 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,143,mm,143,,,CAD NOT GENERATED
+GF,150,039 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,56,mm,56,,,CAD NOT GENERATED
+GF,150,039 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,358,mm,358,,,CAD NOT GENERATED
+GF,150,039 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,122,mm,122,,,CAD NOT GENERATED
+GF,150,039 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,203,mm,203,,,CAD NOT GENERATED
+GF,200,039 hand_lever,d,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,225,mm,225,,,CAD NOT GENERATED
+GF,200,039 hand_lever,Q,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,194,mm,194,,,CAD NOT GENERATED
+GF,200,039 hand_lever,L,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,60,mm,60,,,CAD NOT GENERATED
+GF,200,039 hand_lever,H,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,423,mm,423,,,CAD NOT GENERATED
+GF,200,039 hand_lever,H1,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,149,mm,149,,,CAD NOT GENERATED
+GF,200,039 hand_lever,H2,gfps-datasheet-038-039-butterfly-valve-en.pdf,27,241,mm,241,,,CAD NOT GENERATED
+SOCLA,40,402B/402 ,A,Retaining Valve(1).pdf,4,40,mm,40,,,CAD NOT GENERATED
+SOCLA,40,402B/402 ,B,Retaining Valve(1).pdf,4,172,mm,172,,,CAD NOT GENERATED
+SOCLA,40,402B/402 ,C,Retaining Valve(1).pdf,4,80,mm,80,,,CAD NOT GENERATED
+SOCLA,40,402B/402 ,D,Retaining Valve(1).pdf,4,150,mm,150,,,CAD NOT GENERATED
+SOCLA,50,402B/402 ,A,Retaining Valve(1).pdf,4,50,mm,50,,,CAD NOT GENERATED
+SOCLA,50,402B/402 ,B,Retaining Valve(1).pdf,4,202,mm,202,,,CAD NOT GENERATED
+SOCLA,50,402B/402 ,C,Retaining Valve(1).pdf,4,97,mm,97,,,CAD NOT GENERATED
+SOCLA,50,402B/402 ,D,Retaining Valve(1).pdf,4,165,mm,165,,,CAD NOT GENERATED
+SOCLA,65,402B/402 ,A,Retaining Valve(1).pdf,4,65,mm,65,,,CAD NOT GENERATED
+SOCLA,65,402B/402 ,B,Retaining Valve(1).pdf,4,242,mm,242,,,CAD NOT GENERATED
+SOCLA,65,402B/402 ,C,Retaining Valve(1).pdf,4,125,mm,125,,,CAD NOT GENERATED
+SOCLA,65,402B/402 ,D,Retaining Valve(1).pdf,4,185,mm,185,,,CAD NOT GENERATED
+SOCLA,80,402B/402 ,A,Retaining Valve(1).pdf,4,80,mm,80,,,CAD NOT GENERATED
+SOCLA,80,402B/402 ,B,Retaining Valve(1).pdf,4,282,mm,282,,,CAD NOT GENERATED
+SOCLA,80,402B/402 ,C,Retaining Valve(1).pdf,4,150,mm,150,,,CAD NOT GENERATED
+SOCLA,80,402B/402 ,D,Retaining Valve(1).pdf,4,200,mm,200,,,CAD NOT GENERATED
+SOCLA,100,402B/402 ,A,Retaining Valve(1).pdf,4,100,mm,100,,,CAD NOT GENERATED
+SOCLA,100,402B/402 ,B,Retaining Valve(1).pdf,4,342,mm,342,,,CAD NOT GENERATED
+SOCLA,100,402B/402 ,C,Retaining Valve(1).pdf,4,187,mm,187,,,CAD NOT GENERATED
+SOCLA,100,402B/402 ,D,Retaining Valve(1).pdf,4,220,mm,220,,,CAD NOT GENERATED
+SOCLA,125,402B/402 ,A,Retaining Valve(1).pdf,4,125,mm,125,,,CAD NOT GENERATED
+SOCLA,125,402B/402 ,B,Retaining Valve(1).pdf,4,402,mm,402,,,CAD NOT GENERATED
+SOCLA,125,402B/402 ,C,Retaining Valve(1).pdf,4,220,mm,220,,,CAD NOT GENERATED
+SOCLA,125,402B/402 ,D,Retaining Valve(1).pdf,4,250,mm,250,,,CAD NOT GENERATED
+SOCLA,150,402B/402 ,A,Retaining Valve(1).pdf,4,150,mm,150,,,CAD NOT GENERATED
+SOCLA,150,402B/402 ,B,Retaining Valve(1).pdf,4,462,mm,462,,,CAD NOT GENERATED
+SOCLA,150,402B/402 ,C,Retaining Valve(1).pdf,4,260,mm,260,,,CAD NOT GENERATED
+SOCLA,150,402B/402 ,D,Retaining Valve(1).pdf,4,285,mm,285,,,CAD NOT GENERATED
+SOCLA,200,402B/402 ,A,Retaining Valve(1).pdf,4,200,mm,200,,,CAD NOT GENERATED
+SOCLA,200,402B/402 ,B,Retaining Valve(1).pdf,4,578,mm,578,,,CAD NOT GENERATED
+SOCLA,200,402B/402 ,C,Retaining Valve(1).pdf,4,340,mm,340,,,CAD NOT GENERATED
+SOCLA,200,402B/402 ,D,Retaining Valve(1).pdf,4,340,mm,340,,,CAD NOT GENERATED
+SOCLA,250,402B/402 ,A,Retaining Valve(1).pdf,4,250,mm,250,,,CAD NOT GENERATED
+SOCLA,250,402B/402 ,B,Retaining Valve(1).pdf,4,704,mm,704,,,CAD NOT GENERATED
+SOCLA,250,402B/402 ,C,Retaining Valve(1).pdf,4,420,mm,420,,,CAD NOT GENERATED
+SOCLA,250,402B/402 ,D,Retaining Valve(1).pdf,4,405,mm,405,,,CAD NOT GENERATED
+SOCLA,300,402B/402 ,A,Retaining Valve(1).pdf,4,300,mm,300,,,CAD NOT GENERATED
+SOCLA,300,402B/402 ,B,Retaining Valve(1).pdf,4,792,mm,792,,,CAD NOT GENERATED
+SOCLA,300,402B/402 ,C,Retaining Valve(1).pdf,4,490,mm,490,,,CAD NOT GENERATED
+SOCLA,300,402B/402 ,D,Retaining Valve(1).pdf,4,485,mm,485,,,CAD NOT GENERATED
+SOCLA,350,402B/402 ,A,Retaining Valve(1).pdf,4,350,mm,350,,,CAD NOT GENERATED
+SOCLA,350,402B/402 ,B,Retaining Valve(1).pdf,4,946,mm,946,,,CAD NOT GENERATED
+SOCLA,350,402B/402 ,C,Retaining Valve(1).pdf,4,586,mm,586,,,CAD NOT GENERATED
+SOCLA,350,402B/402 ,D,Retaining Valve(1).pdf,4,555,mm,555,,,CAD NOT GENERATED
+SOCLA,400,402B/402 ,A,Retaining Valve(1).pdf,4,400,mm,400,,,CAD NOT GENERATED
+SOCLA,400,402B/402 ,B,Retaining Valve(1).pdf,4,1122,mm,1122,,,CAD NOT GENERATED
+SOCLA,400,402B/402 ,C,Retaining Valve(1).pdf,4,680,mm,680,,,CAD NOT GENERATED
+SOCLA,400,402B/402 ,D,Retaining Valve(1).pdf,4,620,mm,620,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,0.405,in,10.287,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,0.75,in,19.05,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.5,in,38.1,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2,in,50.8,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.5,in,63.5,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3,in,76.2,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,1/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,0.54,in,13.716,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,0.875,in,22.225,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.5,in,38.1,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2,in,50.8,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.5,in,63.5,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3,in,76.2,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,0.675,in,17.145,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1,in,25.4,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.5,in,38.1,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2,in,50.8,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.5,in,63.5,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3,in,76.2,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,3/8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,0.84,in,21.336,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.125,in,28.575,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.5,in,38.1,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2,in,50.8,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.5,in,63.5,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3,in,76.2,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.05,in,26.67,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.375,in,34.925,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.5,in,38.1,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2,in,50.8,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.5,in,63.5,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3,in,76.2,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,3/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,1,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.315,in,33.401,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.5,in,38.1,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2,in,50.8,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.5,in,63.5,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3,in,76.2,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,1,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.66,in,42.164,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.625,in,41.275,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2,in,50.8,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.5,in,63.5,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3,in,76.2,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,1 1/4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.9,in,48.26,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,1.75,in,44.45,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2,in,50.8,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.5,in,63.5,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3,in,76.2,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,1 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,2,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.375,in,60.325,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2,in,50.8,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.5,in,63.5,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3,in,76.2,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.875,in,73.025,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.5,in,63.5,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3,in,76.2,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,2 1/2,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,3,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.625,in,66.675,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3,in,76.2,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,3,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,4,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.5,in,114.3,,,CAD NOT GENERATED
+HONGXIN,4,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,2.875,in,73.025,,,CAD NOT GENERATED
+HONGXIN,4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,4,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,5,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.563,in,141.3002,,,CAD NOT GENERATED
+HONGXIN,5,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3,in,76.2,,,CAD NOT GENERATED
+HONGXIN,5,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4,in,101.6,,,CAD NOT GENERATED
+HONGXIN,5,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,5,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,5,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,5,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,5,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,5,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,5,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,5,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,5,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,5,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,6,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6.625,in,168.275,,,CAD NOT GENERATED
+HONGXIN,6,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.125,in,79.375,,,CAD NOT GENERATED
+HONGXIN,6,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,6,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,6,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,6,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,6,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,6,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,6,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,6,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,6,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,6,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED
+HONGXIN,8,NPT,B,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8.625,in,219.075,,,CAD NOT GENERATED
+HONGXIN,8,NPT,A close,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,3.5,in,88.9,,,CAD NOT GENERATED
+HONGXIN,8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,4.25,in,107.95,,,CAD NOT GENERATED
+HONGXIN,8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5,in,127.0,,,CAD NOT GENERATED
+HONGXIN,8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,5.5,in,139.7,,,CAD NOT GENERATED
+HONGXIN,8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,6,in,152.4,,,CAD NOT GENERATED
+HONGXIN,8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,7,in,177.8,,,CAD NOT GENERATED
+HONGXIN,8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,8,in,203.2,,,CAD NOT GENERATED
+HONGXIN,8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,9,in,228.6,,,CAD NOT GENERATED
+HONGXIN,8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,10,in,254.0,,,CAD NOT GENERATED
+HONGXIN,8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,11,in,279.4,,,CAD NOT GENERATED
+HONGXIN,8,NPT,A commercial,https://hxpipefittings.com/steel-pipe-nipple-chart01/,,12,in,304.8,,,CAD NOT GENERATED

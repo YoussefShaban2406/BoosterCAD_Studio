@@ -1,0 +1,543 @@
+{
+  "revision": "2026-12-08",
+  "units": "mm unless stated otherwise",
+  "policy": "No interpolation. Each size must exist in a manufacturer table or official manufacturer STEP download. STEP export is not fabrication approval; pressure, material, tolerance, and thread/weld verification remain separate.",
+  "sources": {
+    "dh_stainless_nhp_hex_nipple": {
+      "manufacturer": "DH Stainless / NHP",
+      "url": "https://dhstainless.co.uk/products/bsp-threaded-fittings/bsp-nords-high-pressure/nhp-hex-nipple/",
+      "thread_standard": "ISO 7-1 / EN 10226-1 R tapered male",
+      "material": "EN 1.4404 (316L)",
+      "dimensions": [
+        "DN",
+        "nominal_R",
+        "overall_length_L_mm",
+        "thread_length_each_end_L1_mm",
+        "through_bore_mm",
+        "hex_across_flats_AF_mm",
+        "design_pressure_reference_MPa"
+      ],
+      "records": [
+        {
+          "dn": 6,
+          "nominal_R": "1/8",
+          "overall_length_L_mm": 21,
+          "thread_length_each_end_L1_mm": 7.5,
+          "through_bore_mm": 5,
+          "hex_across_flats_AF_mm": 14,
+          "design_pressure_reference_MPa": 10
+        },
+        {
+          "dn": 8,
+          "nominal_R": "1/4",
+          "overall_length_L_mm": 28,
+          "thread_length_each_end_L1_mm": 11,
+          "through_bore_mm": 7.5,
+          "hex_across_flats_AF_mm": 14,
+          "design_pressure_reference_MPa": 10
+        },
+        {
+          "dn": 10,
+          "nominal_R": "3/8",
+          "overall_length_L_mm": 29,
+          "thread_length_each_end_L1_mm": 11.5,
+          "through_bore_mm": 10,
+          "hex_across_flats_AF_mm": 19,
+          "design_pressure_reference_MPa": 10
+        },
+        {
+          "dn": 15,
+          "nominal_R": "1/2",
+          "overall_length_L_mm": 36,
+          "thread_length_each_end_L1_mm": 15,
+          "through_bore_mm": 14,
+          "hex_across_flats_AF_mm": 22,
+          "design_pressure_reference_MPa": 10
+        },
+        {
+          "dn": 20,
+          "nominal_R": "3/4",
+          "overall_length_L_mm": 41,
+          "thread_length_each_end_L1_mm": 16.5,
+          "through_bore_mm": 19,
+          "hex_across_flats_AF_mm": 30,
+          "design_pressure_reference_MPa": 10
+        },
+        {
+          "dn": 25,
+          "nominal_R": "1",
+          "overall_length_L_mm": 46.5,
+          "thread_length_each_end_L1_mm": 19,
+          "through_bore_mm": 24.5,
+          "hex_across_flats_AF_mm": 36,
+          "design_pressure_reference_MPa": 10
+        },
+        {
+          "dn": 32,
+          "nominal_R": "1 1/4",
+          "overall_length_L_mm": 54,
+          "thread_length_each_end_L1_mm": 21.5,
+          "through_bore_mm": 32,
+          "hex_across_flats_AF_mm": 46,
+          "design_pressure_reference_MPa": 6.4
+        },
+        {
+          "dn": 40,
+          "nominal_R": "1 1/2",
+          "overall_length_L_mm": 54,
+          "thread_length_each_end_L1_mm": 21.5,
+          "through_bore_mm": 38,
+          "hex_across_flats_AF_mm": 50,
+          "design_pressure_reference_MPa": 6.4
+        },
+        {
+          "dn": 50,
+          "nominal_R": "2",
+          "overall_length_L_mm": 65.5,
+          "thread_length_each_end_L1_mm": 25.8,
+          "through_bore_mm": 50,
+          "hex_across_flats_AF_mm": 65,
+          "design_pressure_reference_MPa": 6.4
+        },
+        {
+          "dn": 65,
+          "nominal_R": "2 1/2",
+          "overall_length_L_mm": 76.5,
+          "thread_length_each_end_L1_mm": 30.3,
+          "through_bore_mm": 65,
+          "hex_across_flats_AF_mm": 80,
+          "design_pressure_reference_MPa": 4
+        },
+        {
+          "dn": 80,
+          "nominal_R": "3",
+          "overall_length_L_mm": 85,
+          "thread_length_each_end_L1_mm": 33.5,
+          "through_bore_mm": 76,
+          "hex_across_flats_AF_mm": 90,
+          "design_pressure_reference_MPa": 4
+        }
+      ],
+      "geometry": "Hexagonal wrench section, axial through bore, two external R threads modeled from the basic ISO 7-1 55-degree Whitworth profile and 1:16 diametral taper.",
+      "holds": [
+        "ISO 7-2 ring-gauge inspection",
+        "manufacturer-specific thread tolerance and runout",
+        "material certificate",
+        "service temperature and allowable pressure for actual installed system"
+      ]
+    },
+    "heco_barrel_nipple": {
+      "manufacturer": "heco",
+      "url": "https://www.heco.de/cms/fileadmin/user_upload/Catalogue_threaded_fittings_EN_03.25_web.pdf",
+      "product_standard": "EN 10241",
+      "thread_standard": "ISO 7-1 R tapered male at both ends",
+      "materials": [
+        "EN 1.4307 (304L)",
+        "EN 1.4404 (316L)",
+        "EN 1.4571 (316Ti)"
+      ],
+      "dimensions": [
+        "DN",
+        "nominal_R",
+        "overall_length_L_mm",
+        "thread_length_each_end_l1_mm",
+        "tube_OD_D_mm",
+        "wall_s_mm",
+        "bore_derived_OD_minus_2s_mm"
+      ],
+      "records": [
+        {
+          "dn": 6,
+          "nominal_R": "1/8",
+          "overall_length_L_mm": 40,
+          "thread_length_each_end_l1_mm": 8,
+          "tube_OD_D_mm": 10.2,
+          "wall_s_mm": 2.0,
+          "bore_derived_OD_minus_2s_mm": 6.2
+        },
+        {
+          "dn": 8,
+          "nominal_R": "1/4",
+          "overall_length_L_mm": 40,
+          "thread_length_each_end_l1_mm": 11,
+          "tube_OD_D_mm": 13.5,
+          "wall_s_mm": 2.35,
+          "bore_derived_OD_minus_2s_mm": 8.8
+        },
+        {
+          "dn": 10,
+          "nominal_R": "3/8",
+          "overall_length_L_mm": 40,
+          "thread_length_each_end_l1_mm": 12,
+          "tube_OD_D_mm": 17.2,
+          "wall_s_mm": 2.35,
+          "bore_derived_OD_minus_2s_mm": 12.5
+        },
+        {
+          "dn": 15,
+          "nominal_R": "1/2",
+          "overall_length_L_mm": 60,
+          "thread_length_each_end_l1_mm": 15,
+          "tube_OD_D_mm": 21.3,
+          "wall_s_mm": 2.65,
+          "bore_derived_OD_minus_2s_mm": 16.0
+        },
+        {
+          "dn": 20,
+          "nominal_R": "3/4",
+          "overall_length_L_mm": 60,
+          "thread_length_each_end_l1_mm": 17,
+          "tube_OD_D_mm": 26.9,
+          "wall_s_mm": 2.65,
+          "bore_derived_OD_minus_2s_mm": 21.6
+        },
+        {
+          "dn": 25,
+          "nominal_R": "1",
+          "overall_length_L_mm": 60,
+          "thread_length_each_end_l1_mm": 20,
+          "tube_OD_D_mm": 33.7,
+          "wall_s_mm": 3.25,
+          "bore_derived_OD_minus_2s_mm": 27.2
+        },
+        {
+          "dn": 32,
+          "nominal_R": "1 1/4",
+          "overall_length_L_mm": 80,
+          "thread_length_each_end_l1_mm": 22,
+          "tube_OD_D_mm": 42.4,
+          "wall_s_mm": 3.25,
+          "bore_derived_OD_minus_2s_mm": 35.9
+        },
+        {
+          "dn": 40,
+          "nominal_R": "1 1/2",
+          "overall_length_L_mm": 80,
+          "thread_length_each_end_l1_mm": 22,
+          "tube_OD_D_mm": 48.3,
+          "wall_s_mm": 3.25,
+          "bore_derived_OD_minus_2s_mm": 41.8
+        },
+        {
+          "dn": 50,
+          "nominal_R": "2",
+          "overall_length_L_mm": 100,
+          "thread_length_each_end_l1_mm": 26,
+          "tube_OD_D_mm": 60.3,
+          "wall_s_mm": 3.65,
+          "bore_derived_OD_minus_2s_mm": 53.0
+        },
+        {
+          "dn": 65,
+          "nominal_R": "2 1/2",
+          "overall_length_L_mm": 100,
+          "thread_length_each_end_l1_mm": 28,
+          "tube_OD_D_mm": 76.1,
+          "wall_s_mm": 3.65,
+          "bore_derived_OD_minus_2s_mm": 68.8
+        },
+        {
+          "dn": 80,
+          "nominal_R": "3",
+          "overall_length_L_mm": 120,
+          "thread_length_each_end_l1_mm": 35,
+          "tube_OD_D_mm": 88.9,
+          "wall_s_mm": 4.05,
+          "bore_derived_OD_minus_2s_mm": 80.8
+        },
+        {
+          "dn": 100,
+          "nominal_R": "4",
+          "overall_length_L_mm": 120,
+          "thread_length_each_end_l1_mm": 42,
+          "tube_OD_D_mm": 114.3,
+          "wall_s_mm": 4.0,
+          "bore_derived_OD_minus_2s_mm": 106.3
+        }
+      ],
+      "holds": [
+        "ISO 7-2 thread gauge and runout",
+        "welded tube product and pressure-temperature certification"
+      ]
+    },
+    "heco_welding_nipple": {
+      "manufacturer": "heco",
+      "url": "https://www.heco.de/en/stainless-steel/threaded-fittings/fittings/pn-16-20-iso-4144/nipples/welding-nipples/en-10241.html",
+      "catalogue_url": "https://www.heco.de/cms/fileadmin/user_upload/Catalogue_threaded_fittings_EN_03.25_web.pdf",
+      "product_standard": "EN 10241",
+      "thread_standard": "ISO 7-1 R tapered male at one end; plain tubular weld end at the other",
+      "materials": [
+        "EN 1.4307 (304L)",
+        "EN 1.4404 (316L)",
+        "EN 1.4571 (316Ti)"
+      ],
+      "dimensions": [
+        "DN",
+        "nominal_R",
+        "tube_OD_D_mm",
+        "wall_s_mm",
+        "overall_length_L_mm",
+        "thread_length_l1_mm",
+        "bore_derived_OD_minus_2s_mm"
+      ],
+      "records": [
+        {
+          "dn": 6,
+          "nominal_R": "1/8",
+          "tube_OD_D_mm": 10.2,
+          "wall_s_mm": 2.0,
+          "overall_length_L_mm": 30,
+          "thread_length_l1_mm": 8,
+          "bore_derived_OD_minus_2s_mm": 6.2
+        },
+        {
+          "dn": 8,
+          "nominal_R": "1/4",
+          "tube_OD_D_mm": 13.5,
+          "wall_s_mm": 2.35,
+          "overall_length_L_mm": 30,
+          "thread_length_l1_mm": 11,
+          "bore_derived_OD_minus_2s_mm": 8.8
+        },
+        {
+          "dn": 10,
+          "nominal_R": "3/8",
+          "tube_OD_D_mm": 17.2,
+          "wall_s_mm": 2.35,
+          "overall_length_L_mm": 30,
+          "thread_length_l1_mm": 12,
+          "bore_derived_OD_minus_2s_mm": 12.5
+        },
+        {
+          "dn": 15,
+          "nominal_R": "1/2",
+          "tube_OD_D_mm": 21.3,
+          "wall_s_mm": 2.65,
+          "overall_length_L_mm": 35,
+          "thread_length_l1_mm": 15,
+          "bore_derived_OD_minus_2s_mm": 16.0
+        },
+        {
+          "dn": 20,
+          "nominal_R": "3/4",
+          "tube_OD_D_mm": 26.9,
+          "wall_s_mm": 2.65,
+          "overall_length_L_mm": 40,
+          "thread_length_l1_mm": 17,
+          "bore_derived_OD_minus_2s_mm": 21.6
+        },
+        {
+          "dn": 25,
+          "nominal_R": "1",
+          "tube_OD_D_mm": 33.7,
+          "wall_s_mm": 3.25,
+          "overall_length_L_mm": 40,
+          "thread_length_l1_mm": 20,
+          "bore_derived_OD_minus_2s_mm": 27.2
+        },
+        {
+          "dn": 32,
+          "nominal_R": "1 1/4",
+          "tube_OD_D_mm": 42.4,
+          "wall_s_mm": 3.25,
+          "overall_length_L_mm": 50,
+          "thread_length_l1_mm": 22,
+          "bore_derived_OD_minus_2s_mm": 35.9
+        },
+        {
+          "dn": 40,
+          "nominal_R": "1 1/2",
+          "tube_OD_D_mm": 48.3,
+          "wall_s_mm": 3.25,
+          "overall_length_L_mm": 50,
+          "thread_length_l1_mm": 22,
+          "bore_derived_OD_minus_2s_mm": 41.8
+        },
+        {
+          "dn": 50,
+          "nominal_R": "2",
+          "tube_OD_D_mm": 60.3,
+          "wall_s_mm": 3.65,
+          "overall_length_L_mm": 50,
+          "thread_length_l1_mm": 26,
+          "bore_derived_OD_minus_2s_mm": 53.0
+        },
+        {
+          "dn": 65,
+          "nominal_R": "2 1/2",
+          "tube_OD_D_mm": 76.1,
+          "wall_s_mm": 3.65,
+          "overall_length_L_mm": 60,
+          "thread_length_l1_mm": 28,
+          "bore_derived_OD_minus_2s_mm": 68.8
+        },
+        {
+          "dn": 80,
+          "nominal_R": "3",
+          "tube_OD_D_mm": 88.9,
+          "wall_s_mm": 4.05,
+          "overall_length_L_mm": 65,
+          "thread_length_l1_mm": 35,
+          "bore_derived_OD_minus_2s_mm": 80.8
+        },
+        {
+          "dn": 100,
+          "nominal_R": "4",
+          "tube_OD_D_mm": 114.3,
+          "wall_s_mm": 4.0,
+          "overall_length_L_mm": 80,
+          "thread_length_l1_mm": 42,
+          "bore_derived_OD_minus_2s_mm": 106.3
+        }
+      ],
+      "holds": [
+        "thread gauge and runout",
+        "bevel/end preparation must be taken from the required weld procedure or product drawing",
+        "weld procedure qualification and pressure-temperature qualification"
+      ]
+    },
+    "heco_union_vf_ii_ff": {
+      "manufacturer": "heco",
+      "product": "VF.II flat-seat female x female union",
+      "product_url": "https://www.heco.de/en/stainless-steel/threaded-fittings/unions/flat-seat/pn-20-iso-4144/f-f.html",
+      "catalogue_url": "https://www.heco.de/cms/fileadmin/user_upload/Catalogue_threaded_fittings_EN_03.25_web.pdf",
+      "product_standard": "ISO 4144",
+      "material": "AISI 316 / EN 1.4408",
+      "seal": "PTFE",
+      "thread": "Parallel female G, ISO 228-1",
+      "pressure_temperature": [
+        {
+          "temperature_C": "-20 to 40",
+          "max_vibration_free_operating_pressure_bar": 20
+        },
+        {
+          "temperature_C": 100,
+          "max_vibration_free_operating_pressure_bar": 16
+        },
+        {
+          "temperature_C": 150,
+          "max_vibration_free_operating_pressure_bar": 15
+        },
+        {
+          "temperature_C": 200,
+          "max_vibration_free_operating_pressure_bar": 14
+        },
+        {
+          "temperature_C": 220,
+          "max_vibration_free_operating_pressure_bar": 13
+        }
+      ],
+      "dimensions": [
+        "DN",
+        "nominal_G",
+        "overall_length_L_mm",
+        "union_nut_across_flats_SW_mm"
+      ],
+      "records": [
+        {
+          "dn": 6,
+          "nominal_G": "1/8",
+          "overall_length_L_mm": 31,
+          "union_nut_across_flats_SW_mm": 24,
+          "official_step_url": "https://www.heco.de/webservice/downloads/3287219/file/heco_VF-018-0II-I.step",
+          "official_step_filename": "heco_VF-018-0II-I.step"
+        },
+        {
+          "dn": 8,
+          "nominal_G": "1/4",
+          "overall_length_L_mm": 34,
+          "union_nut_across_flats_SW_mm": 30,
+          "official_step_url": "https://www.heco.de/webservice/downloads/3287225/file/heco_VF-014-0II-I.step",
+          "official_step_filename": "heco_VF-014-0II-I.step"
+        },
+        {
+          "dn": 10,
+          "nominal_G": "3/8",
+          "overall_length_L_mm": 37,
+          "union_nut_across_flats_SW_mm": 35,
+          "official_step_url": "https://www.heco.de/webservice/downloads/3287228/file/heco_VF-038-0II-I.step",
+          "official_step_filename": "heco_VF-038-0II-I.step"
+        },
+        {
+          "dn": 15,
+          "nominal_G": "1/2",
+          "overall_length_L_mm": 40,
+          "union_nut_across_flats_SW_mm": 41,
+          "official_step_url": "https://www.heco.de/webservice/downloads/3150304/file/heco_VF-012-0II-I.step",
+          "official_step_filename": "heco_VF-012-0II-I.step"
+        },
+        {
+          "dn": 20,
+          "nominal_G": "3/4",
+          "overall_length_L_mm": 45,
+          "union_nut_across_flats_SW_mm": 50,
+          "official_step_url": "https://www.heco.de/webservice/downloads/3150309/file/heco_VF-034-0II-I.step",
+          "official_step_filename": "heco_VF-034-0II-I.step"
+        },
+        {
+          "dn": 25,
+          "nominal_G": "1",
+          "overall_length_L_mm": 50,
+          "union_nut_across_flats_SW_mm": 55,
+          "official_step_url": "https://www.heco.de/webservice/downloads/3742755/file/heco_VF-100-0II-I.step",
+          "official_step_filename": "heco_VF-100-0II-I.step"
+        },
+        {
+          "dn": 32,
+          "nominal_G": "1 1/4",
+          "overall_length_L_mm": 54,
+          "union_nut_across_flats_SW_mm": 65,
+          "official_step_url": "https://www.heco.de/webservice/downloads/3150319/file/heco_VF-114-0II-I.step",
+          "official_step_filename": "heco_VF-114-0II-I.step"
+        },
+        {
+          "dn": 40,
+          "nominal_G": "1 1/2",
+          "overall_length_L_mm": 58,
+          "union_nut_across_flats_SW_mm": 72,
+          "official_step_url": "https://www.heco.de/webservice/downloads/3150322/file/heco_VF-112-0II-I.step",
+          "official_step_filename": "heco_VF-112-0II-I.step"
+        },
+        {
+          "dn": 50,
+          "nominal_G": "2",
+          "overall_length_L_mm": 65,
+          "union_nut_across_flats_SW_mm": 88,
+          "official_step_url": "https://www.heco.de/webservice/downloads/3737867/file/heco_VF-200-0II-I.step",
+          "official_step_filename": "heco_VF-200-0II-I.step"
+        },
+        {
+          "dn": 65,
+          "nominal_G": "2 1/2",
+          "overall_length_L_mm": 75,
+          "union_nut_across_flats_SW_mm": 110,
+          "official_step_url": "https://www.heco.de/webservice/downloads/3150327/file/heco_VF-212-0II-I.step",
+          "official_step_filename": "heco_VF-212-0II-I.step"
+        },
+        {
+          "dn": 80,
+          "nominal_G": "3",
+          "overall_length_L_mm": 83,
+          "union_nut_across_flats_SW_mm": 122,
+          "official_step_url": "https://www.heco.de/webservice/downloads/3150331/file/heco_VF-300-0II-I.step",
+          "official_step_filename": "heco_VF-300-0II-I.step"
+        },
+        {
+          "dn": 100,
+          "nominal_G": "4",
+          "overall_length_L_mm": 110,
+          "union_nut_across_flats_SW_mm": 150,
+          "official_step_url": "https://www.heco.de/webservice/downloads/3150333/file/heco_VF-400-0II-I.step",
+          "official_step_filename": "heco_VF-400-0II-I.step"
+        }
+      ],
+      "assembly_note": "HECO says use only as a complete matched unit; thread tolerances limit interchangeability. The individual manufacturer STEP files are cached/imported directly, not reconstructed.",
+      "cad_status": "Official STEP links recorded. Files were not downloadable in this build environment; the included download script retrieves and validates them on the user's CadQuery-enabled machine.",
+      "holds": [
+        "verify downloaded STEP against current selected product code",
+        "confirm complete-unit application and seal compatibility",
+        "observe pressure-temperature table and vibration-free limitation"
+      ]
+    }
+  }
+}

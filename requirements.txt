@@ -1,0 +1,10 @@
+# Versions to be pinned after a successful online install + test run on Windows.
+cadquery>=2.4
+PySide6
+vtk>=9.3
+numpy
+scipy
+pytest
+
+reportlab>=4
+ezdxf>=1.3

@@ -1,0 +1,11 @@
+{
+  "source": "Manufacturer dimension drawings supplied by the user. Matched to STEP files by file-name fragment. Values in mm.",
+  "pumps": {
+    "K_50-800T": {"type":"horizontal end-suction, flanged","suction":{"dn":80,"od":200,"pcd":160,"holes":"4xD18"},"delivery":{"dn":65,"od":185,"pcd":145,"holes":"4xD18"},"note":"delivery radial, top; suction axial"},
+    "K_40-200T": {"type":"horizontal end-suction, threaded","suction":{"dn":50,"thread":"G 2"},"delivery":{"dn":32,"thread":"G 1 1/4"},"note":"drawing says delivery 1 1/4\" G but the STEP bore measures ~G 1 1/2 - verify"},
+    "NKV_32-8-2": {"type":"vertical multistage, in-line opposed flanges","suction":{"dn":65,"od":185,"pcd":145,"holes":"4xD19 PN16 / 8xD19 PN25-40"},"delivery":{"dn":65,"od":185,"pcd":145,"holes":"4xD19 PN16 / 8xD19 PN25-40"},"height":1785,"port_height":105,"note":"both ports DN65: suction/delivery must be confirmed by the user"},
+    "NKV_32-13": {"type":"vertical multistage, in-line opposed flanges","suction":{"dn":65,"od":185,"pcd":145,"holes":"4xD19 / 8xD19"},"delivery":{"dn":65,"od":185,"pcd":145,"holes":"4xD19 / 8xD19"},"height":2321,"port_height":105,"note":"both ports DN65: suction/delivery must be confirmed by the user"},
+    "NKV_32-5": {"type":"vertical multistage, in-line opposed flanges","suction":{"dn":65,"od":185,"pcd":145,"holes":"4xD19 / 8xD19"},"delivery":{"dn":65,"od":185,"pcd":145,"holes":"4xD19 / 8xD19"},"height":1495,"port_height":105,"note":"both ports DN65: suction/delivery must be confirmed by the user"},
+    "NKP-G_80-160": {"type":"horizontal end-suction enbloc, flanged","suction":{"dn":100,"od":220,"pcd":180,"holes":"8xD18"},"delivery":{"dn":80,"od":200,"pcd":160,"holes":"8xD18"},"note":"STEP has NO bolt holes on the DN100 suction flange; file is surface-only; Y-up"}
+  }
+}

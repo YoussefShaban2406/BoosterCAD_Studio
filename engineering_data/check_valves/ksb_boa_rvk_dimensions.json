@@ -1,0 +1,56 @@
+{
+  "manufacturer": "KSB",
+  "product": "BOA-RVK wafer-type lift check valve",
+  "document": "KSB Type Series Booklet BOA-RVK, 7119.1/16-EN, 09/08/2019",
+  "source_url": "https://marcomplet.cz/docs/KSB/ksb_BOA-RVK_en.pdf",
+  "official_product_url": "https://www.ksb.com/en-eg/lc/products/valve/lift-check-valve/boa-rvk/B11A",
+  "dimensions_unit": "mm",
+  "dimensions_scope": "Published external body / face-to-face dimensions and weight. Section drawing identifies internals, but does not dimension every internal feature, spring, seat, guide, body-wall or manufacturing tolerance. These records do not authorize fabrication CAD.",
+  "common": {
+    "pressure_classes": ["PN6", "PN6/10/16"],
+    "face_to_face_standard": "EN 558 series 49",
+    "installation": "between flanges; DIN EN 1092-1/-2 PN6-16, ANSI B16.1 class 25/125, BS 4504 PN16",
+    "minimum_temperature_C": -20,
+    "maximum_temperature_C": 250
+  },
+  "parts": [
+    {"part_no": 100, "name": "Body", "sizes": "DN15-DN100", "material": "CuZn40Pb2", "material_no": "2.0402"},
+    {"part_no": 198, "name": "Plate", "sizes": "DN15-DN100", "material_options": ["PPO-GFK plastics", "stainless steel 1.4301"]},
+    {"part_no": 563, "name": "Guide pin", "sizes": "DN15-DN100", "material": "A2 stainless steel"},
+    {"part_no": 732, "name": "Holder", "sizes": "DN15-DN100", "material": "stainless steel 1.4301"},
+    {"part_no": 950, "name": "Spring", "sizes": "DN15-DN200", "material": "stainless steel 1.4571"},
+    {"part_no": 100, "name": "Body", "sizes": "DN125-DN200", "material": "EN-GJL-250", "material_no": "5.1301"},
+    {"part_no": 350, "name": "Valve disc", "sizes": "DN125-DN200", "material": "EN-GJL-250; with O-ring on some PN6 variants"},
+    {"part_no": 411, "name": "Joint ring", "sizes": "DN125-DN200", "material": "EPDM (specified variant)"}
+  ],
+  "dimensions": [
+    {"pn": "PN6/10/16", "dn": 15, "L": 16, "D1": 43, "D2": 51, "D3": null, "do": 15, "d1": 28, "weight_kg": 0.2},
+    {"pn": "PN6/10/16", "dn": 20, "L": 19, "D1": 53, "D2": 61, "D3": null, "do": 20, "d1": 33, "weight_kg": 0.3},
+    {"pn": "PN6/10/16", "dn": 25, "L": 22, "D1": 64, "D2": 71, "D3": null, "do": 25, "d1": 41.5, "weight_kg": 0.3},
+    {"pn": "PN6/10/16", "dn": 32, "L": 28, "D1": 76, "D2": 82, "D3": null, "do": 32, "d1": 51.5, "weight_kg": 0.5},
+    {"pn": "PN6/10/16", "dn": 40, "L": 31.5, "D1": 86, "D2": 92, "D3": null, "do": 40, "d1": 58.5, "weight_kg": 0.7},
+    {"pn": "PN6/10/16", "dn": 50, "L": 40, "D1": 96, "D2": 108, "D3": null, "do": 48.5, "d1": 71.5, "weight_kg": 0.9},
+    {"pn": "PN6/10/16", "dn": 65, "L": 46, "D1": 116, "D2": 127, "D3": null, "do": 63, "d1": 90, "weight_kg": 1.2},
+    {"pn": "PN6/10/16", "dn": 80, "L": 50, "D1": 132, "D2": 142, "D3": null, "do": 77, "d1": 100, "weight_kg": 2.0},
+    {"pn": "PN6/10/16", "dn": 100, "L": 60, "D1": 152, "D2": 162, "D3": null, "do": 96, "d1": 126, "weight_kg": 2.8},
+    {"pn": "PN6/10/16", "dn": 125, "L": 90, "D1": 184, "D2": 192, "D3": 210, "do": 118, "d1": 148, "weight_kg": 10},
+    {"pn": "PN6/10/16", "dn": 150, "L": 106, "D1": 209, "D2": 218, "D3": 250, "do": 138, "d1": 176, "weight_kg": 13},
+    {"pn": "PN6/10/16", "dn": 200, "L": 140, "D1": 263, "D2": 273, "D3": 273, "do": 188, "d1": 230, "weight_kg": 22}
+  ],
+  "dimension_notes": {
+    "D1": "Centring diameter for PN6",
+    "D2": "Centring diameter for PN16",
+    "D3": "Outer diameter dimension shown only on DN125-DN200 versions",
+    "do": "Lower internal opening diameter as labelled in KSB GA section",
+    "d1": "Upper/internal diameter as labelled in KSB GA section",
+    "L": "Face-to-face length"
+  },
+  "release_status": "DRAFT_COORDINATION_BUILDER (src/boostercad/components/ksb_boa_rvk.py, 2026-12-12); the blockers below still apply to fabrication CAD",
+  "blockers": [
+    "The public section drawing does not fully dimension the body section and all internal geometry.",
+    "Spring free length, wire diameter, mean coil diameter, spring rate, preload and end treatment are not fully specified.",
+    "Plate/disc profile, travel, seat geometry, guide clearances and internal stop dimensions are incomplete.",
+    "Production tolerances, finish, material certificates and inspection requirements are not supplied as a complete manufacturing package.",
+    "A manufacturer-issued STEP model or complete dimensioned GA/section/BOM is required before a fabrication builder is released."
+  ]
+}

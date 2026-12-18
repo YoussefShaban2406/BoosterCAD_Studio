@@ -1,0 +1,127 @@
+{
+ "verification_status": "VERIFIED",
+ "sources": [
+  "flexiblehoses.ch 'Baulaengen nach DIN 3202' (bau-din.pdf): F1, F4, F5, K1, K3 columns DN15-DN700",
+  "Comeval/MAW Y-strainers data sheet p.8 (F1, F4, F5, wafer K3) via armngroup.com",
+  "robineti-proces.ro STAS flanse (F1, F4, F5 DN50-600)",
+  "Habonim FTF sheet (F1, F4, F5 DN15-25)",
+  "Fergo: ball valve F4 = EN 558-1 series 14; F1 = series 1"
+ ],
+ "series": {
+  "F1": {
+   "en558": "basic series 1",
+   "use": "flanged globe/strainer/swing check; long ball valve",
+   "L": {
+    "15": 130,
+    "20": 150,
+    "25": 160,
+    "32": 180,
+    "40": 200,
+    "50": 230,
+    "65": 290,
+    "80": 310,
+    "100": 350,
+    "125": 400,
+    "150": 480,
+    "200": 600,
+    "250": 730,
+    "300": 850,
+    "350": 980,
+    "400": 1100,
+    "450": 1200,
+    "500": 1250,
+    "600": 1450
+   }
+  },
+  "F4": {
+   "en558": "basic series 14",
+   "use": "flanged short ball valve, gate valve",
+   "L": {
+    "15": 115,
+    "20": 120,
+    "25": 125,
+    "32": 130,
+    "40": 140,
+    "50": 150,
+    "65": 170,
+    "80": 180,
+    "100": 190,
+    "125": 200,
+    "150": 210,
+    "200": 230,
+    "250": 250,
+    "300": 270,
+    "350": 290,
+    "400": 310,
+    "450": 330,
+    "500": 350,
+    "600": 390
+   }
+  },
+  "F5": {
+   "en558": "basic series 15",
+   "use": "flanged long gate/ball valve",
+   "L": {
+    "25": 120,
+    "32": 140,
+    "40": 240,
+    "50": 250,
+    "65": 270,
+    "80": 280,
+    "100": 300,
+    "125": 325,
+    "150": 350,
+    "200": 400,
+    "250": 450,
+    "300": 500,
+    "350": 550,
+    "400": 600,
+    "450": 650,
+    "500": 700,
+    "600": 800
+   }
+  },
+  "K1": {
+   "en558": "basic series 20 (wafer butterfly)",
+   "use": "wafer butterfly valve",
+   "L": {
+    "40": 33,
+    "50": 43,
+    "65": 46,
+    "80": 46,
+    "100": 52,
+    "125": 56,
+    "150": 56,
+    "200": 60,
+    "250": 68,
+    "300": 78,
+    "350": 78,
+    "400": 102,
+    "450": 114,
+    "500": 127,
+    "600": 154
+   }
+  },
+  "K3": {
+   "en558": "wafer check valve (DIN 3202 K3)",
+   "use": "wafer dual-plate non-return valve",
+   "L": {
+    "40": 33,
+    "50": 43,
+    "65": 46,
+    "80": 64,
+    "100": 64,
+    "125": 70,
+    "150": 76,
+    "200": 89,
+    "250": 114,
+    "350": 127,
+    "400": 140,
+    "450": 152,
+    "500": 152,
+    "600": 178
+   }
+  }
+ },
+ "note": "K3 has no DN300 value in the sources (refused, not guessed)."
+}

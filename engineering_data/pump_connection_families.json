@@ -1,0 +1,1193 @@
+{
+  "schema_version": 3,
+  "purpose": "Curated, source-linked family and example database for pump port recognition. Not an exhaustive worldwide all-model database. Manufacturer model/type-specific GA drawings override all family-level examples.",
+  "automatic_inference_policy": {
+    "suction_delivery_role": "never infer from diameter or axis direction alone; use manufacturer flow diagram, casing geometry with validated rule, or user confirmation",
+    "thread": "never infer from smooth cylindrical bore diameter; require manufacturer model/type code, drawing, explicit helical-thread evidence, or user confirmation",
+    "nominal_size": "never infer DN/NPS from bore diameter alone",
+    "connection_family": "family-level options are hints only; model suffix/options must be confirmed",
+    "missing_geometry": "offer manual face pick and typed definition; retain GEOMETRY_ONLY status until confirmation",
+    "non_flanged_smooth_bore": "store measured centre/axis/ID/OD/wall as geometry-only; plain, threaded, grooved or sanitary form requires drawing or user confirmation",
+    "auxiliary_port_filter": "separate gauge, vent, drain, flush, seal and casing taps from main hydraulic ports using manufacturer drawings/size context; never auto-assign as suction/delivery",
+    "submersible_and_turbine": "do not require two external pipe nozzles; suction may be an impeller/bowl opening and discharge may be the only external pipe interface",
+    "adapter_generation": "port definition can be recorded independently of adapter support; planner must reject unsupported mating types rather than substitute a flange"
+  },
+  "families": [
+    {
+      "manufacturer": "EBARA",
+      "family": "EVMS / EVMSL / EVMSG",
+      "pump_type": [
+        "vertical_multistage",
+        "inline"
+      ],
+      "published_connection_options": [
+        "oval_flange",
+        "DIN_round_flange",
+        "loose_round_flange",
+        "Victaulic_grooved",
+        "sanitary_clamp"
+      ],
+      "published_examples": [
+        {
+          "models": "EVMS 1/3/5",
+          "connection": "oval flange",
+          "nominal_size": "G1",
+          "pressure_limit": "PN16",
+          "source_status": "manufacturer_catalogue_reference"
+        },
+        {
+          "models": "EVMS 10",
+          "connection": "oval flange",
+          "nominal_size": "G1 1/2",
+          "pressure_limit": "PN16",
+          "source_status": "manufacturer_catalogue_reference"
+        },
+        {
+          "models": "EVMS 15/20",
+          "connection": "oval flange",
+          "nominal_size": "G2",
+          "pressure_limit": "PN16",
+          "source_status": "manufacturer_catalogue_reference"
+        },
+        {
+          "models": "EVMS 1/3/5",
+          "connection": "Victaulic",
+          "nominal_size": "DN32",
+          "pressure_limit": "PN25",
+          "source_status": "manufacturer_catalogue_reference"
+        },
+        {
+          "models": "EVMS 10/15/20",
+          "connection": "Victaulic",
+          "nominal_size": "DN50",
+          "pressure_limit": "PN25",
+          "source_status": "manufacturer_catalogue_reference"
+        },
+        {
+          "models": "EVMS 1/3/5",
+          "connection": "clamp",
+          "nominal_size": "DN32",
+          "pressure_limit": "PN25",
+          "source_status": "manufacturer_catalogue_reference"
+        },
+        {
+          "models": "EVMS 10/15/20",
+          "connection": "clamp",
+          "nominal_size": "DN50",
+          "pressure_limit": "PN25",
+          "source_status": "manufacturer_catalogue_reference"
+        },
+        {
+          "models": "EVMS 1/3",
+          "end_form": "oval flange",
+          "connection": "G1",
+          "pressure_class": "PN16",
+          "dimensions": {
+            "L_mm": 160,
+            "B1_mm": 100,
+            "B2_mm": 180,
+            "H_mm": 50
+          },
+          "source_status": "manufacturer_catalogue"
+        },
+        {
+          "models": "EVMS 5",
+          "end_form": "oval flange",
+          "connection": "G1 1/4",
+          "pressure_class": "PN16",
+          "dimensions": {
+            "L_mm": 160,
+            "B1_mm": 100,
+            "B2_mm": 180,
+            "H_mm": 50
+          },
+          "source_status": "manufacturer_catalogue"
+        },
+        {
+          "models": "EVMS 10",
+          "end_form": "oval flange",
+          "connection": "G1 1/2",
+          "pressure_class": "PN16",
+          "dimensions": {
+            "L_mm": 200,
+            "B1_mm": 130,
+            "B2_mm": 215,
+            "H_mm": 80
+          },
+          "source_status": "manufacturer_catalogue"
+        },
+        {
+          "models": "EVMS 15/20",
+          "end_form": "oval flange",
+          "connection": "G2",
+          "pressure_class": "PN16",
+          "dimensions": {
+            "L_mm": 200,
+            "B1_mm": 130,
+            "B2_mm": 215,
+            "H_mm": 90
+          },
+          "source_status": "manufacturer_catalogue"
+        },
+        {
+          "models": "EVMS 1/3",
+          "end_form": "round flange",
+          "connection": "DN25",
+          "pressure_class": "PN25",
+          "dimensions": {
+            "L_mm": 250,
+            "B1_mm": 100,
+            "B2_mm": 180,
+            "H_mm": 75
+          },
+          "source_status": "manufacturer_catalogue"
+        },
+        {
+          "models": "EVMS 5",
+          "end_form": "round flange",
+          "connection": "DN32",
+          "pressure_class": "PN25",
+          "dimensions": {
+            "L_mm": 250,
+            "B1_mm": 100,
+            "B2_mm": 180,
+            "H_mm": 75
+          },
+          "source_status": "manufacturer_catalogue"
+        },
+        {
+          "models": "EVMS 10",
+          "end_form": "round flange",
+          "connection": "DN40",
+          "pressure_class": "PN25",
+          "dimensions": {
+            "L_mm": 280,
+            "B1_mm": 130,
+            "B2_mm": 215,
+            "H_mm": 80
+          },
+          "source_status": "manufacturer_catalogue"
+        },
+        {
+          "models": "EVMS 15/20",
+          "end_form": "round flange",
+          "connection": "DN50",
+          "pressure_class": "PN25",
+          "dimensions": {
+            "L_mm": 300,
+            "B1_mm": 130,
+            "B2_mm": 215,
+            "H_mm": 90
+          },
+          "source_status": "manufacturer_catalogue"
+        }
+      ],
+      "detection_cues": [
+        "oval flange may have two mounting holes rather than a circular bolt pattern",
+        "Victaulic has groove geometry",
+        "clamp uses ferrule/raised lip and clamp land"
+      ],
+      "source_urls": [
+        "https://ebara.com/global-en/products/EVMS/",
+        "https://ebara.com/global/emi/pdf/standard-pumps-building/Catalogue_EVMS-Product.pdf"
+      ],
+      "source_note": "Published technical tables and drawings contain distinct connection variants; do not convert oval flange to a round EN flange.",
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "Lowara / Xylem",
+      "family": "e-SV",
+      "pump_type": [
+        "vertical_multistage",
+        "inline"
+      ],
+      "published_connection_options": [
+        "round_PN25_flange",
+        "oval_PN16_flange",
+        "Victaulic",
+        "DIN_32676_clamp",
+        "DIN_11851_threaded"
+      ],
+      "detection_cues": [
+        "type-key connection code required",
+        "vertical stacked stage casing",
+        "opposed inline suction/discharge"
+      ],
+      "source_urls": [
+        "https://www.xylem.com/siteassets/brand/lowara/resources/manual/001076091_c_12_2021_esv-ht.pdf",
+        "https://www.xylem.com/siteassets/brand/lowara/resources/technical-brochure/191002071_m_01-2024_esv-50hz_en.pdf"
+      ],
+      "source_note": "Use the complete type code and model size. The connection suffix changes the physical end form; connection codes are not interchangeable.",
+      "type_key_codes": {
+        "F": "AISI 304 round flanges PN25",
+        "T": "AISI 304 oval flanges PN16",
+        "R": "AISI 304 round flanges PN25; discharge port above suction",
+        "N": "AISI 316 round flanges PN25",
+        "V": "AISI 316 Victaulic couplings PN25",
+        "P": "AISI 316 Victaulic couplings PN40",
+        "C": "AISI 316 DIN 32676 clamp couplings PN25",
+        "K": "AISI 316 DIN 11851 threaded couplings PN25"
+      },
+      "published_examples": [
+        {
+          "models": "1/3/5SV C",
+          "connection": "DIN 32676 clamp coupling",
+          "sleeve_dimension_D6_mm": 35,
+          "threaded_sleeve_option": "Rp 1 1/4",
+          "source_status": "manufacturer_technical_brochure"
+        },
+        {
+          "models": "10/15/22SV C",
+          "connection": "DIN 32676 clamp coupling",
+          "sleeve_dimension_D6_mm": 53,
+          "threaded_sleeve_option": "Rp 2",
+          "source_status": "manufacturer_technical_brochure"
+        },
+        {
+          "models": "1/3/5SV V",
+          "connection": "Victaulic weld-on sleeve",
+          "nominal_size": "DN32",
+          "pipe_od_mm": 42.2,
+          "source_status": "manufacturer_technical_brochure"
+        },
+        {
+          "models": "10/15/22SV V",
+          "connection": "Victaulic weld-on sleeve",
+          "nominal_size": "DN50",
+          "pipe_od_mm": 60.3,
+          "source_status": "manufacturer_technical_brochure"
+        }
+      ],
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "Wilo",
+      "family": "Helix V / Helix VE",
+      "pump_type": [
+        "vertical_multistage",
+        "inline"
+      ],
+      "published_connection_options": [
+        "threaded_G",
+        "PN16_flange",
+        "PN25_flange"
+      ],
+      "published_examples": [
+        {
+          "model": "Helix V 202-1/16/E/S/400-50",
+          "suction": "G 1",
+          "delivery": "G 1",
+          "max_operating_pressure_bar": 16,
+          "pump_flange_dimensions": {
+            "D_mm": 47,
+            "k_mm": 75,
+            "holes": 2,
+            "hole_diameter_mm": 11
+          },
+          "source_status": "official_product_dimension_page"
+        },
+        {
+          "model": "Helix V 214-1/16/E/S/400-50",
+          "suction": "G 1",
+          "delivery": "G 1",
+          "max_operating_pressure_bar": 16,
+          "source_status": "official_product_dimension_page"
+        },
+        {
+          "model": "Helix V 2/V4 PN25 variant",
+          "suction": "DN25",
+          "delivery": "DN25",
+          "flange": {
+            "holes": 4,
+            "hole_diameter_mm": 14,
+            "pcd_mm": 85,
+            "od_mm": 115
+          },
+          "source_status": "official_product_dimension_page"
+        }
+      ],
+      "detection_cues": [
+        "opposed inline axial ports",
+        "type variant/pressure class distinguishes threaded and flanged forms"
+      ],
+      "source_urls": [
+        "https://wilo.com/eg/en/Products-and-expertise/en/products/helix-v_id586/4201337",
+        "https://wilo.com/id/en/Products-and-expertise/en/products/helix-v_id586/4201360"
+      ],
+      "source_note": "Official model-specific pages publish different thread and flange variants.",
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "Lowara / Xylem",
+      "family": "e-NSC",
+      "pump_type": [
+        "horizontal_end_suction",
+        "process_centrifugal"
+      ],
+      "published_connection_options": [
+        "EN1092_2_PN16",
+        "ASME_B16_5_Class150_RF"
+      ],
+      "published_examples": [
+        {
+          "nominal_size": "DN250",
+          "connection": "EN1092-2 PN16",
+          "flange_OD_mm": 405,
+          "pcd_mm": 355,
+          "holes": 12,
+          "hole_diameter_mm": 28,
+          "source_status": "catalogue_table_reference"
+        },
+        {
+          "nominal_size": "DN300",
+          "connection": "EN1092-2 PN16",
+          "flange_OD_mm": 485,
+          "pcd_mm": 410,
+          "holes": 12,
+          "hole_diameter_mm": 28,
+          "source_status": "catalogue_table_reference"
+        },
+        {
+          "nominal_size": "NPS10",
+          "connection": "ASME B16.5 Class150",
+          "flange_OD_mm": 405,
+          "pcd_mm": 362,
+          "holes": 12,
+          "hole_diameter_mm": 26,
+          "source_status": "catalogue_table_reference"
+        },
+        {
+          "nominal_size": "NPS12",
+          "connection": "ASME B16.5 Class150",
+          "flange_OD_mm": 485,
+          "pcd_mm": 432,
+          "holes": 12,
+          "hole_diameter_mm": 26,
+          "source_status": "catalogue_table_reference"
+        }
+      ],
+      "auxiliary_ports": [
+        "pressure gauge connection",
+        "drain",
+        "filling connection"
+      ],
+      "detection_cues": [
+        "end-suction casing with axial suction and radial/top discharge",
+        "auxiliary threaded taps must be classified separately from main suction and discharge"
+      ],
+      "source_urls": [
+        "https://www.xylem.com/siteassets/brand/lowara/resources/technical-brochure/lowara-e-nsc-katalog-de.pdf"
+      ],
+      "source_note": "The catalogue contains both EN1092-2 PN16 and ASME B16.5 Class150 patterns plus independent auxiliary taps. The examples are not interchangeable.",
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "Wilo",
+      "family": "CronoBloc BL / BL-E",
+      "pump_type": [
+        "horizontal_end_suction",
+        "close_coupled_monobloc"
+      ],
+      "published_connection_options": [
+        "EN733_flanged_suction_and_delivery"
+      ],
+      "published_size_ranges": {
+        "suction_DN": [
+          50,
+          200
+        ],
+        "delivery_DN": [
+          32,
+          150
+        ]
+      },
+      "detection_cues": [
+        "axial end suction",
+        "radial discharge on pump casing",
+        "monobloc motor directly coupled"
+      ],
+      "source_urls": [
+        "https://wilo.com/my/en/Products-and-expertise/en/products/cronobloc-bl-e_id219",
+        "https://wilo.com/eg/en/Products-and-expertise/en/products/cronobloc-bl-e_id219/2222437",
+        "https://wilo.com/eg/en/Products-and-expertise/en/products/cronobloc-bl-e_id219/2234167"
+      ],
+      "source_note": "Family size ranges are published as product-family ranges; each model's GA drawing controls actual DN and orientation.",
+      "published_examples": [
+        {
+          "model": "CronoBloc BL-E32/105-2.2/2-R1-S1",
+          "suction": "DN50",
+          "delivery": "DN32",
+          "pressure_class": "PN16",
+          "source_status": "official_product_page"
+        },
+        {
+          "model": "CronoBloc BL-E40/85-1.5/2-R1-S1",
+          "suction": "DN65",
+          "delivery": "DN40",
+          "pressure_class": "PN16",
+          "source_status": "official_product_page"
+        }
+      ],
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "Goulds Water Technology / ITT",
+      "family": "3196 ANSI process pump",
+      "pump_type": [
+        "horizontal_end_suction",
+        "back_pull_out_process"
+      ],
+      "published_connection_options": [
+        "ANSI_process_flange"
+      ],
+      "auxiliary_ports": [
+        "casing_drain",
+        "discharge_pressure_gauge_tap",
+        "suction_pressure_gauge_tap",
+        "flush_or_seal_ports"
+      ],
+      "detection_cues": [
+        "end suction and top/side discharge depend on casing configuration",
+        "auxiliary threaded tappings are much smaller and must not be mistaken for main nozzles"
+      ],
+      "source_urls": [
+        "https://www.gouldspumps.com/"
+      ],
+      "source_note": "Manufacturer literature includes casing tapped-opening drawings; model/size specific drawings must be used.",
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "General pump families (not a specific product range)",
+      "family": "Submersible sewage / drainage pumps",
+      "pump_type": [
+        "submersible",
+        "sewage",
+        "drainage"
+      ],
+      "published_connection_options": [
+        "threaded_discharge",
+        "flanged_discharge",
+        "quick_coupling_rail",
+        "hose_or_pipe_adapter"
+      ],
+      "detection_cues": [
+        "commonly one principal discharge port; suction is at impeller inlet and may not be a pipe nozzle",
+        "rail coupling interface is a proprietary mating interface, not a standard flange"
+      ],
+      "source_urls": [
+        "https://www.grundfos.com/"
+      ],
+      "source_note": "Family-level guidance only. A submersible pump may not have two externally accessible suction/discharge nozzles.",
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "Grundfos",
+      "family": "CM / CME",
+      "pump_type": [
+        "horizontal_multistage_end_suction",
+        "close_coupled_centrifugal"
+      ],
+      "published_connection_options": [
+        "ISO_7-1_Rp_thread",
+        "NPT_thread",
+        "flanged_variant",
+        "Victaulic_grooved",
+        "clamp_variant"
+      ],
+      "published_examples": [],
+      "detection_cues": [
+        "two main casing ports may be threaded or supplied with a specified adapter/connection kit",
+        "auxiliary gauge/vent/drain connections are smaller and must not be mistaken for main ports",
+        "port roles require manufacturer flow arrows or GA/section drawing"
+      ],
+      "role_cue": "Use the model-specific suction and discharge drawing. Two geometric openings do not establish flow roles by themselves.",
+      "source_urls": [
+        "https://product-selection.grundfos.com/",
+        "https://www.grundfos.com/"
+      ],
+      "source_note": "Family-level variants only. The connection code and regional model variant must be checked before assigning Rp, NPT or flange geometry.",
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "Grundfos",
+      "family": "CR / CRI / CRN",
+      "pump_type": [
+        "vertical_multistage_inline"
+      ],
+      "published_connection_options": [
+        "threaded_oval_flange_Rp",
+        "NPT",
+        "DIN_flange",
+        "EN1092_flange",
+        "ANSI_flange",
+        "JIS_flange",
+        "Victaulic_PJE",
+        "FlexiClamp",
+        "TriClamp"
+      ],
+      "type_key_codes": {
+        "A": "oval flange / Rp connection",
+        "B": "NPT connection",
+        "CA": "FlexiClamp",
+        "CX": "TriClamp",
+        "F": "DIN flange",
+        "FC": "DIN 11853-2 collar flange",
+        "FE": "EN 1092-1 type E flange",
+        "G": "ANSI flange",
+        "J": "JIS flange",
+        "P": "PJE / Victaulic coupling",
+        "X": "special version"
+      },
+      "detection_cues": [
+        "opposed inline ports on stage casing",
+        "connection code in product code is essential",
+        "oval flange has two mounting features, not a round PCD"
+      ],
+      "role_cue": "Use model GA and flow arrow. Inline geometry alone does not distinguish suction from discharge.",
+      "source_urls": [
+        "https://product-selection.grundfos.com/",
+        "https://www.grundfos.com/products/find-product/cr"
+      ],
+      "source_note": "Connection code is part of the exact model/type key. A type family match alone is not sufficient to select an end connection or pressure class.",
+      "published_examples": [
+        {
+          "type_code": "A",
+          "end_form": "oval flange / Rp connection",
+          "source_status": "manufacturer_type_key"
+        },
+        {
+          "type_code": "B",
+          "end_form": "NPT threaded connection",
+          "source_status": "manufacturer_type_key"
+        },
+        {
+          "type_code": "CA",
+          "end_form": "FlexiClamp",
+          "source_status": "manufacturer_type_key"
+        },
+        {
+          "type_code": "CX",
+          "end_form": "TriClamp",
+          "source_status": "manufacturer_type_key"
+        },
+        {
+          "type_code": "F",
+          "end_form": "DIN flange",
+          "source_status": "manufacturer_type_key"
+        },
+        {
+          "type_code": "FC",
+          "end_form": "DIN 11853-2 collar flange",
+          "source_status": "manufacturer_type_key"
+        },
+        {
+          "type_code": "FE",
+          "end_form": "EN 1092-1 flange",
+          "source_status": "manufacturer_type_key"
+        },
+        {
+          "type_code": "G",
+          "end_form": "ANSI flange",
+          "source_status": "manufacturer_type_key"
+        },
+        {
+          "type_code": "J",
+          "end_form": "JIS flange",
+          "source_status": "manufacturer_type_key"
+        },
+        {
+          "type_code": "P",
+          "end_form": "PJE / Victaulic coupling",
+          "source_status": "manufacturer_type_key"
+        },
+        {
+          "type_code": "X",
+          "end_form": "special connection",
+          "source_status": "manufacturer_type_key"
+        }
+      ],
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "Alfa Laval",
+      "family": "LKH / LKHP / LKH Multistage",
+      "pump_type": [
+        "sanitary_horizontal_centrifugal",
+        "multistage_sanitary_centrifugal"
+      ],
+      "published_connection_options": [
+        "SMS_union",
+        "DIN_union",
+        "ISO_union",
+        "ASME_flange",
+        "BS_flange",
+        "DS_connection",
+        "bevel_seat",
+        "DC",
+        "H_Line",
+        "TriClamp",
+        "I_Line",
+        "NPT_thread"
+      ],
+      "published_examples": [
+        {
+          "model": "LKH 5",
+          "suction": "DN50 / 2 in",
+          "delivery": "DN40 / 1.5 in"
+        },
+        {
+          "model": "LKH 10",
+          "suction": "DN65 / 2.5 in",
+          "delivery": "DN50 / 2 in"
+        },
+        {
+          "model": "LKH 15",
+          "suction": "DN100 / 4 in",
+          "delivery": "DN80 / 3 in"
+        },
+        {
+          "model": "LKH 25",
+          "suction": "DN80 / 3 in",
+          "delivery": "DN65 / 2.5 in"
+        },
+        {
+          "model": "LKH 60",
+          "suction": "DN100 / 4 in",
+          "delivery": "DN100 / 4 in"
+        },
+        {
+          "model": "LKH 85/90",
+          "suction": "DN150 / 6 in",
+          "delivery": "DN150 / 6 in"
+        },
+        {
+          "model": "LKH Multistage 112/113/114",
+          "suction": "DN50 / 2 in",
+          "delivery": "DN40 / 1.5 in"
+        },
+        {
+          "model": "LKH Multistage 122/123/124",
+          "suction": "DN80 / 3 in",
+          "delivery": "DN65 / 2.5 in"
+        }
+      ],
+      "detection_cues": [
+        "sanitary male/female unions and clamp ferrules are not flange bolt circles",
+        "inlet and outlet sizes differ by model; preserve separate sizes",
+        "connection suffix in type code selects standard and gender"
+      ],
+      "role_cue": "Manufacturer handbook publishes separate inlet and outlet sizes by model. Use exact model table, not body geometry ranking alone.",
+      "source_urls": [
+        "https://www.alfalaval.com/globalassets/documents/pump_handbook_2026.pdf",
+        "https://www.alfalaval.com/"
+      ],
+      "source_note": "The 2026 Pump Handbook lists LKH/LKHP inlet and outlet nominal sizes and several union, clamp and flange standards.",
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "Grundfos",
+      "family": "SE / SL submersible sewage pumps",
+      "pump_type": [
+        "submersible_sewage",
+        "submersible_drainage"
+      ],
+      "published_connection_options": [
+        "flanged_discharge",
+        "automatic_coupling_rail"
+      ],
+      "published_size_groups": [
+        {
+          "outlet_DN": 80,
+          "note": "inlet/impeller entry geometry is not an external suction pipe nozzle"
+        },
+        {
+          "outlet_DN": 100,
+          "note": "model variants can have different impeller inlet openings"
+        },
+        {
+          "outlet_DN": 150
+        },
+        {
+          "outlet_DN": 200
+        },
+        {
+          "outlet_DN": 250
+        },
+        {
+          "outlet_DN": 300
+        }
+      ],
+      "detection_cues": [
+        "usually one main external discharge connection",
+        "automatic coupling foot is a proprietary mating interface and not a standard flange",
+        "impeller eye is internal suction and must not be mistaken for an external pipe port"
+      ],
+      "role_cue": "Do not require both suction and discharge pipe ports for submersible pumps. The pump inlet may be an open impeller inlet.",
+      "source_urls": [
+        "https://api.grundfos.com/literature/Grundfosliterature-5141004.pdf"
+      ],
+      "source_note": "SE/SL documentation includes discharge flange and auto-coupling size groups DN80-DN300; coupling interface must use exact installation drawing.",
+      "published_examples": [
+        {
+          "model_family": "SEV/SLV.XX.80",
+          "pump_inlet": "DN100",
+          "pump_outlet": "DN80",
+          "auto_coupling_inlet": "DN80",
+          "auto_coupling_outlet": "DN100",
+          "source_status": "manufacturer_data_booklet"
+        },
+        {
+          "model_family": "SE/SL/SE1/SL1.XX.100",
+          "pump_inlet": "DN150",
+          "pump_outlet": "DN100",
+          "auto_coupling_inlet": "DN100",
+          "auto_coupling_outlet": "DN150",
+          "source_status": "manufacturer_data_booklet"
+        },
+        {
+          "model_family": "SE/SL/SE1/SL1.XX.150",
+          "pump_inlet": "DN150",
+          "pump_outlet": "DN150",
+          "auto_coupling_inlet": "DN150",
+          "auto_coupling_outlet": "DN150",
+          "source_status": "manufacturer_data_booklet"
+        },
+        {
+          "model_family": "SE1/SL1.XXX.200",
+          "pump_inlet": "DN200",
+          "pump_outlet": "DN200",
+          "auto_coupling_inlet": "DN200",
+          "auto_coupling_outlet": "DN200",
+          "source_status": "manufacturer_data_booklet"
+        },
+        {
+          "model_family": "SE2/SL2.XXX.250",
+          "pump_inlet": "DN250",
+          "pump_outlet": "DN250",
+          "auto_coupling_inlet": "DN250",
+          "auto_coupling_outlet": "DN250",
+          "source_status": "manufacturer_data_booklet"
+        },
+        {
+          "model_family": "SE2/SL2.XXX.300",
+          "pump_inlet": "DN300",
+          "pump_outlet": "DN300",
+          "auto_coupling_inlet": "DN300",
+          "auto_coupling_outlet": "DN300",
+          "source_status": "manufacturer_data_booklet"
+        }
+      ],
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "KSB",
+      "family": "Amarex KRT",
+      "pump_type": [
+        "submersible_sewage",
+        "submersible_wastewater"
+      ],
+      "published_connection_options": [
+        "flanged_discharge_EN1092_PN10_PN16",
+        "flanged_discharge_ASME_CL125_CL150"
+      ],
+      "published_pressure_options": [
+        "PN10",
+        "PN16",
+        "Class125",
+        "Class150"
+      ],
+      "detection_cues": [
+        "single external discharge nozzle is common",
+        "guide-rail coupling or base elbow may be separate from pump flange",
+        "large solids-handling suction is at impeller opening"
+      ],
+      "role_cue": "Use installation drawing to identify discharge flange and guide-rail coupling; do not classify the impeller inlet as suction nozzle.",
+      "source_urls": [
+        "https://www.ksb.com/en-eg/lc/products/pump/submersible-motor-pump/amarex-krt/a30b"
+      ],
+      "source_note": "Amarex KRT documentation lists different flange standards and pressure classes by configuration; actual model drawing controls.",
+      "published_examples": [
+        {
+          "model": "Amarex KRT F 65-215",
+          "connection": "flanged discharge",
+          "pressure_classes": [
+            "PN10",
+            "PN16",
+            "CL125",
+            "CL150"
+          ],
+          "source_status": "official_product_data"
+        },
+        {
+          "model": "Amarex KRT K 150-403",
+          "connection": "flanged discharge",
+          "pressure_classes": [
+            "PN10",
+            "PN16",
+            "CL125",
+            "CL150"
+          ],
+          "source_status": "official_product_data"
+        },
+        {
+          "model": "Amarex KRT E/K 100-400/75",
+          "connection": "flanged discharge",
+          "pressure_classes": [
+            "PN10",
+            "PN16",
+            "CL125",
+            "CL150"
+          ],
+          "source_status": "official_product_data"
+        }
+      ],
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "KSB",
+      "family": "Omega axially split-case",
+      "pump_type": [
+        "horizontal_split_case_double_suction",
+        "vertical_split_case_double_suction"
+      ],
+      "published_connection_options": [
+        "DIN_flange",
+        "ISO_flange",
+        "BS_flange",
+        "ANSI_flange"
+      ],
+      "published_pressure_options": [
+        "PN10",
+        "PN16",
+        "PN25"
+      ],
+      "detection_cues": [
+        "two opposed suction passages into a double-entry impeller may be part of a single suction nozzle",
+        "split casing seams are not port faces",
+        "nozzle arrangements vary between horizontal and vertical installation"
+      ],
+      "role_cue": "Double-suction casing can have one suction nozzle feeding both impeller eyes. Use section drawing to determine which openings are pipe connections.",
+      "source_urls": [
+        "https://www.ksb.com/"
+      ],
+      "source_note": "KSB Omega product documentation describes double-entry impeller, horizontal/vertical mounting and DIN/ISO/BS/ANSI flange options.",
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "Sulzer",
+      "family": "JTS / vertical turbine pumps",
+      "pump_type": [
+        "vertical_turbine",
+        "vertical_wet_pit"
+      ],
+      "published_connection_options": [
+        "discharge_head_flange_ASME_150",
+        "discharge_head_flange_ASME_300",
+        "column_flange_proprietary"
+      ],
+      "published_examples": [
+        {
+          "component": "standard column flange",
+          "outside_diameter_mm": 355
+        },
+        {
+          "component": "standard column flange",
+          "outside_diameter_mm": 410
+        }
+      ],
+      "detection_cues": [
+        "discharge head has lateral discharge nozzle",
+        "column bowl suction is submerged and not a conventional suction pipe flange",
+        "column joints and discharge-head flange are different interface families"
+      ],
+      "role_cue": "Identify discharge at the head outlet; suction occurs at the submerged bowl/impeller inlet. Do not demand a second above-ground suction flange.",
+      "source_urls": [
+        "https://www.sulzer.com/"
+      ],
+      "source_note": "Sulzer JTS technical information publishes 150#/300# discharge-head options and column flange dimensions; model-specific drawings required.",
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "NETZSCH",
+      "family": "NEMO progressing-cavity pumps",
+      "pump_type": [
+        "progressing_cavity",
+        "rotary_positive_displacement"
+      ],
+      "published_connection_options": [
+        "flanged_DIN",
+        "flanged_international",
+        "threaded_DIN",
+        "threaded_international",
+        "hopper_inlet",
+        "immersible_inlet"
+      ],
+      "detection_cues": [
+        "stator/rotor axial process ports",
+        "hopper inlet may be a large rectangular or open feed connection",
+        "immersible variants can have one inlet and one discharge but not two equal nozzles"
+      ],
+      "role_cue": "Use pump flow arrow and suction/hopper drawing; the hopper is not a standard cylindrical pipe port.",
+      "source_urls": [
+        "https://www.netzsch.com/"
+      ],
+      "source_note": "NEMO BY/BF/BT documentation lists DIN/international flanged and threaded connections; inlet styles vary substantially by series.",
+      "data_scope": "family-level reference; exact article number and manufacturer GA drawing still required",
+      "role_identification_rule": "never assign suction/delivery from size or axis alone; confirm from manufacturer flow/section drawing or user"
+    },
+    {
+      "manufacturer": "Pentair Berkeley",
+      "family": "B Series self-priming centrifugal pumps",
+      "pump_type": [
+        "horizontal_self_priming_centrifugal",
+        "self_priming_end_suction"
+      ],
+      "published_connection_options": [
+        "NPT_threaded_suction",
+        "ANSI_125_flat_face_discharge",
+        "threaded_or_flanged_model_variants"
+      ],
+      "published_examples": [
+        {
+          "models": "B4ZRK Hydraulic Self-Prime",
+          "suction": "4 NPT",
+          "discharge": "3.00 inch 125# ANSI flange",
+          "dimensions_unit": "inch",
+          "source_status": "manufacturer_dimension_drawing"
+        }
+      ],
+      "detection_cues": [
+        "The manufacturer drawing places the suction on the front/side inlet and discharge at the top; orientation is model/configuration-specific.",
+        "Some variants use threaded ports while other model variants expose ANSI-flanged discharge; do not infer from general B-Series family name."
+      ],
+      "source_urls": [
+        "https://www.pentair.com/content/dam/extranet/web/nam/berkeley/dimension-tables/self-priming-centrifugals-dimensions-drawing.pdf",
+        "https://flowandfiltrationsolutions.pentair.com/content/dam/extranet/web/nam/berkeley/data-sheets/b3055-type-b-centrifugal-pump-ds.pdf"
+      ],
+      "source_note": "Manufacturer size-specific dimension drawings show the port placement and model table. B4ZRK example: 4 NPT suction, 3 inch ANSI 125# discharge. The same family also has different sizes and connection variants; bind to exact part/model code before matching.",
+      "data_scope": "model-specific examples only; model number, rotation, mounting and selected connection configuration required",
+      "role_identification_rule": "Suction/discharge role may be suggested only when exact model and mounting drawing are matched; verify rotation and port locations on GA"
+    },
+    {
+      "manufacturer": "Pentair Aurora",
+      "family": "Models 481 / 483 / 485 / 491 / 492 split-case fire pumps",
+      "pump_type": [
+        "horizontal_split_case_double_suction",
+        "vertical_split_case_double_suction",
+        "fire_pump"
+      ],
+      "published_connection_options": [
+        "ANSI_125_flat_face_flange",
+        "ANSI_250_flat_face_flange"
+      ],
+      "published_examples": [
+        {
+          "models": "Model 483, single-stage",
+          "connections": "Standard 125# suction and discharge; optional 125# suction + 250# discharge, or 250# suction + discharge",
+          "drilling": "8 holes on a bolt circle as shown per model drawing",
+          "dimensions_unit": "inch_and_mm",
+          "source_status": "manufacturer_dimension_data_guide"
+        }
+      ],
+      "detection_cues": [
+        "Split-case pump may expose double-suction casing geometry; ports and their orientation differ with left/right rotation and model arrangement.",
+        "GA shows suction and discharge connection on model-specific positions; small tapped pipe connections shown on casing are auxiliary, not main ports."
+      ],
+      "source_urls": [
+        "https://www.pentair.com/content/dam/extranet/web/nam/aurora/parts-and-dimensions/af-01-10-912-201-274-dimension-data.pdf",
+        "https://www.pentair.com/content/dam/extranet/web/nam/aurora/spec-sheets/af-01-10-910-centrifugal-fire-pumps-specifications.pdf"
+      ],
+      "source_note": "The dimension guide is model-, rotation-, case-size- and motor-frame-specific. It explicitly distinguishes suction and discharge and gives the optional ANSI pressure classes. Values must be read from the exact model row and certified dimensions are required for construction.",
+      "data_scope": "model/rotation/case-size-specific dimensional tables; not a single generic port layout",
+      "role_identification_rule": "Require exact 481/483/485/491/492 GA drawing and rotation; do not determine suction/discharge from flange diameter or axis alone"
+    },
+    {
+      "manufacturer": "KSB",
+      "family": "Etaline in-line pump",
+      "pump_type": [
+        "vertical_inline_centrifugal",
+        "single_stage_inline"
+      ],
+      "published_connection_options": [
+        "inline_flanges_EN_1092_model_size_specific"
+      ],
+      "published_examples": [
+        {
+          "models": "Etaline 032-032 through 200-200 series",
+          "main_connections": "Opposed in-line suction/discharge DN connections as shown in connection figure",
+          "auxiliary_ports": {
+            "1M": "pressure gauge / pressure sensor on suction and discharge flange",
+            "5B": "mechanical seal chamber vent",
+            "6B_6B1_6B2": "volute casing drain",
+            "6D_6D1_6D2": "volute casing priming / venting",
+            "thread_sizes": "G 1/4, G 3/8 or G 1/2 depending on model; 5B G 1/4"
+          },
+          "source_status": "manufacturer_type_series_booklet"
+        }
+      ],
+      "detection_cues": [
+        "Opposed coaxial main ports are inline and can have the same nominal size; diameter cannot distinguish suction from discharge.",
+        "Small tapped auxiliary ports are intentionally present on both flanges and casing; classify using drawing labels 1M, 5B, 6B and 6D, not size heuristics."
+      ],
+      "source_urls": [
+        "https://www.ksb.com/en-global/products/pump/inline-pump/etaline",
+        "https://www.lenntech.com/Data-sheets/KSB-Etaline-EN-L.PDF"
+      ],
+      "source_note": "KSB Etaline type booklet connection drawing and Tables 19-20 identify main flange positions and auxiliary connections. Example auxiliary thread size varies across model range from G1/4 to G1/2.",
+      "data_scope": "family connection layout plus per-type auxiliary-thread schedule; exact type key and dimensional page required",
+      "role_identification_rule": "Do not assign inline main-port roles geometrically; use exact model GA and flow arrow. Exclude gauge, vent, drain and priming taps from main port candidates"
+    },
+    {
+      "manufacturer": "Grundfos",
+      "family": "SP / SPE borehole submersible pumps",
+      "pump_type": [
+        "submersible_borehole",
+        "deep_well_multistage"
+      ],
+      "published_connection_options": [
+        "Rp_threaded_discharge",
+        "R_threaded_sleeve_option",
+        "thread_to_EN1092_flange_adaptor"
+      ],
+      "published_examples": [
+        {
+          "models": "SP18 / SP32 / SP46 / SP60 / SP77 / SP95 / SP125 / SP160 / SP215",
+          "connection": "Discharge outlet threaded Rp; sleeve variants may use R thread; optional threaded-to-flange adaptors",
+          "source_status": "manufacturer_data_booklet"
+        },
+        {
+          "models": "SP18",
+          "adapter_example": "Rp 2 1/2 pump outlet to DN50/DN65/DN80 PN16/40 flange adaptor; exact dimensions A-F, L, V1/V2 and drilling n listed",
+          "source_status": "manufacturer_dimensioned_adaptor_table"
+        }
+      ],
+      "detection_cues": [
+        "The external delivery interface is generally at the top of the submerged motor/pump stack; hydraulic intake is through the strainer/bowl openings and is not a second external pipe nozzle.",
+        "A submersible borehole pump can have a threaded outlet with a separately dimensioned thread-to-flange adaptor; do not mistake the adaptor as an integral flange on the pump."
+      ],
+      "source_urls": [
+        "https://api.grundfos.com/literature/Grundfosliterature-1641.pdf",
+        "https://api.grundfos.com/literature/Grundfosliterature-6511822.pdf"
+      ],
+      "source_note": "Grundfos SP booklet lists Rp/R outlet sizes by pump family and separately documents connecting-piece adapter dimensions and EN1092 flange drillings. Do not create an external suction piping port when the model uses bowl/strainer hydraulic inlet.",
+      "data_scope": "pump outlet sizes and selected adaptor dimensions; full article code and adaptor material variant required",
+      "role_identification_rule": "Identify only the discharge connection from the matched model/section; suction is an impeller/bowl inlet, not a second external pipeline connection"
+    },
+    {
+      "manufacturer": "ProMinent",
+      "family": "Sigma X motor-driven diaphragm metering pump Sigma/3",
+      "pump_type": [
+        "positive_displacement_diaphragm_metering",
+        "reciprocating_metering"
+      ],
+      "published_connection_options": [
+        "MNPT_suction_discharge_valve_connections",
+        "model_dependent_adapters"
+      ],
+      "published_examples": [
+        {
+          "models": "Sigma/3 121045 / 120190 / 120270 PVT or SST",
+          "suction_discharge_connection": "1 inch MNPT",
+          "overall_dimension_table": "A/B/C/D/D1/E/E1/F by fluid-head material variant",
+          "source_status": "manufacturer_catalogue_dimension_table"
+        },
+        {
+          "models": "Sigma/3 070410 / 070580 / 040830 PVT or SST",
+          "suction_discharge_connection": "1-1/2 inch MNPT",
+          "overall_dimension_table": "model/material-specific; adapters supplied according to technical data",
+          "source_status": "manufacturer_catalogue_dimension_table"
+        }
+      ],
+      "detection_cues": [
+        "Suction and discharge are separate check-valve head ports and may share the same nominal connection size; use head flow arrows/valve orientation or manufacturer's GA.",
+        "The fluid head has an inlet and outlet check-valve stack, not a centrifugal volute nozzle pair."
+      ],
+      "source_urls": [
+        "https://www.prominent.com/en/Products/Products/Metering-Pumps/Motor-Driven-Metering-Pumps/p-sigma-x-s3cb-control-type-motor-driven.html",
+        "https://www.prominent.com/resources/Catalogue/English/28940/Catalog-US-2022-Full-Version.pdf"
+      ],
+      "source_note": "ProMinent Sigma X product table provides model-specific connector sizes; the 2022 catalogue gives dimensional drawings and notes that piping adapters are supplied according to technical data. These are metering-head ports, not flange ports.",
+      "data_scope": "specific Sigma/3 head variants; confirm PVT/SST/SSH fluid head and article code",
+      "role_identification_rule": "Use exact manufacturer head drawing and valve-flow symbols; equal connector size does not distinguish suction from discharge"
+    },
+    {
+      "manufacturer": "Alfa Laval",
+      "family": "OptiLobe rotary lobe pump",
+      "pump_type": [
+        "rotary_lobe_positive_displacement",
+        "sanitary_process_pump"
+      ],
+      "published_connection_options": [
+        "sanitary_standard_connections_model_specific",
+        "full_bore_porting"
+      ],
+      "published_examples": [
+        {
+          "models": "OptiLobe range",
+          "port_size_range_mm": "25-100",
+          "port_orientation": "vertical or horizontal porting by changing foot position on gearbox",
+          "source_status": "manufacturer_product_technical_data"
+        }
+      ],
+      "detection_cues": [
+        "Rotary-lobe head has two ports on the rotor case; changing gearbox foot position can reorient porting vertically or horizontally.",
+        "Sanitary port connections may use union/clamp/flange standards; a circular mouth does not prove a DIN, SMS, RJT, IDF or clamp end without the model configuration drawing."
+      ],
+      "source_urls": [
+        "https://www.alfalaval.com/en-US/products/fluid-handling/pumps/rotary-lobe-pumps/optilobe/",
+        "https://www.alfalaval.com/globalassets/documents/pump_handbook_2026.pdf"
+      ],
+      "source_note": "Alfa Laval publishes a 25-100 mm port-size range and notes horizontal/vertical porting by gearbox-foot position. Pump handbook explains full-bore porting and model-specific sanitary connection standards.",
+      "data_scope": "family-level port range and orientation; exact model/options code and connection drawing required",
+      "role_identification_rule": "Use manufacturer flow direction and exact port configuration; the port locations may rotate with the installed gearbox feet"
+    },
+    {
+      "manufacturer": "NETZSCH",
+      "family": "NEMO BO/BS progressing-cavity pump with hopper",
+      "pump_type": [
+        "progressing_cavity_positive_displacement",
+        "open_hopper_feed"
+      ],
+      "published_connection_options": [
+        "rectangular_hopper_inlet_flange",
+        "model_specific_pressure_discharge"
+      ],
+      "published_examples": [
+        {
+          "models": "NEMO BO/BS block construction",
+          "inlet": "rectangular/open-throat hopper flange with auger and force-feed chamber",
+          "outlet": "pressure discharge; exact flange/thread option depends on selected pump configuration",
+          "source_status": "manufacturer_product_description"
+        }
+      ],
+      "detection_cues": [
+        "A rectangular hopper opening is a feed inlet and must be captured as a non-circular profile rather than forced into circular DN/thread recognition.",
+        "Internal auger/force-feed geometry is part of the feed system; not a simple hollow pipe stub.",
+        "Discharge connection needs the selected model's GA drawing; do not infer from hopper geometry."
+      ],
+      "source_urls": [
+        "https://pumps-systems.netzsch.com/en-US/products-and-accessories/nemo-progressing-cavity-pumps/nemo-bo-bs-pump-with-hopper-in-block-construction",
+        "https://pumps-systems.netzsch.com/en-US/products-and-accessories/nemo-progressing-cavity-pumps/nemo-bf-hopper-shaped-pump-with-a-bp-module"
+      ],
+      "source_note": "Manufacturer describes a rectangular hopper inlet, auger and force-feed chamber for BO/BS; BF uses an enlarged rectangular hopper and conical force-feed chamber. Public page is not a dimensioned GA, so the family record is shape evidence only.",
+      "data_scope": "interface topology only; exact size-specific manufacturer GA and dimensional option table required",
+      "role_identification_rule": "The hopper is an inlet by documented flow direction; do not promote the discharge until its specific GA/flow direction is checked"
+    }
+  ],
+  "last_researched_utc": "2026-12-07",
+  "research_update": "2026-12-08: extended with model-specific self-priming, split-case, inline auxiliary-port, borehole submersible, metering-diaphragm, rotary-lobe and rectangular-hopper references. This is curated coverage, not a universal exhaustive pump model database."
+}

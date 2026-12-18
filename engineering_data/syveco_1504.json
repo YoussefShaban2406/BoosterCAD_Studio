@@ -1,0 +1,37 @@
+{
+  "manufacturer": "SYVECO / SFERACO",
+  "product": "Ref. 1504 rubber expansion joint EPDM, threaded BSP, galvanised cast iron union fittings (double wave)",
+  "document": "Technical datasheet REF. 1504, Rev.09, 03/26",
+  "source_url": "https://www.syveco.com/media/documentation/tds/technical_datasheet_expansion_joint_epdm_threaded_bsp.pdf",
+  "product_url": "https://www.syveco.com/en/epdm-expansion-joint-1504-double-wave-bsp.html",
+  "local_copy": "datasheets/flexible_joint/SYVECO_1504_threaded_rubber_joint.pdf",
+  "pages": {"general": 1, "use_pressure_temperature": 2, "materials_and_size_table": 3, "movements_and_standards": 4},
+  "rating": "PN16 (16 bar max), -10 to +100 degC; water, heating, HVAC, water with max 30 % glycol",
+  "threads": "Rc female, ISO 7-1 (datasheet p4: 'Threaded BSP conical fittings according to ISO 7/1 Rc')",
+  "materials": {"1-2 inner tube and cover": "EPDM", "3 reinforcement": "Nylon cord", "4-5-6 fittings": "Galvanised cast iron"},
+  "legend": {
+    "DN": "BSP thread size of the female ends",
+    "DN1": "union thread between the union nut and the end piece (metric)",
+    "L": "overall length, end face to end face",
+    "L1": "length between the two end-piece hexagons (union nuts + rubber body)",
+    "P": "bore",
+    "W": "end piece hexagon, across flats",
+    "W1": "union nut hexagon, across flats"
+  },
+  "rows": {
+    "15": {"inch": "1/2",   "DN1": 42,  "L": 200, "L1": 151, "P": 14, "W": 27, "W1": 49,  "weight_kg": 0.6,  "ref": "1504004"},
+    "20": {"inch": "3/4",   "DN1": 42,  "L": 200, "L1": 151, "P": 16, "W": 33, "W1": 49,  "weight_kg": 0.55, "ref": "1504005"},
+    "25": {"inch": "1",     "DN1": 52,  "L": 200, "L1": 150, "P": 21, "W": 41, "W1": 60,  "weight_kg": 0.85, "ref": "1504006"},
+    "32": {"inch": "1 1/4", "DN1": 60,  "L": 200, "L1": 143, "P": 25, "W": 50, "W1": 70,  "weight_kg": 1.25, "ref": "1504007"},
+    "40": {"inch": "1 1/2", "DN1": 68,  "L": 200, "L1": 137, "P": 32, "W": 55, "W1": 79,  "weight_kg": 1.6,  "ref": "1504008"},
+    "50": {"inch": "2",     "DN1": 82,  "L": 200, "L1": 130, "P": 42, "W": 69, "W1": 95,  "weight_kg": 2.4,  "ref": "1504009"},
+    "65": {"inch": "2 1/2", "DN1": 98,  "L": 240, "L1": 166, "P": 58, "W": 85, "W1": 113, "weight_kg": 3.5,  "ref": "1504010"},
+    "80": {"inch": "3",     "DN1": 115, "L": 240, "L1": 156, "P": 62, "W": 97, "W1": 127, "weight_kg": 5.2,  "ref": "1504011"}
+  },
+  "movements_mm": {"axial_compression": 22, "axial_expansion": 6, "lateral": 22,
+                   "angular_deg": {"15": 30, "20": 30, "25": 30, "32": 30, "40": 30, "50": 20, "65": 15, "80": 15},
+                   "note": "maximum movements cannot be applied together (p4)"},
+  "not_published": ["union nut length", "end-piece collar length", "rubber wave outside diameter and wall", "bead section",
+                    "thread engagement length (ISO 7-1 gauge length used)"],
+  "draft_rule": "Lengths/diameters not in the table are scaled from the p3 dimensioned drawing (nut length 0.14 L, tube OD 0.78 W, wave crest 0.89 W) and marked DRAFT."
+}

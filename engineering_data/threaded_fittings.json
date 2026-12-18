@@ -1,0 +1,140 @@
+{
+ "verification_status": "VERIFIED per datasheet (each family from ONE manufacturer datasheet; threaded valves have no EN length standard)",
+ "families": {
+  "ball_valve_bsp": {
+   "source": "Australian Pipeline Valve 'Ball Valve Stockist SS NPT BSP Table E' (BSP female, DN8-80): L = end-to-end, H = height value of the table (axis to top of body/stem; no legend in text)",
+   "note": "Modelled as a BOUNDING envelope: cylinder of length L and radius H about the pipe axis (never smaller than the real valve).",
+   "data": {
+    "15": {
+     "L": 73.0,
+     "H": 35.5
+    },
+    "20": {
+     "L": 80.0,
+     "H": 38.5
+    },
+    "25": {
+     "L": 90.0,
+     "H": 45.5
+    },
+    "32": {
+     "L": 110.0,
+     "H": 51.0
+    },
+    "40": {
+     "L": 120.0,
+     "H": 60.5
+    },
+    "50": {
+     "L": 140.0,
+     "H": 68.5
+    },
+    "65": {
+     "L": 185.0,
+     "H": 86.5
+    },
+    "80": {
+     "L": 205.0,
+     "H": 94.5
+    }
+   }
+  },
+  "check_valve_bsp": {
+   "source": "RS PRO vertical in-line spring check valves datasheets (docs.rs-online.com 0834672..0834609): L, bore d, body diameter D, BSP female",
+   "data": {
+    "15": {
+     "L": 58.7,
+     "D": 34.3
+    },
+    "20": {
+     "L": 72.9,
+     "D": 46.0
+    },
+    "25": {
+     "L": 88.9,
+     "D": 54.0
+    },
+    "32": {
+     "L": 106.2,
+     "D": 62.5
+    },
+    "40": {
+     "L": 126.5,
+     "D": 73.5
+    },
+    "50": {
+     "L": 127.0,
+     "D": 90.5
+    }
+   }
+  },
+  "hex_nipple": {
+   "source": "tpmcsteel.com malleable cast iron hexagon nipple (EN 10242 type), overall length A, male BSP both ends",
+   "data": {
+    "15": {
+     "A": 44
+    },
+    "20": {
+     "A": 47
+    },
+    "25": {
+     "A": 53
+    },
+    "32": {
+     "A": 57
+    },
+    "40": {
+     "A": 59
+    },
+    "50": {
+     "A": 68
+    }
+   }
+  },
+  "y_strainer_bsp": {
+   "source": "Comeval/MAW Series 955 screwed Y-strainer (page 28): L, H, body diameter D; thread ISO 228",
+   "data": {
+    "15": {
+     "L": 65,
+     "H": 45,
+     "D": 31
+    },
+    "20": {
+     "L": 80,
+     "H": 53,
+     "D": 36
+    },
+    "25": {
+     "L": 89,
+     "H": 65,
+     "D": 45
+    },
+    "32": {
+     "L": 105,
+     "H": 70,
+     "D": 50
+    },
+    "40": {
+     "L": 120,
+     "H": 80,
+     "D": 59
+    },
+    "50": {
+     "L": 140,
+     "H": 103,
+     "D": 75
+    },
+    "65": {
+     "L": 170,
+     "H": 102.7,
+     "D": 95.5
+    },
+    "80": {
+     "L": 195,
+     "H": 141.9,
+     "D": 111.5
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "verification_status": "VERIFIED (one manufacturer series, two retailers/catalogues agree for 24 L)",
+ "source": "Zilmet vertical/horizontal pressure vessel table (dotgo.uk 'vertical-horizontal-pressure-vessel-rev-B.pdf'): D = diameter, Hv = overall vertical height; 24 L 270 x 485 also on thecommercialtrader.com and skroutz.mt",
+ "note": "Envelope = cylinder D x Hv. Connection thread G (BSP) at the bottom. Max pressure 10 bar.",
+ "vessels": {
+  "5": {
+   "D": 160,
+   "H": 316,
+   "conn_in": "3/4",
+   "conn": "G3/4",
+   "dn": 20
+  },
+  "8": {
+   "D": 200,
+   "H": 326,
+   "conn_in": "3/4",
+   "conn": "G3/4",
+   "dn": 20
+  },
+  "18": {
+   "D": 270,
+   "H": 395,
+   "conn_in": "1",
+   "conn": "G1",
+   "dn": 25
+  },
+  "24": {
+   "D": 270,
+   "H": 485,
+   "conn_in": "1",
+   "conn": "G1",
+   "dn": 25
+  },
+  "100": {
+   "D": 450,
+   "H": 950,
+   "conn_in": "1",
+   "conn": "G1",
+   "dn": 25
+  },
+  "200": {
+   "D": 550,
+   "H": 1285,
+   "conn_in": "1 1/2",
+   "conn": "G1 1/2",
+   "dn": 40
+  },
+  "300": {
+   "D": 630,
+   "H": 1415,
+   "conn_in": "1 1/2",
+   "conn": "G1 1/2",
+   "dn": 40
+  },
+  "500": {
+   "D": 750,
+   "H": 1610,
+   "conn_in": "1 1/2",
+   "conn": "G1 1/2",
+   "dn": 40
+  }
+ }
+}

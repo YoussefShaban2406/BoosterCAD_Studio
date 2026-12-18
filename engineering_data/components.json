@@ -1,0 +1,201 @@
+{
+  "_note": "Every table carries its own verification status. Strict mode (default) refuses to use a table whose 'verified' is false. DRAFT mode may use them but stamps all output as NOT FOR FABRICATION.",
+  "tables": {
+    "butterfly_wafer_ftf_en558_s20": {
+      "verified": true,
+      "source": "EN 558-1 series 20 (wafer/lug short pattern): jrval.com Chart 1 'EN 558 S20' column DN50-DN600; DN50-150 also mirab-valves.com and Keystone F320 sheet. No verified value below DN50.; DN40 = 33 from flexiblehoses.ch DIN 3202 K1 column",
+      "data": {
+        "40": 33,
+        "50": 43,
+        "65": 46,
+        "80": 46,
+        "100": 52,
+        "125": 56,
+        "150": 56,
+        "200": 60,
+        "250": 68,
+        "300": 78,
+        "350": 78,
+        "400": 102,
+        "450": 114,
+        "500": 127,
+        "600": 154
+      }
+    },
+    "bolts": {
+      "verified": true,
+      "source": "Key = ISO 273 medium-series clearance hole (Optimas, Machinery's Handbook, diecasting-mould.com agree). Nut s/m: ISO 4032 (amesweb, mechahandbook, Nordic Fastening, Intafast, fullerfasteners). Bolt head k and s: ISO 4014 (projectmaterials, Westfield, Boellhoff, fastenright). Washer d1/d2/h: ISO 7089 (McMaster, boltsparts, jiorings, jcfasteners, fasteners.eu); 2026-12-08: M8/M42/M45 added; pitch = ISO 261 coarse; e min, dw min, head k = ISO 4014 tables 1-2 (Westfield Fasteners ISO 4014 product guide); washers ISO 7089 table 1 (Westfield ISO 7089 guide; M39 d1 corrected 40->42); M42/M45 nut m = ISO 4032 (34.0 / 36.0)",
+      "data": {
+        "9": {
+          "thread": "M8",
+          "d": 8,
+          "nut_af": 13,
+          "nut_h": 6.8,
+          "head_h": 5.3,
+          "washer_od": 16,
+          "washer_id": 8.4,
+          "washer_t": 1.6,
+          "pitch": 1.25,
+          "e": 14.2,
+          "dw": 11.47
+        },
+        "11": {
+          "thread": "M10",
+          "d": 10,
+          "nut_af": 16,
+          "nut_h": 8.4,
+          "head_h": 6.4,
+          "washer_od": 20,
+          "washer_id": 10.5,
+          "washer_t": 2,
+          "pitch": 1.5,
+          "e": 17.59,
+          "dw": 14.47
+        },
+        "14": {
+          "thread": "M12",
+          "d": 12,
+          "nut_af": 18,
+          "nut_h": 10.8,
+          "head_h": 7.5,
+          "washer_od": 24,
+          "washer_id": 13,
+          "washer_t": 2.5,
+          "pitch": 1.75,
+          "e": 19.85,
+          "dw": 16.47
+        },
+        "18": {
+          "thread": "M16",
+          "d": 16,
+          "nut_af": 24,
+          "nut_h": 14.8,
+          "head_h": 10,
+          "washer_od": 30,
+          "washer_id": 17,
+          "washer_t": 3,
+          "pitch": 2.0,
+          "e": 26.17,
+          "dw": 22.0
+        },
+        "22": {
+          "thread": "M20",
+          "d": 20,
+          "nut_af": 30,
+          "nut_h": 18.0,
+          "head_h": 12.5,
+          "washer_od": 37,
+          "washer_id": 21,
+          "washer_t": 3,
+          "pitch": 2.5,
+          "e": 32.95,
+          "dw": 27.7
+        },
+        "26": {
+          "thread": "M24",
+          "d": 24,
+          "nut_af": 36,
+          "nut_h": 21.5,
+          "head_h": 15,
+          "washer_od": 44,
+          "washer_id": 25,
+          "washer_t": 4,
+          "pitch": 3.0,
+          "e": 39.55,
+          "dw": 33.25
+        },
+        "30": {
+          "thread": "M27",
+          "d": 27,
+          "nut_af": 41,
+          "nut_h": 23.8,
+          "head_h": 17,
+          "washer_od": 50,
+          "washer_id": 28,
+          "washer_t": 4,
+          "pitch": 3.0,
+          "e": 45.2,
+          "dw": 38.0
+        },
+        "33": {
+          "thread": "M30",
+          "d": 30,
+          "nut_af": 46,
+          "nut_h": 25.6,
+          "head_h": 18.7,
+          "washer_od": 56,
+          "washer_id": 31,
+          "washer_t": 4,
+          "pitch": 3.5,
+          "e": 50.85,
+          "dw": 42.75
+        },
+        "36": {
+          "thread": "M33",
+          "d": 33,
+          "nut_af": 50,
+          "nut_h": 28.7,
+          "head_h": 21,
+          "washer_od": 60,
+          "washer_id": 34,
+          "washer_t": 5,
+          "pitch": 3.5,
+          "e": 55.37,
+          "dw": 46.55
+        },
+        "39": {
+          "thread": "M36",
+          "d": 36,
+          "nut_af": 55,
+          "nut_h": 31.0,
+          "head_h": 22.5,
+          "washer_od": 66,
+          "washer_id": 37,
+          "washer_t": 5,
+          "pitch": 4.0,
+          "e": 60.79,
+          "dw": 51.11
+        },
+        "42": {
+          "thread": "M39",
+          "d": 39,
+          "nut_af": 60,
+          "nut_h": 33.4,
+          "head_h": 25,
+          "washer_od": 72,
+          "washer_id": 42,
+          "washer_t": 6,
+          "pitch": 4.0,
+          "e": 66.44,
+          "dw": 55.86
+        },
+        "45": {
+          "thread": "M42",
+          "d": 42,
+          "nut_af": 65,
+          "nut_h": 34.0,
+          "head_h": 26,
+          "washer_od": 78,
+          "washer_id": 45,
+          "washer_t": 8,
+          "pitch": 4.5,
+          "e": 71.3,
+          "dw": 59.95
+        },
+        "48": {
+          "thread": "M45",
+          "d": 45,
+          "nut_af": 70,
+          "nut_h": 36.0,
+          "head_h": 28,
+          "washer_od": 85,
+          "washer_id": 48,
+          "washer_t": 8,
+          "pitch": 4.5,
+          "e": 76.95,
+          "dw": 64.7
+        }
+      }
+    }
+  }
+}

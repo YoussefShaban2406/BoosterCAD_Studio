@@ -1,0 +1,1548 @@
+{
+  "manufacturer": "Cangzhou Hongxin Pipe Fittings",
+  "source": "https://hxpipefittings.com/steel-pipe-nipple-chart01/",
+  "thread_standard_as_published": "ANSI/ASME B1.20.1 (NPT)",
+  "material_as_published": [
+    "ASTM A312 304/304L",
+    "ASTM A312 316/316L"
+  ],
+  "geometry_status": "INCOMPLETE",
+  "missing_dimensions": [
+    "selected wall thickness or schedule",
+    "actual male thread length and runout",
+    "end preparation",
+    "gauge-controlled thread geometry and mating engagement"
+  ],
+  "notes": [
+    "No BSP substitution. Chart is not a pressure certification. TPI is null where not given in the source TPI table."
+  ],
+  "records": [
+    {
+      "nps": "1/8",
+      "pipe_od": {
+        "original_value": 0.405,
+        "original_unit": "in",
+        "value_mm": 10.287,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 0.75,
+        "original_unit": "in",
+        "value_mm": 19.05,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 1.5,
+          "original_unit": "in",
+          "value_mm": 38.1,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2,
+          "original_unit": "in",
+          "value_mm": 50.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2.5,
+          "original_unit": "in",
+          "value_mm": 63.5,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3,
+          "original_unit": "in",
+          "value_mm": 76.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3.5,
+          "original_unit": "in",
+          "value_mm": 88.9,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": 27,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "1/4",
+      "pipe_od": {
+        "original_value": 0.54,
+        "original_unit": "in",
+        "value_mm": 13.716,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 0.875,
+        "original_unit": "in",
+        "value_mm": 22.225,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 1.5,
+          "original_unit": "in",
+          "value_mm": 38.1,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2,
+          "original_unit": "in",
+          "value_mm": 50.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2.5,
+          "original_unit": "in",
+          "value_mm": 63.5,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3,
+          "original_unit": "in",
+          "value_mm": 76.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3.5,
+          "original_unit": "in",
+          "value_mm": 88.9,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": 18,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "3/8",
+      "pipe_od": {
+        "original_value": 0.675,
+        "original_unit": "in",
+        "value_mm": 17.145,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 1,
+        "original_unit": "in",
+        "value_mm": 25.4,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 1.5,
+          "original_unit": "in",
+          "value_mm": 38.1,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2,
+          "original_unit": "in",
+          "value_mm": 50.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2.5,
+          "original_unit": "in",
+          "value_mm": 63.5,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3,
+          "original_unit": "in",
+          "value_mm": 76.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3.5,
+          "original_unit": "in",
+          "value_mm": 88.9,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": 18,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "1/2",
+      "pipe_od": {
+        "original_value": 0.84,
+        "original_unit": "in",
+        "value_mm": 21.336,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 1.125,
+        "original_unit": "in",
+        "value_mm": 28.575,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 1.5,
+          "original_unit": "in",
+          "value_mm": 38.1,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2,
+          "original_unit": "in",
+          "value_mm": 50.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2.5,
+          "original_unit": "in",
+          "value_mm": 63.5,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3,
+          "original_unit": "in",
+          "value_mm": 76.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3.5,
+          "original_unit": "in",
+          "value_mm": 88.9,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": 14,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "3/4",
+      "pipe_od": {
+        "original_value": 1.05,
+        "original_unit": "in",
+        "value_mm": 26.67,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 1.375,
+        "original_unit": "in",
+        "value_mm": 34.925,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 1.5,
+          "original_unit": "in",
+          "value_mm": 38.1,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2,
+          "original_unit": "in",
+          "value_mm": 50.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2.5,
+          "original_unit": "in",
+          "value_mm": 63.5,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3,
+          "original_unit": "in",
+          "value_mm": 76.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3.5,
+          "original_unit": "in",
+          "value_mm": 88.9,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": 14,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "1",
+      "pipe_od": {
+        "original_value": 1.315,
+        "original_unit": "in",
+        "value_mm": 33.401,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 1.5,
+        "original_unit": "in",
+        "value_mm": 38.1,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 2,
+          "original_unit": "in",
+          "value_mm": 50.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2.5,
+          "original_unit": "in",
+          "value_mm": 63.5,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3,
+          "original_unit": "in",
+          "value_mm": 76.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3.5,
+          "original_unit": "in",
+          "value_mm": 88.9,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": 11.5,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "1 1/4",
+      "pipe_od": {
+        "original_value": 1.66,
+        "original_unit": "in",
+        "value_mm": 42.164,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 1.625,
+        "original_unit": "in",
+        "value_mm": 41.275,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 2,
+          "original_unit": "in",
+          "value_mm": 50.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2.5,
+          "original_unit": "in",
+          "value_mm": 63.5,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3,
+          "original_unit": "in",
+          "value_mm": 76.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3.5,
+          "original_unit": "in",
+          "value_mm": 88.9,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": null,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "1 1/2",
+      "pipe_od": {
+        "original_value": 1.9,
+        "original_unit": "in",
+        "value_mm": 48.26,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 1.75,
+        "original_unit": "in",
+        "value_mm": 44.45,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 2,
+          "original_unit": "in",
+          "value_mm": 50.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 2.5,
+          "original_unit": "in",
+          "value_mm": 63.5,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3,
+          "original_unit": "in",
+          "value_mm": 76.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3.5,
+          "original_unit": "in",
+          "value_mm": 88.9,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": 11.5,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "2",
+      "pipe_od": {
+        "original_value": 2.375,
+        "original_unit": "in",
+        "value_mm": 60.325,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 2,
+        "original_unit": "in",
+        "value_mm": 50.8,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 2.5,
+          "original_unit": "in",
+          "value_mm": 63.5,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3,
+          "original_unit": "in",
+          "value_mm": 76.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3.5,
+          "original_unit": "in",
+          "value_mm": 88.9,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": 11.5,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "2 1/2",
+      "pipe_od": {
+        "original_value": 2.875,
+        "original_unit": "in",
+        "value_mm": 73.025,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 2.5,
+        "original_unit": "in",
+        "value_mm": 63.5,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 3,
+          "original_unit": "in",
+          "value_mm": 76.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3.5,
+          "original_unit": "in",
+          "value_mm": 88.9,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": null,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "3",
+      "pipe_od": {
+        "original_value": 3.5,
+        "original_unit": "in",
+        "value_mm": 88.9,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 2.625,
+        "original_unit": "in",
+        "value_mm": 66.675,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 3,
+          "original_unit": "in",
+          "value_mm": 76.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 3.5,
+          "original_unit": "in",
+          "value_mm": 88.9,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": null,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "4",
+      "pipe_od": {
+        "original_value": 4.5,
+        "original_unit": "in",
+        "value_mm": 114.3,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 2.875,
+        "original_unit": "in",
+        "value_mm": 73.025,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": null,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "5",
+      "pipe_od": {
+        "original_value": 5.563,
+        "original_unit": "in",
+        "value_mm": 141.3002,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 3,
+        "original_unit": "in",
+        "value_mm": 76.2,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 4,
+          "original_unit": "in",
+          "value_mm": 101.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": null,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "6",
+      "pipe_od": {
+        "original_value": 6.625,
+        "original_unit": "in",
+        "value_mm": 168.275,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 3.125,
+        "original_unit": "in",
+        "value_mm": 79.375,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": null,
+      "geometry_status": "INCOMPLETE"
+    },
+    {
+      "nps": "8",
+      "pipe_od": {
+        "original_value": 8.625,
+        "original_unit": "in",
+        "value_mm": 219.075,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "close_length": {
+        "original_value": 3.5,
+        "original_unit": "in",
+        "value_mm": 88.9,
+        "status": "PUBLISHED_NOT_CAD_VERIFIED"
+      },
+      "commercial_lengths": [
+        {
+          "original_value": 4.25,
+          "original_unit": "in",
+          "value_mm": 107.95,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5,
+          "original_unit": "in",
+          "value_mm": 127.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 5.5,
+          "original_unit": "in",
+          "value_mm": 139.7,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 6,
+          "original_unit": "in",
+          "value_mm": 152.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 7,
+          "original_unit": "in",
+          "value_mm": 177.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 8,
+          "original_unit": "in",
+          "value_mm": 203.2,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 9,
+          "original_unit": "in",
+          "value_mm": 228.6,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 10,
+          "original_unit": "in",
+          "value_mm": 254.0,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 11,
+          "original_unit": "in",
+          "value_mm": 279.4,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        },
+        {
+          "original_value": 12,
+          "original_unit": "in",
+          "value_mm": 304.8,
+          "status": "PUBLISHED_NOT_CAD_VERIFIED"
+        }
+      ],
+      "published_tpi": null,
+      "geometry_status": "INCOMPLETE"
+    }
+  ]
+}

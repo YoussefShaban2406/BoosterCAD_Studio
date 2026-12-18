@@ -1,0 +1,197 @@
+{
+  "release_date": "2026-12-08",
+  "workflow": [
+    "Import Pump",
+    "Detect Interfaces",
+    "Select Suction and Delivery",
+    "Generate Booster"
+  ],
+  "approval_status": "User approved the following product selections for implementation; no fabrication approval implied.",
+  "selected_components": {
+    "small_threaded_nrv": {
+      "manufacturer": "Honeywell",
+      "product": "Brass Check Valve PN16",
+      "source": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/manual-valves-datasheets/BA-BMS-Brass-CheckValve-ProductDatasheet.pdf",
+      "sizes_dn": [
+        15,
+        20,
+        25,
+        32,
+        40,
+        50
+      ],
+      "rating": "PN16; 0-100 C; water or non-corrosive liquid",
+      "materials": {
+        "body": "Forged brass",
+        "cap": "Forged brass",
+        "disc": "Forged brass",
+        "pin": "SS304",
+        "plug": "C38000 architectural bronze",
+        "oring": "NBR",
+        "gasket": "NBR",
+        "washer_ring": "PTFE"
+      },
+      "dimensions_mm": {
+        "15": {
+          "L": 46.0,
+          "H": 34.5,
+          "E": 10.5,
+          "D": 13.0
+        },
+        "20": {
+          "L": 56.0,
+          "H": 38.5,
+          "E": 13.5,
+          "D": 17.0
+        },
+        "25": {
+          "L": 63.5,
+          "H": 45.0,
+          "E": 14.5,
+          "D": 21.0
+        },
+        "32": {
+          "L": 67.5,
+          "H": 51.0,
+          "E": 14.0,
+          "D": 29.0
+        },
+        "40": {
+          "L": 82.0,
+          "H": 56.6,
+          "E": 17.0,
+          "D": 33.0
+        },
+        "50": {
+          "L": 94.0,
+          "H": 65.5,
+          "E": 19.0,
+          "D": 42.5
+        }
+      },
+      "model_status": "SECTION_DERIVED_DRAFT_NOT_FOR_FABRICATION",
+      "limitations": [
+        "Internal part dimensions and casting walls are not published",
+        "Specific SKU thread variant is not specified",
+        "Thread engagement not gauged"
+      ]
+    },
+    "hex_nipple": {
+      "manufacturer": "HECO",
+      "product": "R.207 Hexagon Nipple",
+      "product_page": "https://www.heco.de/en/stainless-steel/threaded-fittings/fittings/pn-50-100/nipples/r-207.html",
+      "datasheet": "https://www.heco.de/webservice/downloads/product-sheet/7078/en/heco-product-sheet-7078-Stainless-steel-fittings-PN-50-100-nipples-R-207.pdf",
+      "material": "EN 1.4404 / AISI 316L",
+      "thread": "R male x R male; ISO 7-1",
+      "sizes_dn": [
+        6,
+        8,
+        10,
+        15,
+        20,
+        25,
+        32,
+        40,
+        50,
+        65,
+        80,
+        100
+      ],
+      "model_status": "MANUFACTURER_DIMENSIONED_PARAMETRIC_DRAFT",
+      "limitations": [
+        "Native HECO STEP binary not included",
+        "ISO 7-2 ring-gauge and manufacturer tolerance verification outstanding"
+      ]
+    },
+    "male_weld_adapter": {
+      "manufacturer": "HECO",
+      "product": "EN 10241 AN Welding Nipple",
+      "product_page": "https://www.heco.de/en/stainless-steel/threaded-fittings/fittings/pn-16-20-iso-4144/nipples/welding-nipples/en-10241.html",
+      "catalogue": "https://www.heco.de/cms/fileadmin/user_upload/Catalogue_threaded_fittings_EN_03.25_web.pdf",
+      "material_selected": "EN 1.4404 / AISI 316L",
+      "thread_and_end": "R male tapered thread x plain tubular weld end",
+      "sizes_dn": [
+        6,
+        8,
+        10,
+        15,
+        20,
+        25,
+        32,
+        40,
+        50,
+        65,
+        80,
+        100
+      ],
+      "model_status": "MANUFACTURER_DIMENSIONED_PARAMETRIC_DRAFT",
+      "limitations": [
+        "Native HECO STEP binary not included",
+        "Weld preparation is not dimensioned",
+        "Thread gauging and weld procedure qualification outstanding"
+      ]
+    },
+    "small_isolation_ball_valve": {
+      "manufacturer": "DACOM",
+      "product": "DJV-2B 2PC Threaded Ball Valve",
+      "datasheet": "https://dacomsrl.com/wp-content/uploads/2024/08/2BN.pdf",
+      "sizes_inch": [
+        "1/4",
+        "3/8",
+        "1/2",
+        "3/4",
+        "1",
+        "1-1/4",
+        "1-1/2",
+        "2",
+        "2-1/2",
+        "3"
+      ],
+      "body_cap_material": "CF8M / 1.4408",
+      "ball_stem_material": "SS316",
+      "seat_material": "15% RPTFE",
+      "thread_options": [
+        "NPT",
+        "BSPT",
+        "ISO 228"
+      ],
+      "model_status": "SECTION_DERIVED_DRAFT_NOT_FOR_FABRICATION",
+      "limitations": [
+        "Exact ordered thread option is not selected",
+        "Internal component dimensions/casting contours incomplete",
+        "Thread ports are smooth coordination interfaces"
+      ]
+    },
+    "large_flanged_nrv": {
+      "selection": "Preserve all existing types",
+      "existing_types": [
+        "Auto",
+        "SOCLA",
+        "Wafer",
+        "Swing"
+      ],
+      "model_status": "PRESERVED_BUT_GENERATION_BLOCKED_WHILE_LEGACY_GEOMETRY_INCOMPLETE",
+      "reason": "Do not generate the previous hollow or envelope-only check-valve models as genuine products."
+    },
+    "suction_strainer": {
+      "selection": "Optional; product undecided",
+      "status": "PRESERVED_NO_NEW_THREADED_PRODUCT_SELECTED"
+    },
+    "flanged_isolation_ball_valve": {
+      "manufacturer": "L&T Valves (DN15-150); GENEBRE (DN32, DN125, DN200)",
+      "product": "L&T single-piece regular-bore ball valve ISO 17292 Class 150 body; Genebre Art. 2528 two-piece full-bore flanged ball valve",
+      "datasheet": [
+        "User 'Flanged Ball Valve.pdf' = https://www.lntvalves.com/media/37288/lt-process-ball-valves.pdf p8",
+        "https://www.valvestubesfittings.com/data/pdf/Genebre/Genebre-2528-stainless-steel-direct-mount-ball-valve-PN40-flanged.pdf p5"
+      ],
+      "local_copy": "datasheets/flanged_ball_valve/",
+      "selection": "User decision 2026-12-11: L&T body + EN flanges; sizes L&T does not list taken from Genebre Art. 2528 under the same name; none above DN200",
+      "model_status": "DRAFT_NOT_FOR_FABRICATION",
+      "limitations": [
+        "L&T publishes ASME B16.5 Class 150 ends only; EN 1092 drilling on the L&T body must be confirmed with L&T",
+        "Casting, ball, seats, stem section, packing and lever/wrench sections reconstructed",
+        "L&T stem square not published: Genebre C x C of the matching full-bore size used as stand-in"
+      ]
+    }
+  }
+}

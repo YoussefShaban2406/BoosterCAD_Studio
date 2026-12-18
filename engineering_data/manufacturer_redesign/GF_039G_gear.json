@@ -1,0 +1,47 @@
+{
+  "product": "GF metal butterfly valve type 039G - wafer, with reduction gear and handwheel",
+  "source": "GF Piping Systems Denmark, product range 'Metal butterflyventiler' (PF 3 39 226 002)",
+  "source_url": "https://www.gfps.com/content/dam/gfps/dk/product-ranges/gfps-dk-product-range-metal-butterfly-valves-da.pdf",
+  "local_copy": "datasheets/butterfly_valve/GF_DK_metal_butterfly_valves_product_range.pdf",
+  "pages": {"DN50-300": "printed p388 (PDF p9), type 039G med udvekslingsgear", "DN350-1200": "printed p385 (PDF p6), type 039G reduktionsgear med haandhjul"},
+  "kit_codes_2026": {"source": "GF datasheet 038/039 09/2026-A p48 'Reduction gear with handwheel for type 039G/038G, including assembly kit'",
+                     "DN50-80": "198 806 690", "DN100-125": "198 806 691", "DN150-200": "198 806 692", "DN200-300": "198 806 693"},
+  "orientation": "Handwheel axis horizontal, perpendicular to the pipe axis and to the stem (GF 2026 p29 view 2 and DK p385/p388 front views show the wheel edge-on when looking along the pipe).",
+  "legend_dn50_300": {
+    "H": "valve bottom to gearbox top", "H1": "pipe axis to valve bottom", "H2": "pipe axis to gearbox mounting face",
+    "H3": "gearbox height", "D5": "handwheel diameter", "L1": "gearbox width, across the pipe (handwheel axis direction)",
+    "L4": "gearbox length, along the pipe", "L3": "handwheel shaft offset from the stem axis, along the pipe",
+    "L2": "stem axis to handwheel outer face, across the pipe", "D3": "body outside diameter", "D4": "diameter over the centring lugs"
+  },
+  "rows_dn50_300": {
+    "50":  {"d": 63,  "D3": 95,  "D4": 165, "D5": 125, "L1": 84,  "L2": 152, "L3": 38, "L4": 107, "H": 253, "H1": 55,  "H2": 140, "H3": 58},
+    "65":  {"d": 75,  "D3": 114, "D4": 185, "D5": 125, "L1": 84,  "L2": 152, "L3": 38, "L4": 107, "H": 275, "H1": 65,  "H2": 152, "H3": 58},
+    "80":  {"d": 90,  "D3": 131, "D4": 190, "D5": 125, "L1": 84,  "L2": 152, "L3": 38, "L4": 107, "H": 290, "H1": 73,  "H2": 159, "H3": 58},
+    "100": {"d": 110, "D3": 152, "D4": 229, "D5": 125, "L1": 84,  "L2": 152, "L3": 38, "L4": 107, "H": 323, "H1": 87,  "H2": 178, "H3": 58},
+    "125": {"d": 140, "D3": 182, "D4": 254, "D5": 125, "L1": 84,  "L2": 152, "L3": 38, "L4": 107, "H": 351, "H1": 102, "H2": 191, "H3": 58},
+    "150": {"d": 160, "D3": 209, "D4": 285, "D5": 125, "L1": 84,  "L2": 152, "L3": 38, "L4": 107, "H": 379, "H1": 118, "H2": 203, "H3": 58},
+    "200": {"d": 225, "D3": 262, "D4": 343, "D5": 125, "L1": 84,  "L2": 152, "L3": 38, "L4": 107, "H": 452, "H1": 149, "H2": 245, "H3": 58},
+    "250": {"d": 280, "D3": 331, "D4": 333, "D5": 250, "L1": 106, "L2": 184, "L3": 52, "L4": 142, "H": 542, "H1": 200, "H2": 275, "H3": 67},
+    "300": {"d": 315, "D3": 380, "D4": 353, "D5": 250, "L1": 106, "L2": 184, "L3": 52, "L4": 142, "H": 609, "H1": 227, "H2": 315, "H3": 67}
+  },
+  "legend_dn350_1200": {
+    "H1": "pipe axis to valve bottom", "H2": "pipe axis to gearbox mounting face", "H3": "gearbox height", "D3": "handwheel diameter",
+    "L": "face-to-face", "L1": "gearbox width, across the pipe (handwheel axis direction)", "L2": "gearbox length, along the pipe",
+    "L3": "stem axis to handwheel outer face, across the pipe", "Q1": "disc chord", "D1": "flange outside diameter", "D2": "body diameter",
+    "M": "bolt thread", "D": "bolt hole", "N": "number of bolts"
+  },
+  "rows_dn350_1200": {
+    "350": {"d": 355, "M": 20, "D": 21, "N": 16, "D1": 460, "D2": 442, "D3": 125, "H1": 291, "H2": 307, "H3": 55,  "L": 78,  "L1": 75,  "L2": 180, "L3": 282, "Q1": 332},
+    "400": {"d": 400, "M": 24, "D": 25, "N": 16, "D1": 515, "D2": null, "D3": 140, "H1": 325, "H2": 342, "H3": 65,  "L": 102, "L1": 88,  "L2": 226, "L3": 270, "Q1": 382},
+    "450": {"d": 450, "M": 24, "D": 25, "N": 20, "D1": 565, "D2": 544, "D3": 140, "H1": 357, "H2": 387, "H3": 65,  "L": 113, "L1": 88,  "L2": 258, "L3": 326, "Q1": 432},
+    "500": {"d": 500, "M": 24, "D": 25, "N": 20, "D1": 620, "D2": 601, "D3": 140, "H1": 381, "H2": 425, "H3": 65,  "L": 126, "L1": 88,  "L2": 258, "L3": 326, "Q1": 478},
+    "600": {"d": 630, "M": 27, "D": 28, "N": 20, "D1": 725, "D2": 695, "D3": 254, "H1": 488, "H2": 532, "H3": 110, "L": 146, "L1": 150, "L2": 403, "L3": 447, "Q1": 585}
+  },
+  "notes": [
+    "DN400 D2 is printed as 193 in both the DK catalogue (p385) and the 2026 datasheet (p31); it cannot be a body diameter for DN400 and is not used (null).",
+    "The model keeps the GF 2026 body (H1/H2/L/Q from p23/p25) and takes the gearbox footprint, height and handwheel from the DK tables.",
+    "CONFLICT - confirm with GF: the 2026 datasheet p29 gives the overall height with the current gear kit as H = 278 (DN50) ... 620 (DN300), i.e. a gearbox height H - H1 - H2 of 85 / 85 / 82 / 79 / 80 / 84 / 90 / 68 / 78 mm, while the DK table gives H3 = 58 (DN50-200) / 67 (DN250-300). The DK values are modelled because only the DK tables dimension the gearbox and handwheel; the newer kit may be taller.",
+    "Position of the stem inside the gearbox length is DRAFT: 0.46 x L4 from the far edge for DN50-300 (scaled from the DK p388 drawing) and 0.407 x L2 for DN350-600 (scaled from GF 2026-A p31, whose drawing is to scale for L2 only; its gearbox width, handwheel and height are not to scale against the table). The handwheel shaft offset for DN350-600 is not published: the model uses the smallest offset at which the worm wheel can turn 90 deg inside the published width L1 (DRAFT).",
+    "Worm, worm wheel, bearings, housing walls, handwheel rim/spoke sections and the assembly-kit screws are not published: DRAFT reconstructions. Mounting screws follow the valve's ISO 5211 flange (GF 2026 p23/p25)."
+  ]
+}

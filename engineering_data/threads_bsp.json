@@ -1,0 +1,15 @@
+{
+  "standard": "ISO 228-1 (BSP parallel, G) - used for port recognition",
+  "verification_status": "UNVERIFIED_AGAINST_PUBLISHED_DOCUMENT",
+  "threads": [
+    {"name":"G 1/2",   "dn":15,  "major":20.955,  "minor":18.631},
+    {"name":"G 3/4",   "dn":20,  "major":26.441,  "minor":24.117},
+    {"name":"G 1",     "dn":25,  "major":33.249,  "minor":30.291},
+    {"name":"G 1 1/4", "dn":32,  "major":41.910,  "minor":38.952},
+    {"name":"G 1 1/2", "dn":40,  "major":47.803,  "minor":44.845},
+    {"name":"G 2",     "dn":50,  "major":59.614,  "minor":56.656},
+    {"name":"G 2 1/2", "dn":65,  "major":75.184,  "minor":72.226},
+    {"name":"G 3",     "dn":80,  "major":87.884,  "minor":84.926},
+    {"name":"G 4",     "dn":100, "major":113.030, "minor":110.072}
+  ]
+}

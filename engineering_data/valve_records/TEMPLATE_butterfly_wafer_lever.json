@@ -1,0 +1,36 @@
+{
+  "_instructions": "Copy this file, rename it (e.g. HONEYWELL_BS-HWC4.json), and fill EVERY number from the manufacturer's drawing legend. Leave nothing guessed: the app refuses to model a lever valve if a field is missing.",
+  "manufacturer": "",
+  "model": "",
+  "source_document": "",
+  "sizes": {
+    "80": {
+      "face_to_face_mm": null,
+      "body_od_mm": null,
+      "stem_dia_mm": null,
+      "neck_dia_mm": null,
+      "stem_axis_to_top_of_neck_mm": null,
+      "disc_dia_mm": null,
+      "disc_thickness_mm": null,
+      "stem_protrusion_mm": null,
+      "stem_axis_to_top_of_lever_mm": null,
+      "lever_length_mm": null,
+      "lever_width_mm": null,
+      "lever_thickness_mm": null
+    }
+  },
+  "_field_meanings": {
+    "face_to_face_mm": "valve length between sealing faces",
+    "body_od_mm": "outside diameter of the wafer body ring",
+    "stem_dia_mm": "stem diameter",
+    "neck_dia_mm": "outside diameter of the neck cylinder",
+    "stem_axis_to_top_of_neck_mm": "from the pipe centreline to the top of the neck",
+    "disc_dia_mm": "disc diameter",
+    "disc_thickness_mm": "disc thickness at the hub/centre",
+    "stem_protrusion_mm": "how far the stem sticks out above the neck",
+    "stem_axis_to_top_of_lever_mm": "pipe centreline to top of the lever",
+    "lever_length_mm": "lever length from the stem axis",
+    "lever_width_mm": "lever bar width",
+    "lever_thickness_mm": "lever bar thickness"
+  }
+}

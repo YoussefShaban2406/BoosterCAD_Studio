@@ -1,0 +1,130 @@
+{
+  "standard": "EN 10255 medium series (DN15-150, OD = listed maximum) + ASME B36.10 standard (STD) wall (DN200-600)",
+  "verification_status": "VERIFIED",
+  "source": "Engineering ToolBox EN 10255 dimensions table (https://www.engineeringtoolbox.com/bs1387-steel-tubes-dimensions-d_97.html); DN150 OD 165.1 / wall 5.0 also appears in valvestubesfittings.com BS EN 10255 sheet; DN200-600: ASME B36.10 via blog.projectmaterials.com (what-is-asme-b36-10, pipe-schedule-to-wall-thickness), htpipe.com ASME B36.10 table, pipeflowcalculations.com STD chart, butting.com stock list (STD 9.53 from NPS12 up)",
+  "note": "DN15-150: od_mm is the MAXIMUM outside diameter, wall is nominal medium. DN200-600: ASME B36.10 OD and STD wall (8.18 / 9.27 / 9.53...); EN 10255 itself ends at DN150. DN600 OD 609.6 (ASME) - some lists show 610.0.",
+  "pipes": [
+    {
+      "dn": 15,
+      "nps": "1/2\"",
+      "od_mm": 21.7,
+      "wall_mm": 2.6
+    },
+    {
+      "dn": 20,
+      "nps": "3/4\"",
+      "od_mm": 27.2,
+      "wall_mm": 2.6
+    },
+    {
+      "dn": 25,
+      "nps": "1\"",
+      "od_mm": 34.2,
+      "wall_mm": 3.2
+    },
+    {
+      "dn": 32,
+      "nps": "1 1/4\"",
+      "od_mm": 42.9,
+      "wall_mm": 3.2
+    },
+    {
+      "dn": 40,
+      "nps": "1 1/2\"",
+      "od_mm": 48.8,
+      "wall_mm": 3.2
+    },
+    {
+      "dn": 50,
+      "nps": "2\"",
+      "od_mm": 60.8,
+      "wall_mm": 3.6
+    },
+    {
+      "dn": 65,
+      "nps": "2 1/2\"",
+      "od_mm": 76.6,
+      "wall_mm": 3.6
+    },
+    {
+      "dn": 80,
+      "nps": "3\"",
+      "od_mm": 89.5,
+      "wall_mm": 4.0
+    },
+    {
+      "dn": 100,
+      "nps": "4\"",
+      "od_mm": 114.9,
+      "wall_mm": 4.5
+    },
+    {
+      "dn": 125,
+      "nps": "5\"",
+      "od_mm": 140.6,
+      "wall_mm": 5.0
+    },
+    {
+      "dn": 150,
+      "nps": "6\"",
+      "od_mm": 165.1,
+      "wall_mm": 5.0
+    },
+    {
+      "dn": 200,
+      "nps": "8\"",
+      "od_mm": 219.1,
+      "wall_mm": 8.18,
+      "standard": "ASME B36.10 STD wall"
+    },
+    {
+      "dn": 250,
+      "nps": "10\"",
+      "od_mm": 273.1,
+      "wall_mm": 9.27,
+      "standard": "ASME B36.10 STD wall"
+    },
+    {
+      "dn": 300,
+      "nps": "12\"",
+      "od_mm": 323.9,
+      "wall_mm": 9.53,
+      "standard": "ASME B36.10 STD wall"
+    },
+    {
+      "dn": 350,
+      "nps": "14\"",
+      "od_mm": 355.6,
+      "wall_mm": 9.53,
+      "standard": "ASME B36.10 STD wall"
+    },
+    {
+      "dn": 400,
+      "nps": "16\"",
+      "od_mm": 406.4,
+      "wall_mm": 9.53,
+      "standard": "ASME B36.10 STD wall"
+    },
+    {
+      "dn": 450,
+      "nps": "18\"",
+      "od_mm": 457.2,
+      "wall_mm": 9.53,
+      "standard": "ASME B36.10 STD wall"
+    },
+    {
+      "dn": 500,
+      "nps": "20\"",
+      "od_mm": 508.0,
+      "wall_mm": 9.53,
+      "standard": "ASME B36.10 STD wall"
+    },
+    {
+      "dn": 600,
+      "nps": "24\"",
+      "od_mm": 609.6,
+      "wall_mm": 9.53,
+      "standard": "ASME B36.10 STD wall"
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "title": "Flanged ball valves: L&T single-piece regular bore (DN15-150) and Genebre Art. 2528 two-piece full bore (DN32, DN125, DN200)",
+  "selection_rule": "L&T single-piece regular bore wherever the L&T sheet lists the DN; Genebre Art. 2528 for the DNs L&T does not make flanged (DN32, DN125, DN200). No product above DN200.",
+  "flange_rule": "User decision 2026-12-11: the valve end flanges are sized and drilled to the mating EN 1092 flange. L&T publishes ASME B16.5 Class 150/300 ends only, so the EN drilling on the L&T body is a DRAFT variant to confirm with L&T. Genebre Art. 2528 is EN 1092-1 drilled as standard (PN40 DN15-50, PN16 DN65-200).",
+  "families": {
+    "LT_1PC_RB": {
+      "manufacturer": "L&T Valves Limited",
+      "product": "Single-piece Ball Valve, Regular Bore, ISO 17292, ASME Class 150 (Class 150 columns used)",
+      "source": "User datasheet 'Flanged Ball Valve.pdf' (= L&T Process Ball Valves catalogue pp. 4, 6, 7, 8); full catalogue https://www.lntvalves.com/media/37288/lt-process-ball-valves.pdf",
+      "source_page": 8,
+      "materials": "Body ASTM A216 WCB (or A351 CF8M); ball CF8M/F316/F304; seat PTFE/RPTFE; stem ASTM A479 316; body seal graphite; stem thrust seal carbon-filled PTFE; packing carbon-filled PTFE/graphite (catalogue p6)",
+      "legend": {
+        "A": "face-to-face, Class 150 (ASME B16.10)",
+        "B": "ASME B16.5 Class 150 flange OD (not used: EN flanges per user decision)",
+        "C": "end bore at the flange face",
+        "D": "ball bore (regular bore)",
+        "E": "lever valves: pipe axis to top of stem (interpretation of the p8 drawing); wrench valves: pipe axis to top of the T-wrench",
+        "F": "lever valves: lever reach from the stem axis; wrench valves: overall T-wrench span",
+        "G": "lever valves: pipe axis to top of lever",
+        "iso5211": "ISO 5211 actuator base, Class 150",
+        "weight_kg": "Class 150"
+      },
+      "operator": {
+        "lever": "DN15-DN65 (p8 'Lever operated')",
+        "wrench": "DN80-DN150 (p8 'Wrench operated')"
+      },
+      "rows": {
+        "15": {
+          "A": 108,
+          "B": 90,
+          "C": 13,
+          "D": 11,
+          "E": 38,
+          "F": 120,
+          "G": 90,
+          "iso5211": "F03",
+          "weight_kg": 1
+        },
+        "20": {
+          "A": 117,
+          "B": 100,
+          "C": 19,
+          "D": 11,
+          "E": 38,
+          "F": 120,
+          "G": 90,
+          "iso5211": "F03",
+          "weight_kg": 1
+        },
+        "25": {
+          "A": 127,
+          "B": 110,
+          "C": 25,
+          "D": 17,
+          "E": 46,
+          "F": 140,
+          "G": 100,
+          "iso5211": "F03",
+          "weight_kg": 2
+        },
+        "40": {
+          "A": 165,
+          "B": 125,
+          "C": 38,
+          "D": 27,
+          "E": 56,
+          "F": 180,
+          "G": 115,
+          "iso5211": "F04",
+          "weight_kg": 4
+        },
+        "50": {
+          "A": 178,
+          "B": 150,
+          "C": 51,
+          "D": 37,
+          "E": 75,
+          "F": 210,
+          "G": 122,
+          "iso5211": "F05",
+          "weight_kg": 6.5
+        },
+        "65": {
+          "A": 190,
+          "B": 180,
+          "C": 64,
+          "D": 49,
+          "E": 102,
+          "F": 210,
+          "G": 142,
+          "iso5211": "F07",
+          "weight_kg": 11
+        },
+        "80": {
+          "A": 203,
+          "B": 190,
+          "C": 76,
+          "D": 62,
+          "E": 175,
+          "F": 390,
+          "G": null,
+          "iso5211": "F07",
+          "weight_kg": 15.5
+        },
+        "100": {
+          "A": 229,
+          "B": 230,
+          "C": 102,
+          "D": 74,
+          "E": 195,
+          "F": 390,
+          "G": null,
+          "iso5211": "F07",
+          "weight_kg": 25
+        },
+        "150": {
+          "A": 267,
+          "B": 280,
+          "C": 152,
+          "D": 98,
+          "E": 245,
+          "F": 600,
+          "G": null,
+          "iso5211": "F10",
+          "weight_kg": 40
+        }
+      },
+      "not_published": [
+        "casting and internal geometry",
+        "ball OD",
+        "seat section",
+        "stem diameter and square",
+        "ISO 5211 pad height",
+        "lever/wrench section",
+        "EN 1092 drilling (ASME B16.5 ends only)"
+      ]
+    },
+    "GENEBRE_2528": {
+      "manufacturer": "GENEBRE S.A.",
+      "product": "Art. 2528 Stainless Steel Full Bore Ball Valve (Flanged), two-piece, CF8M, ISO 5211 direct mounting",
+      "source": "https://www.valvestubesfittings.com/data/pdf/Genebre/Genebre-2528-stainless-steel-direct-mount-ball-valve-PN40-flanged.pdf",
+      "source_page": 5,
+      "standards": "Flanged ends EN 1092-1 (PN40 DN15-50, PN16 DN65-200); face to face EN 558 series 27 (p3)",
+      "legend": {
+        "D": "flange OD",
+        "A": "pipe axis to top of handle",
+        "L": "face-to-face",
+        "M": "handle reach from the stem axis",
+        "holes": "n x d",
+        "iso5211": "actuator base",
+        "H": "pipe axis to top of the ISO 5211 pad",
+        "h": "stem projection above the pad",
+        "CxC": "stem square across flats"
+      },
+      "operator": {
+        "lever": "1/2 in - 2 in (flat handle with vinyl sleeve, p3)",
+        "tube": "2 1/2 in - 8 in (cast body handle 14 + tube 15, p4)"
+      },
+      "rows": {
+        "15": {
+          "PN": 40,
+          "D": 95,
+          "A": 85,
+          "L": 115,
+          "M": 170,
+          "holes": "4x14",
+          "iso5211": "F04",
+          "H": 46,
+          "h": 9.5,
+          "CxC": 9,
+          "weight_kg": 2.2
+        },
+        "20": {
+          "PN": 40,
+          "D": 105,
+          "A": 85,
+          "L": 120,
+          "M": 170,
+          "holes": "4x14",
+          "iso5211": "F04/F05",
+          "H": 51,
+          "h": 10,
+          "CxC": 9,
+          "weight_kg": 3.05
+        },
+        "25": {
+          "PN": 40,
+          "D": 116,
+          "A": 95,
+          "L": 125,
+          "M": 170,
+          "holes": "4x14",
+          "iso5211": "F04/F05",
+          "H": 57,
+          "h": 11,
+          "CxC": 11,
+          "weight_kg": 3.75
+        },
+        "32": {
+          "PN": 40,
+          "D": 140,
+          "A": 106,
+          "L": 130,
+          "M": 200,
+          "holes": "4x18",
+          "iso5211": "F05/F07",
+          "H": 71,
+          "h": 15.5,
+          "CxC": 14,
+          "weight_kg": 5.75
+        },
+        "40": {
+          "PN": 40,
+          "D": 150,
+          "A": 110,
+          "L": 140,
+          "M": 200,
+          "holes": "4x18",
+          "iso5211": "F05/F07",
+          "H": 76,
+          "h": 15.5,
+          "CxC": 14,
+          "weight_kg": 7.0
+        },
+        "50": {
+          "PN": 40,
+          "D": 165,
+          "A": 118,
+          "L": 150,
+          "M": 200,
+          "holes": "4x18",
+          "iso5211": "F05/F07",
+          "H": 83,
+          "h": 15.5,
+          "CxC": 14,
+          "weight_kg": 9.5
+        },
+        "65": {
+          "PN": 16,
+          "D": 185,
+          "A": 170,
+          "L": 170,
+          "M": 380,
+          "holes": "4x18",
+          "iso5211": "F07/F10",
+          "H": 119,
+          "h": 21,
+          "CxC": 17,
+          "weight_kg": 14.75
+        },
+        "80": {
+          "PN": 16,
+          "D": 200,
+          "A": 170,
+          "L": 180,
+          "M": 380,
+          "holes": "8x18",
+          "iso5211": "F07/F10",
+          "H": 130,
+          "h": 21,
+          "CxC": 17,
+          "weight_kg": 18.85
+        },
+        "100": {
+          "PN": 16,
+          "D": 220,
+          "A": 170,
+          "L": 190,
+          "M": 380,
+          "holes": "8x18",
+          "iso5211": "F07/F10",
+          "H": 145,
+          "h": 21,
+          "CxC": 17,
+          "weight_kg": 26.25
+        },
+        "125": {
+          "PN": 16,
+          "D": 250,
+          "A": 200,
+          "L": 325,
+          "M": 520,
+          "holes": "8x18",
+          "iso5211": "F10/F12",
+          "H": 163,
+          "h": 34,
+          "CxC": 27,
+          "weight_kg": 38.0
+        },
+        "150": {
+          "PN": 16,
+          "D": 285,
+          "A": 220,
+          "L": 350,
+          "M": 620,
+          "holes": "8x22",
+          "iso5211": "F10/F12",
+          "H": 180,
+          "h": 34,
+          "CxC": 27,
+          "weight_kg": 51.0
+        },
+        "200": {
+          "PN": 16,
+          "D": 340,
+          "A": 334,
+          "L": 400,
+          "M": 800,
+          "holes": "12x22",
+          "iso5211": "F12",
+          "H": 253,
+          "h": 27,
+          "CxC": 27,
+          "weight_kg": 119.5
+        }
+      },
+      "used_for_dn": [
+        32,
+        125,
+        200
+      ],
+      "not_published": [
+        "bore (full bore: modelled at the line pipe bore)",
+        "casting and internal geometry",
+        "ball OD",
+        "body/cap joint bolting dimensions",
+        "handle section"
+      ]
+    }
+  },
+  "stem_square_stand_in": "L&T does not publish the stem square. DRAFT stand-in: the Genebre Art. 2528 C x C of the full-bore size that carries the same ball bore (largest Genebre DN <= L&T D; a regular-bore valve uses the trim of a smaller full-bore valve).",
+  "iso5211": {
+    "source": "ISO 5211 flange table as reproduced by Tameson (https://tameson.com/pages/iso-5211-for-valves); F07/F10/F12/F14 cross-checked with GF 038/039 datasheet p23/p25",
+    "legend": {
+      "d1": "flange OD",
+      "d3": "bolt PCD",
+      "thread": "bolt thread (4 bolts)"
+    },
+    "F03": {
+      "d1": 46,
+      "d3": 36,
+      "thread": 5
+    },
+    "F04": {
+      "d1": 54,
+      "d3": 42,
+      "thread": 5
+    },
+    "F05": {
+      "d1": 65,
+      "d3": 50,
+      "thread": 6
+    },
+    "F07": {
+      "d1": 90,
+      "d3": 70,
+      "thread": 8
+    },
+    "F10": {
+      "d1": 125,
+      "d3": 102,
+      "thread": 10
+    },
+    "F12": {
+      "d1": 150,
+      "d3": 125,
+      "thread": 12
+    },
+    "F14": {
+      "d1": 175,
+      "d3": 140,
+      "thread": 16
+    },
+    "F16": {
+      "d1": 210,
+      "d3": 165,
+      "thread": 20
+    }
+  }
+}

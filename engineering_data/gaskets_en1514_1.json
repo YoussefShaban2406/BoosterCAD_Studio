@@ -1,0 +1,297 @@
+{
+ "standard": "EN 1514-1 flat ring gasket, form IBC (inside bolt circle), for raised-face flanges",
+ "verification_status": "VERIFIED (dimensions d1/d2)",
+ "source": "zickwolff.de 'Flat gaskets to EN 1514-1: dimension table form IBC' (from KLINGER Information 70.1.1, verified cell by cell); DN15-150 PN10/16/25 also match jaharrison.co.uk and piping-world.com; DN600-1000: Garlock 'Gasket Dimensions according to DIN EN and ASME normatives' (NHK20518), page 5, 'According to EN 1514-1 Form IBC' table (agemak.com PDF), PN2.5/6 share one printed column; DN600 PN10/16/25/40 also match the Nieruf FD01 datasheet (index 01/2022). PN40 is not available above DN600 ('-' in the source).",
+ "thickness": {
+  "value_mm": 2.0,
+  "status": "TYPICAL",
+  "note": "EN 1514-1 names the thickness separately; the source's ordering example is 's = 2 mm'. Used as the typical value; change in options if your gasket is different."
+ },
+ "gaskets": [
+  {
+   "dn": 10,
+   "d1": 18,
+   "d2": {
+    "PN2.5": 39,
+    "PN6": 39,
+    "PN10": 46,
+    "PN16": 46,
+    "PN25": 46,
+    "PN40": 46
+   }
+  },
+  {
+   "dn": 15,
+   "d1": 22,
+   "d2": {
+    "PN2.5": 44,
+    "PN6": 44,
+    "PN10": 51,
+    "PN16": 51,
+    "PN25": 51,
+    "PN40": 51
+   }
+  },
+  {
+   "dn": 20,
+   "d1": 27,
+   "d2": {
+    "PN2.5": 54,
+    "PN6": 54,
+    "PN10": 61,
+    "PN16": 61,
+    "PN25": 61,
+    "PN40": 61
+   }
+  },
+  {
+   "dn": 25,
+   "d1": 34,
+   "d2": {
+    "PN2.5": 64,
+    "PN6": 64,
+    "PN10": 71,
+    "PN16": 71,
+    "PN25": 71,
+    "PN40": 71
+   }
+  },
+  {
+   "dn": 32,
+   "d1": 43,
+   "d2": {
+    "PN2.5": 76,
+    "PN6": 76,
+    "PN10": 82,
+    "PN16": 82,
+    "PN25": 82,
+    "PN40": 82
+   }
+  },
+  {
+   "dn": 40,
+   "d1": 49,
+   "d2": {
+    "PN2.5": 86,
+    "PN6": 86,
+    "PN10": 92,
+    "PN16": 92,
+    "PN25": 92,
+    "PN40": 92
+   }
+  },
+  {
+   "dn": 50,
+   "d1": 61,
+   "d2": {
+    "PN2.5": 96,
+    "PN6": 96,
+    "PN10": 107,
+    "PN16": 107,
+    "PN25": 107,
+    "PN40": 107
+   }
+  },
+  {
+   "dn": 65,
+   "d1": 77,
+   "d2": {
+    "PN2.5": 116,
+    "PN6": 116,
+    "PN10": 127,
+    "PN16": 127,
+    "PN25": 127,
+    "PN40": 127
+   }
+  },
+  {
+   "dn": 80,
+   "d1": 89,
+   "d2": {
+    "PN2.5": 132,
+    "PN6": 132,
+    "PN10": 142,
+    "PN16": 142,
+    "PN25": 142,
+    "PN40": 142
+   }
+  },
+  {
+   "dn": 100,
+   "d1": 115,
+   "d2": {
+    "PN2.5": 152,
+    "PN6": 152,
+    "PN10": 162,
+    "PN16": 162,
+    "PN25": 168,
+    "PN40": 168
+   }
+  },
+  {
+   "dn": 125,
+   "d1": 141,
+   "d2": {
+    "PN2.5": 182,
+    "PN6": 182,
+    "PN10": 192,
+    "PN16": 192,
+    "PN25": 194,
+    "PN40": 194
+   }
+  },
+  {
+   "dn": 150,
+   "d1": 169,
+   "d2": {
+    "PN2.5": 207,
+    "PN6": 207,
+    "PN10": 218,
+    "PN16": 218,
+    "PN25": 224,
+    "PN40": 224
+   }
+  },
+  {
+   "dn": 200,
+   "d1": 220,
+   "d2": {
+    "PN2.5": 262,
+    "PN6": 262,
+    "PN10": 273,
+    "PN16": 273,
+    "PN25": 284,
+    "PN40": 290
+   }
+  },
+  {
+   "dn": 250,
+   "d1": 273,
+   "d2": {
+    "PN2.5": 317,
+    "PN6": 317,
+    "PN10": 328,
+    "PN16": 329,
+    "PN25": 340,
+    "PN40": 352
+   }
+  },
+  {
+   "dn": 300,
+   "d1": 324,
+   "d2": {
+    "PN2.5": 373,
+    "PN6": 373,
+    "PN10": 378,
+    "PN16": 384,
+    "PN25": 400,
+    "PN40": 417
+   }
+  },
+  {
+   "dn": 350,
+   "d1": 356,
+   "d2": {
+    "PN2.5": 423,
+    "PN6": 423,
+    "PN10": 438,
+    "PN16": 444,
+    "PN25": 457,
+    "PN40": 474
+   }
+  },
+  {
+   "dn": 400,
+   "d1": 407,
+   "d2": {
+    "PN2.5": 473,
+    "PN6": 473,
+    "PN10": 489,
+    "PN16": 495,
+    "PN25": 514,
+    "PN40": 546
+   }
+  },
+  {
+   "dn": 450,
+   "d1": 458,
+   "d2": {
+    "PN2.5": 528,
+    "PN6": 528,
+    "PN10": 539,
+    "PN16": 555,
+    "PN25": 564,
+    "PN40": 571
+   }
+  },
+  {
+   "dn": 500,
+   "d1": 508,
+   "d2": {
+    "PN2.5": 578,
+    "PN6": 578,
+    "PN10": 594,
+    "PN16": 617,
+    "PN25": 624,
+    "PN40": 628
+   }
+  },
+  {
+   "dn": 600,
+   "d1": 610,
+   "d2": {
+    "PN2.5": 679,
+    "PN6": 679,
+    "PN10": 695,
+    "PN16": 734,
+    "PN25": 731,
+    "PN40": 747
+   }
+  },
+  {
+   "dn": 700,
+   "d1": 712,
+   "d2": {
+    "PN2.5": 784,
+    "PN6": 784,
+    "PN10": 810,
+    "PN16": 804,
+    "PN25": 833
+   }
+  },
+  {
+   "dn": 800,
+   "d1": 813,
+   "d2": {
+    "PN2.5": 890,
+    "PN6": 890,
+    "PN10": 917,
+    "PN16": 911,
+    "PN25": 942
+   }
+  },
+  {
+   "dn": 900,
+   "d1": 915,
+   "d2": {
+    "PN2.5": 990,
+    "PN6": 990,
+    "PN10": 1017,
+    "PN16": 1011,
+    "PN25": 1042
+   }
+  },
+  {
+   "dn": 1000,
+   "d1": 1016,
+   "d2": {
+    "PN2.5": 1090,
+    "PN6": 1090,
+    "PN10": 1124,
+    "PN16": 1128,
+    "PN25": 1154
+   }
+  }
+ ],
+ "d2_rule": "Every PN10/16/25/40 d2 in this table equals EN 1092-1 PCD minus bolt-hole diameter (inside bolt circle); asserted in tests/test_gaskets_en1514.py."
+}
